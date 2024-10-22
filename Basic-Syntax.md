@@ -14,8 +14,7 @@ object NoStart {
 
 * **_``println``_** This code will print the words _Game Over_ to the screen.
 
-### Be Careful
-An alternative would be to use the ```print()``` function.
+An alternative solution to this would be to use the ```print()``` function.
 ``` Scala
 object NoStart {
   def main (args: Array[String]) = {
