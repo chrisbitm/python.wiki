@@ -23,3 +23,34 @@ object NoStart {
 ```
 * Notice the space on the first line ```print("Game ")```.
 * Both codes above will produce the same output.
+
+# Comments
+Comments are code that isn't compiled (Or read) when executed.  There are two ways to do this:
+```scala
+// This is a comment
+```
+
+```scala
+/* These are
+lines of
+comments
+*/
+```
+
+You can also use the ```/* */``` method as a debugging method (Code enclosed within doesn't execute)
+```scala
+/*
+object NoStart {
+  def main(args: Array[String]) = {
+    println("Game Over")
+  }
+}
+*/
+// ^^ Above code won't execute ^^ //
+
+object GameStart {
+  def main(args: Array[String]) = {
+    println("Game Start")
+  }
+}
+```
