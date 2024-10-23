@@ -1,6 +1,4 @@
-# Basic Syntax
-
-## First Program
+# First Program
 ``` Scala
 object NoStart {
   def main(args: Array[String]) = {
@@ -23,5 +21,5 @@ object NoStart {
   }
 }
 ```
-* Notice the space on the first line after the word ```Game```.
+* Notice the space on the first line ```print("Game ")```.
 * Both codes above will produce the same output.
