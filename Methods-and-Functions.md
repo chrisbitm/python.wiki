@@ -8,8 +8,8 @@ def functionName( [List of parameters] ) : [return type] = {
     return [statement]
 }
 ```
-```
 ## As a Method
+```
 object Objectname {
     def functionName( [List of parameters] ) : [return type] = {
         statements go here...
