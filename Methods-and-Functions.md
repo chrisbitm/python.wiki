@@ -18,9 +18,9 @@ object Objectname {
 }
 ```
 * ```def``` is a keyword used in order to define a function in Scala
-* ```functionName``` is the name of the function.  This can be whatever you want.  There are limitations that you should consider in naming convention.  They can't start with a capital letter, can't start with a number, and can't start with an underscore.
-* ```list of parameters`` is where you would put your variables for the program to call.
-*```return type``` and ```return [statement]``` is a keyword specific to the Method telling the program what Datatype to be called.  In other words, if the return type is a ```String``` than the `return statement``` must be a String.
+* ```functionName``` is replaced by the name of the function.  This can be whatever you want.  There are limitations that you should consider in naming convention.  They can't start with a capital letter, can't start with a number, and can't start with an underscore.
+* ```list of parameters``` is replaced by whatever arguments that you want the program to pass.
+*```return type``` and ```return [statement]``` is telling the program what Datatype to pass when the function ends.  In other words, if the return type is a ```String``` than the `return statement``` must be either a String of text or a String stored in a variable.
 
 ## Returns
 ### Return Type
