@@ -96,3 +96,6 @@ if (x < y) {
 ```
 * The first If condition is checked.  20 is less than 30.
 * Since it is true it enters into the nested If condition and checks to see if it is true.  Since ```str1``` IS EQUAL to ```Game Over``` it will execute statements.
+***
+Esentially, If blocks are only ran once, and once it finds a True condition, everything else is ignored.  So, when utilizing If statements, carefully plan out your code
+***
