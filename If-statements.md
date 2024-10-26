@@ -1,4 +1,6 @@
+***
 If statements are Boolean expressions that execute code if parsed condition(s) evaluate to either ```true``` or ```false```.  You can also have an If statement that only evaluates to ```true``` as well.  Many conditions can be passed to an If statement.  You can also have nested If Statements.  If expressions can pass anything including Strings and Values.
+***
 # Syntax
 ## if condition (Basic Form)
 ```
