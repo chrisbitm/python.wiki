@@ -2,9 +2,18 @@
 
 # Syntax
 ```
-for (w <- 1 to 5) {
+for (i <- ) {
     code goes here
 }
 ```
+```
+for (i <- 1 until 5 ) {
+    code goes here
+}
+```
+```
+for (i <-
+```
 
-until method
+```
+```
