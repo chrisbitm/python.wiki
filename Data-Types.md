@@ -28,8 +28,8 @@ val myFloat = 3.0F;
 * ```Double``` can accept 16 digits **(Before and after the decimal point)**.
 * ```Float``` can accept 7 digits **(Before and after the decimal point)**.
 
-**_Note: If a Whole Number is declared implicitly, then Scala will initialize an ```Int``` Datatype, and if a Decimal number is declared implicitly, then it will be initialized as a ```Double``` by default._**
+Note: If a Whole Number is declared implicitly, then Scala will initialize an ```Int``` Datatype, and if a Decimal number is declared implicitly, then it will be initialized as a ```Double``` by default.
 
-**_Use ```D```,```F```, and ```L``` to specify the right Datatype when implicitly declaring expressions.  With that in mind, consider the limitations of those Datatypes_**
+Use ```D```,```F```, and ```L``` to specify the right Datatype when implicitly declaring expressions.  With that in mind, consider the limitations of those Datatypes.
 
-**_The reason why it is generally a good idea to declare expressions in an explicit manner is for memory optimization and efficiency.  Consider you have stored somebody's age to a ```x```.  It wouldn't make sense to store 'Age' in RAM with an ```Int``` Datatype since no one lives to be over 2 billion years old, plus it wastes memory.  In this case, ```Bye``` is fine until somebody finds scientific discovery to allow someone to live passed Age: 127_**
+The reason why it is generally a good idea to declare expressions in an explicit manner is for memory optimization and efficiency.  Consider you have stored somebody's age to a ```x```.  It wouldn't make sense to store 'Age' in RAM with an ```Int``` Datatype since no one lives to be over 2 billion years old, plus it wastes memory.  In this case, ```Bye``` is fine until somebody finds scientific discovery to allow someone to live passed Age: 127.
