@@ -28,7 +28,7 @@ val myFloat = 3.0F;
 * ```Double``` can accept 16 digits **(Before and after the decimal point)**.
 * ```Float``` can accept 7 digits **(Before and after the decimal point)**.
 
-Note: If a Whole Number is declared implicitly, then Scala will initialize an ```Int``` Datatype, and if a Decimal number is declared implicitly, then it will be initialized as a ```Double``` by default.
+If a Whole Number is declared implicitly, then Scala will initialize an ```Int``` Datatype, and if a Decimal number is declared implicitly, then it will be initialized as a ```Double``` by default.
 
 Use ```D```,```F```, and ```L``` to specify the right Datatype when implicitly declaring expressions.  With that in mind, consider the limitations of those Datatypes.
 
