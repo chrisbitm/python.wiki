@@ -1,6 +1,5 @@
 ***
-There are two categories of Data Types in Scala.  They are called Primitive and Non-Primitive. 
-***
+There are two categories of Data Types in Scala.  They are called Primitive and Non-Primitive.  There are two ways to declaration.  This is Explicit and Implicit and they work for both Primitive and Non-Primitive types of data.
 
 # Primitive
 
@@ -45,3 +44,10 @@ Use ```D```,```F```, and ```L``` to specify the right Datatype when implicitly d
 The reason why it is generally a good idea to declare expressions in an explicit manner is for memory optimization and efficiency.  Consider you have stored somebody's age to a ```x```.  It wouldn't make sense to store 'Age' in RAM with an ```Int``` Datatype since no one lives to be over 2 billion years old, plus it wastes memory.  In this case, ```Bye``` is fine until somebody finds scientific discovery to allow someone to live passed Age: 127.
 
 # Non-Primitive
+
+## Strings
+```scala
+val str1: String = "Game Over!"
+```
+```scala
+val str1 = "Game Over!"
