@@ -1,3 +1,6 @@
+[EVENTUALLY DELETE]
+[COPY & PASTE TO OTHER ON-TOPIC PAGES]
+
 # Values vs Variables
 
 Consider the syntax below:
