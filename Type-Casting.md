@@ -13,40 +13,39 @@ println(b.getClass.getName)  // int
 Type casting is also known as changing a Datatype to another (Such as ```Int``` to ```Float``` or ```Foat``` to Int```).
 
 ```scala
-var b: Byte = 50;
+        var b: Byte = 50;
+        println(b);  // 50
+        println(b.getClass.getName);  // Byte
     
-    println(b);  // Prints 50
-    println(b.getClass.getName);
-  
-    var s = b.toShort;
-    println();
-    println(s);
-    println(s.getClass.getName);
+        var s = b.toShort;
+        println();
+        println(s);  //50
+        println(s.getClass.getName);  // short
 
-    var i = s.toInt;
-    println();
-    println(i);
-    println(i.getclass.getName);
+        var i = s.toInt;
+        println();
+        println(i);  // 50
+        println{i.getClass.getName};  // int
 
-    var l = i.toLong
-    println();
-    println(l);
-    println(l.getClass.getName);
+        var l = i.toLong
+        println();
+        println(l);  // 50
+        println(l.getClass.getName);  //long
 
-    var f = l.toFloat
-    println();
-    println(f);  // Prints 50.0 as Float Datatype
-    println(f.getClass.getName);
+        var f = l.toFloat
+        println();
+        println(f);  // 50.0
+        println(f.getClass.getName);  // float
     
-    var d = f.toDouble
-    println();
-    println(d);  // Prints 50.0 as Double Datatype
-    println(d.getClass.getName);
+        var d = f.toDouble
+        println();
+        println(d);  // 50.0
+        println(d.getClass.getName);  // double
     
-    b = d.toByte
-    println();
-    print(b);  // Prints 50 back to a Byte Datatype
-    println(b.getClass.getName);
+        b = d.toByte
+        println();
+        println(b);  // 50
+        println{b.getClass.getName}; // Back to Byte Datatype
 ```
-_**Note: You can use ```val``` but be vary of it if the program requires you to constantly switch between one Datatype to another.  In that sort of Use-Case, use ```var``` instead to initialize your Variables.**_
+_**Note: You can use ```val``` but be wary.  If the program requires you to constantly switch between one Datatype to another.  In that sort of Use-Case, it is best to use ```var``` instead.**_
 
