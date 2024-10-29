@@ -1,4 +1,3 @@
-***
 There are two categories of Data Types in Scala.  They are called Primitive and Non-Primitive.  There are two ways to declaration.  This is Explicit and Implicit and they work for both Primitive and Non-Primitive types of data.
 
 # Primitive
