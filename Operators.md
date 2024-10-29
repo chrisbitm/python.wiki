@@ -23,7 +23,8 @@ There are Arithmetic, Assignment, Logical
 | /=| Divide Equal | x = x / 1| x /= 1
 | %=| Modulus Equal | x = x % 1| x %= 1
 
-## Comparison
+## Comparison 
+```
 | Operator | Description | Example |
 | :---: | :---: | :---: |
 | == | Is Equal | 5 == 5 
@@ -32,10 +33,15 @@ There are Arithmetic, Assignment, Logical
 | < | Less Than | 5 < 7
 | >= | Greater Than or Equal To | 5 >= 4
 | <= | Less Than or Equal To | 4 <= 5
+```
+| Operator | Description | Example |
+| :---: | :---: | :---: |
+| && | Is Equal | 5 == 5 
+| || | Not Equal | 5 != 6
+| > | Greater Than | 6 > 7
 
 ## Logical
-```
-&&    AND    x < 0 && y > 100 
-||    OR     x < || y > 100
-!     NOT    !(x < 0 && y > 100)
+&&& <= AND
+| || <= OR
+! <= NOT (Negation)
 ```
