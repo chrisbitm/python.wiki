@@ -37,3 +37,5 @@ If a Whole Number is declared implicitly, then Scala will initialize an ```Int``
 When implicitly declaring, use ```D```,```F```, and ```L``` to specify the desired datatype.  With that in mind, consider the limitations of those Datatypes.
 
 The reason why it is generally a good idea to declare expressions in an explicit manner is for memory optimization and efficiency.  Consider you have stored somebody's age to a immutable value of ```x```.  It wouldn't make sense to store ```x``` in RAM with an ```Int``` Datatype.  No one lives to be over 2 billion years old, plus it wastes memory and causes your computer / server to work harder.  In this case, ```Byte``` is fine until somebody finds scientific discovery to allow someone to live passed 127 years old.
+
+Basically, if you know the limitations of the argument declared, use the proper Datatype.  You can always edit a script later.
