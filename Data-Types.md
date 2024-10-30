@@ -1,3 +1,4 @@
+***
 Scala has a list of datatypes that act as Built-In Objects.  There are two ways that Scala declares datatypes.  You can either manually set them (Explicit) or the compiler will automatically infer it by default (Implicit).
 ***
 ## Explicit
