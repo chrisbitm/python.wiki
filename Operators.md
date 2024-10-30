@@ -3,7 +3,10 @@
 There are Arithmetic, Assignment, Logical
 ***
 
-## Arithmetic 
+## Arithmetic
+```
+var a = 
+```
 | Name | Operator | Description | Example 
 | :---: | :---: | :---: | :---: |
 | Addition | + | Sum of two values | 2 + 2 = 4
