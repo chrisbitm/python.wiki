@@ -1,6 +1,4 @@
-***
 There are two ways to store arguments.  These are either immutable or mutable expressions.  You can also use simple mathematical statements to declare them as well.  These are declared with a ```val``` and ```var```.  Both has its use-cases.
-***
 
 ```scala
 val x: Byte = 2+2;
