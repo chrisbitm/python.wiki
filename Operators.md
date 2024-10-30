@@ -4,27 +4,36 @@ There are Arithmetic, Assignment, Logical
 ***
 
 ## Arithmetic
+```scala
+val a = 2 + 2;
+val b = 2 - (-3);
+val c = 3 * 3;
+val d = 60 / 5;
+val e = 15 / 6;
+
+println(a);  //  4
+println(b);  //  5
+println(c);  //  9
+println(d);  //  12
+println(e);  //  3
 ```
-var a = 
-```
-| Name | Operator | Description | Example 
-| :---: | :---: | :---: | :---: |
-| Addition | + | Sum of two values | 2 + 2 = 4
-| Subtraction | - | Difference of two values | 4 - 2 = 2
-| Multiply | * | Product of two values | 3 * 2 = 6
-| Division | / | Quotient of two values | 60 / 12 = 5
-| Modulus | % | Remainder of Quotient | 10 % 3 = 1
-| Addition | + | Sum of two values | 2 + 2 = 4
+* ```+``` is Addition.  2 + 2 = 4.
+* ```-``` is Subtraction.  2 - (-3) = 5.
+* ```*``` is Multiplication.  3 x 3 = 9.
+* ```/``` is Division.  60 / 5 = 12.
+* ```%``` is Modulus (Remainder).  6 does not go into 15.  6 x 2 = 12.  Add 3 to that equals 15.
 
 ## Assignment
-| Operator | Description | Example | Same As This
-| :---: | :---: | :---: | :---: |
-| =| Equal | x = 5 |
-| +=| Plues Equal | x = x + 1| x += 1
-| -=| Minus Equal | x = x - 1| x -= 1
-| *=| Times Equal | x = x * 1| x *= 1
-| /=| Divide Equal | x = x / 1| x /= 1
-| %=| Modulus Equal | x = x % 1| x %= 1
+```scala
+var x = 5;
+x
+```
+* ```x = 5``` is used to declare what something is equal to.
+* ```x += 1``` is the same as saying ```x = x + 1```.
+* ```x -= 1``` is the same as saying ```x = x - 1```.
+* ```x *= 1``` is the same as saying ```x = x * 1```.
+* ```x /= 1``` is the same as saying ```x = x / 1```.
+* ```x %= 1``` is the same as saying ```x = x % 1```
 
 ## Comparison 
 ```
