@@ -1,6 +1,5 @@
-***
 Scala has a list of datatypes that act as Built-In Objects.  There are two ways that Scala declares datatypes.  You can either manually set them (Explicit) or the compiler will automatically infer it by default (Implicit).
-***
+
 ## Explicit
 ```scala
 val myByte: Byte = 120;
@@ -32,7 +31,7 @@ val letter = 'M';
 * ```Float``` accepts 7 digits despite decimal point. **4 Bytes of RAM**.
 * ```Boolean``` accepts either a ```true``` or ```false``` argument.  **(1 Bit of RAM)**.
 * ```Char``` accepts one character, or any ASCII value.  **(2 Bytes of RAM)**.
-***
+
 If a Whole Number is declared implicitly, then Scala will initialize an ```Int``` Datatype by default.  The same goes for Decimal Numbers, which are ```Double``` by default.
 
 When implicitly declaring, use ```D```,```F```, and ```L``` to specify the desired datatype.  With that in mind, consider the limitations of those Datatypes.
