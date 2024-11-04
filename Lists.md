@@ -6,4 +6,6 @@
 
 # List Buffer
 
-# 
+# Delete List
+
+# Take from List
