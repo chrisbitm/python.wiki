@@ -1,4 +1,4 @@
-Type Casting, also known as Type-Conversion, is where you can convert one Datatype to another.
+Type Casting is where you can convert one Datatype to another.  This is also known as Type-Conversion.
 
 # Finding out the DataType
 ```scala
