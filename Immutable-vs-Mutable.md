@@ -5,8 +5,8 @@ val x: Byte = 2+2;
 var y: Short = 32768 - 1;
 ```
 ```scala
-val x: Byte = 2+2;
-var y: Short = 32768 - 1;
+val x: Byte = 4;
+var y: Short = 32767;
 val z = x - y
 print(z)
 ```
