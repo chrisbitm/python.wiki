@@ -1,6 +1,11 @@
 # About
 Welcome to my Wiki.  [Work in Progress]
 
-## Scala
-[Datatypes](https://github.com/chrisbitm/python/wiki/Data-Types)
+# Scala
+## Basics
+[Datatypes](https://github.com/chrisbitm/python/wiki/Data-Types)<br />
+[Immutable vs Mutable](https://github.com/chrisbitm/python/wiki/Immutable-vs-Mutable)<br />
+[Comments](https://github.com/chrisbitm/python/wiki/Comments)<br />
 
+## Don't know yet
+[Output](https://github.com/chrisbitm/python/wiki/Output)<br />
