@@ -1,22 +1,28 @@
-Methods and Functions are interchangeable terms, but there is a slight difference between the two terms.  A Function is a block of code that can perform a task while accepting parameters returning a specific result.  Likewise, a Method is a block of code that performs that same task, but its scope is defined within the Class or Object it is associated with.  
+You may hear Methods and Functions being interchangeable terms, but there is a slight difference between them.  A Function is a block of code that can perform a task while accepting parameters returning a specific result.  Likewise, a Method is a block of code that performs that same task, but its scope is defined within the Class or Object it is associated with.
 
 # Syntax
 ## As a Function
 ```
-def functionName( [List of parameters]) : [return type] = {
+def functionName( [List of parameters] ): [Return type] = {
     statements go here...
     return [statement]
 }
 ```
+* ```def``` is a keyword used in order to define a function.
+* ```functionName``` is the name of the function.
+* ```list of parameters``` is whatever arguments that you want the program to pass.
+*```Return type``` and ```return [statement]``` is telling the program what to return.  The ```return [statement]``` must be of the same Datatype as the Return type or else an error is raised. 
+
 ## As a Method
 ```
-object Objectname {
+object ObjectName {
     def functionName( [List of parameters] ) : [return type] = {
         statements go here...
         return [statement]
     }
 }
 ```
+* As you can see, nothing has changed when it comes to the syntax of the Function/Mehtod.
 
 # Main Class
 ```scala
@@ -24,68 +30,101 @@ def main(args: Array[String]): Unit = {
   println("Game Over");
 }
 ```
-* The Function above declares the Main Function (Or Main Class as Scala calls it).  As it currently presents, it will output the words, Game Over, to the console.  All other code must go inside this Main Function.  If you are in an IDE or a text editor, all code must go inside this Function.
+* The Function declares the Main Function (Or Main Class).  As it currently presents, it will output the words, Game Over, to the console.  If you are in an IDE or a text editor, all code must go inside this Function including Functions called from it.
 
-* ```def``` is a keyword used in order to define a function in Scala
-* ```functionName``` is the name of the function.
-* ```list of parameters``` is whatever arguments that you want the program to pass.
-*```return type``` and ```return [statement]``` is telling the program what Datatype to pass when the block of code ends.  The return type and return statement must be of the same Datatype or else an error is raised. 
+## Returns
+### Return Type
+A Return Type defines and constrains the Data type of the value to be returned.  This can be any Data Type.
 
-# Returns
-## Return Type
-A Return Type defines and constrains the Data type of the value to be returned.  This can be any Data Type.  If a Function is defined that has no need to return anything, use ```Unit``` as in the Main Class example above.
+### Return [Statement]
+A Return Statement is a statement to be returned when its Function is called.  If a String is to be returned at the end of a Function Block, its Return Type must be set to String and vice-versa.
+* If a Function has no need to return anything, use ```Unit``` as in the Main Class example above.
 
-## Return [Statement]
-A Return Statement is a statement to be parsed when its Function is called.
-
-## Default Parameters
+# Default Parameters vs Positional Parameters
+## Default
 ```scala
 def main(args: Array[String]): Unit = {
-    bar() // 69
+    bar()
 }
 def bar(a: Byte = 69): Unit = {
     println(a)
 } 
-* ```bar``` Function has Parameter ```a: Byte = 69``` with a print statement to display ```a```.  The Function call ```bar()``` inside Main Function does not need an argument passed because one is declared. 
+```
+* ```bar``` Mehtod has Parameter ```a: Byte = 69```.  The Function Call ```bar()``` inside Main Function does not need an argument passed because the only Parameter ```a = 69``` is assumed. 
 
-However, if you add a parameter to be called from ```foo``` inside Main, its argument will be overwritten.
 ```scala
 def main(args: Array[String]): Unit = {
-    bar(105) // 105
+    bar(105)
 }
 def bar(a: Byte = 69): Unit = {
     println(a)
 }
 ```
+* This will give you 105.  This is because the default parameter assigned to ```a``` is overwritten.
 
-If you append the parameter ```b: Byte``` you will get an error.
-```scala
-def main(args: Array[String]): Unit = {
-    bar(105) // 105
-}
-def bar(a: Byte = 69, b: Byte): Unit = {
-    println(a)
-}
-```
-* Placing ```b: Byte``` as the first Parameter produces no error
-
-You will get the desired result if you add ```println(b)``` statement to Function ```bar```.
+## Positional
+However, if you append the Parameter ```b: Byte``` to Method ```bar``` you will raise an error.  This is because any Default Parameters set must be to the left of the other Parameters. 
 ```scala
 def main(args: Array[String]): Unit = {
     bar(105)
 }
+
+def bar(a: Byte = 69, b: Byte): Unit = {
+    println(a)
+}
+```
+
+But if you append it as the first Parameter, the error will cease.  But it won't print 105 that is inside the Main Method.
+```scala
+def main(args: Array[String]): Unit = {
+    bar(105)
+}
+
+def bar(a: Byte = 69, b: Byte): Unit = {
+    println(a)
+}
+```
+
+```scala
+def main(args: Array[String]): Unit = {
+    bar(105)
+
 def bar(b: Byte, a: Byte = 69): Unit = {
     println(a)
     println(b)
 }
 ```
-* As you noticed, parameters don't have to have any arguments. Default arguments passed to the parameters, however, need to be on the right most side.  The code below will raise an error if the parameters of ```foo``` are reversed.
-```scala
+* A simple print statement in the bar Method will display both values.  That is because the value of ```b``` is now considered 105.
+
+Default Parameters must be set to the right.  the below example will raise an error.
+
+```
 def main(args: Array[String]): Unit = {
-    bar(105)
+    bar(105,12)
 }
-def bar(a: Byte = 69, b: Byte): Unit = {
+def bar(b: Byte, c: Byte = 24, d:Byte, a: Byte = 69): Unit = {
     println(a)
     println(b)
-}
+    println(c)
+    println(d)
+
+} 
 ```
+But the below fixes the problem.
+```
+def main(args: Array[String]): Unit = {
+    bar(105,12)
+}
+def bar(b: Byte, d: Byte, c: Byte = 24, a: Byte = 69): Unit = {
+    println(a)
+    println(b)
+    println(c)
+    println(d)
+
+} 
+```
+Here is what the above is doing.  Consider the placement of the various Parameters in the bar Method compared to what is being called to foo in the Main Method.
+* ```println(a)`` will output 69 since it is the default argument set for Parameter ```a```.
+* ```println(b)``` will output 105 since it is the first argument in its call to foo.
+* ```println(c)``` will output 24 since it is the default argument set for Parameter ```c```.
+* ```println(d)``` will output 12 since it is the second argument in its call to foo.
