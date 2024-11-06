@@ -124,7 +124,7 @@ def bar(b: Byte, d: Byte, c: Byte = 24, a: Byte = 69): Unit = {
 } 
 ```
 Here is what the above is doing.  Consider the placement of the various Parameters in the bar Method compared to what is being called to foo in the Main Method.
-* ```println(a)`` will output 69 since it is the default argument set for Parameter ```a```.
+* ```println(a)``` will output 69 since it is the default argument set for Parameter ```a```.
 * ```println(b)``` will output 105 since it is the first argument in its call to foo.
 * ```println(c)``` will output 24 since it is the default argument set for Parameter ```c```.
 * ```println(d)``` will output 12 since it is the second argument in its call to foo.
