@@ -9,3 +9,4 @@ Welcome to my Wiki.  [Work in Progress]
 
 ## Don't know yet
 [Output](https://github.com/chrisbitm/python/wiki/Output)<br />
+[Methods and Functions](https://github.com/chrisbitm/python/wiki/Methods-and-Functions)<br />
