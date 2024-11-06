@@ -9,7 +9,7 @@ The ```print``` statement will display text in the console keeping the carriage 
 */
 print("Game ");  
 print("Over");
-print(2+3)
+print(2+3);
 ``` 
 * Notice how there is a space after Game in the first statement and not space in between the number 5 and 'r' in the word Over.
 
