@@ -1,4 +1,4 @@
-String Interpolation is a way to use variables inside of strings. 
+Concatenate is where you can combine a string and 
 ```scala
 var name: String = "Yoda";
 var age = Short = 900
