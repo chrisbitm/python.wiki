@@ -1,7 +1,5 @@
 [WORK IN PROGRESS]
-***
-There are three ways to output data to the console.  This is ```print```, ```println``` and ```printf```.  Each has its uses.
-***
+
 
 # print()
 The ```print``` statement will display text in the console keeping the carriage return in place.
