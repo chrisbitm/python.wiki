@@ -8,5 +8,5 @@ Welcome to my Wiki.  [Work in Progress]
 [Comments](https://github.com/chrisbitm/python/wiki/Comments)<br />
 
 ## Don't know yet
-[Output](https://github.com/chrisbitm/python/wiki/Output)<br />
 [Methods and Functions](https://github.com/chrisbitm/python/wiki/Methods-and-Functions)<br />
+[Output](https://github.com/chrisbitm/python/wiki/Output)<br />
