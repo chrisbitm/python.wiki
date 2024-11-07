@@ -10,7 +10,21 @@ println("My Name is " + name + " and I am " + age + " Years old.");
 My name is Yoda and I am 900 years old
 ```
 # s-Interpolator
-Prepending an 's' inside both a ```print()``` and ```println``` statement, you can use $ for the variable name instead of a ```+``` 
+There are various ways to format print statements.  One is arbitrary expressions and Calculation.
+```scala
+println(s"100 times 3 = ${100 * 3}")
+```
+```
+100 times 3 = 300
+```
+It also works to display price.
+```scala
+println(s"This book costs $$12.55!")
+```
+```
+This book costs $12.55!
+```
+ 
 ```scala
  var name: String = "Yoda";
     var age: Short = 900;
@@ -23,7 +37,7 @@ Prepending an 's' inside both a ```print()``` and ```println``` statement, you c
 My Name is Yoda and I am 900 years old.
 Game Over for you!
 ```
-* The above example ```$name``` and ```$age``` act as placeholders for the expressions.
+
 
 # f-Interpolator
 Prepending an 'f' inside both a ```print()``` and ```println``` statement, you append a ```%``` Operator followed by an ```s```, ```d``` or ```f```.
