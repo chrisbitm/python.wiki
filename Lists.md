@@ -21,8 +21,7 @@ println(lst2)
 List(1, 2, 3)
 List(1, 2, 3, 4)
 ```
-# List Buffer
-you have to import ```scala.collection.mutable.ListBuffer``` into your script at the top.  This basically makes a List immutable
+
 ```scala
 val lst1 = List(1,2,3)
 val lst2 = lst1 :+ List(4,5,6)
@@ -36,6 +35,31 @@ List(1, 2, 3)
 List(1, 2, 3, List(4, 5, 6))
 List(List(7, 8, 9), 1, 2, 3, List(4, 5, 6))
 ```
+# ```++``` Operator
+```scala
+val lst1 = List(1,2,3)
+val lst2 = List(4,5,6)
+val lst3 = List(7,8,9)
+val lst4 = lst1 ++ lst2 ++ lst3
+println(lst4)
+```
+```
+List(1, 2, 3, 4, 5, 6, 7, 8, 9)
+```
+# ```:::``` Operator
+You can prepend with this
+```scala
+val lst2 = List(2,3,4);
+val lst3 = List(5,6,7)
+val lst1 = lst3 ::: lst2;
+println(lst1)
+```
+```
+List(5, 6, 7, 2, 3, 4)
+```
+
+# List Buffer
+you have to import ```scala.collection.mutable.ListBuffer``` into your script at the top.  This basically makes a List immutable
 
 # Delete List
 
