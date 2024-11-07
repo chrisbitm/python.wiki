@@ -21,22 +21,41 @@ Prepending an 's' inside both a ```print()``` and ```println``` statement, you c
 ```
 ```
 My Name is Yoda and I am 900 years old.
-Game Over for you
+Game Over for you!
 ```
-* The above example ```$name``` and ```$age``` act as placeholders for your Variables.
+* The above example ```$name``` and ```$age``` act as placeholders for the expressions.
 
 # f-Interpolator
-Prepending an 'f' inside both a ```print()``` and ```println``` statement, you have to use ```%``` Operator followed by an ```s``` for String or ```d``` for digit.
+Prepending an 'f' inside both a ```print()``` and ```println``` statement, you append a ```%``` Operator followed by an ```s```, ```d``` or ```f```.
 ```scala
-val name = "Alice"
-val bookCost = 877.99F;
-val pocket = 1300
+val name = "Alice";
+val bookCost = 877.99;
+val pocket = 1300.5F;
+val age = 900;
    
 println(f"My name is $name%s take liking a book costing $bookCost%.2f");
 println(f"$name%s has enough in pocket.  $pocket%s can cover");
+println(f"About Yoda man who is $age%d years old");
 ```
 ```
 My name is Alice take liking a book costing 877.99
 Alice has enough in pocket.  1300 can cover
 ```
+```scala
+val name = "Alice";
+val bookCost = 877.99;
+val pocket = 1300.5F;
+val age = 900;
 
+println(f"My name is $name%s take liking a book costing $bookCost%.2f");
+println(f"$name%s has enough in pocket.  $pocket%.2f can cover");
+println(f"About Yoda man who is $age%d years old.");
+```
+```
+My name is Alice take liking a book costing 877.99
+Alice has enough in pocket.  1300.50 can cover
+About Yoda man who is 900 years old.
+```
+* ```%s``` is used to format strings
+* ```%.2f``` is used to format Floating-Point Numbers to two decimal places.
+* ```%d``` is used to format a digit as is.
