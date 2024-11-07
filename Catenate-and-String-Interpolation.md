@@ -1,5 +1,6 @@
 Concatenation is where you can combine two strings together.  You can use the + operator to achieve this.
 # + Operator
+Concatenate doesn't add Numbers together, even if the Numbers are interpreted as Strings.
 ```scala
 val str1 = "Good";
 val str2 = "Bye";
