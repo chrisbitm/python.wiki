@@ -1,9 +1,23 @@
-Concatenate is where you can combine a string and 
+Concatenate is where you can combine two strings together.  You can use the + operator to achieve this.
+```scala
+val str1 = "Good";
+val str2 = "Bye";
+val num1 = "123";
+val num2 = "456";
+
+println(str1 + str2);
+println(num1 + num2);
+```
+```
+GoodBye
+12
+```
+
+You can also use the ```+``` operator to 
 ```scala
 var name: String = "Yoda";
 var age = Short = 900
 ```
-You can use the + operator to concatenate two strings together. 
 ```scala
 // My name is Yoda and I am 900 years old //
 println("My name is " + name + " and I am " + age " years old")
