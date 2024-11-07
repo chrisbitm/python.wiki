@@ -1,4 +1,5 @@
-Concatenate is where you can combine two strings together.  You can use the + operator to achieve this.
+Concatenation is where you can combine two strings together.  You can use the + operator to achieve this.
+# + Operator
 ```scala
 val str1 = "Good";
 val str2 = "Bye";
@@ -10,8 +11,26 @@ println(num1 + num2);
 ```
 ```
 GoodBye
-12
+123456
 ```
+# Concat() Method
+You can also use the ```concat()``` Method to Concatenate Strings.
+```scala
+val str1 = "Good";
+val str2 = "Bye";
+val num1 = "123";
+val num2 = "456";
+
+println( str1.concat(str2) );
+println(num1.concat(num2) );
+```
+```
+GoodBye
+123456
+```
+
+
+
 
 You can also use the ```+``` operator to 
 ```scala
