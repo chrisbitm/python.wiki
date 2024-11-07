@@ -10,3 +10,4 @@ Welcome to my Wiki.  [Work in Progress]
 ## Don't know yet
 [Methods and Functions](https://github.com/chrisbitm/python/wiki/Methods-and-Functions)<br />
 [Output](https://github.com/chrisbitm/python/wiki/Output)<br />
+[String Interpolation](https://github.com/chrisbitm/python/wiki/String-Interpolation)<br />
