@@ -30,7 +30,7 @@ val letter = 'M';
 * ```Double``` accepts 16 digits despite decimal point. **(Uses 8 Bytes of RAM)**.
 * ```Float``` accepts 7 digits despite decimal point. **(Uses 4 Bytes of RA)M**.
 * ```Boolean``` accepts either a ```true``` or ```false``` argument.  **(Uses 1 Bit of RAM)**.
-* ```Char``` accepts one character, or any ASCII value.  **(Uses 2 Bytes of RAM)**.
+* ```Char``` accepts one character, or any ASCII value.  The Character must be wrapped in Single Quotes instead of Double Quotes.  **(Uses 2 Bytes of RAM)**.
 
 If a Whole Number is declared implicitly, then Scala will initialize an ```Int``` Datatype by default.  The same goes for Decimal Numbers, which are ```Double``` by default.
 
