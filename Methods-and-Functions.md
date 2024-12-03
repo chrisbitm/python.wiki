@@ -8,10 +8,10 @@ def functionName( [List of parameters] ): [Return type] = {
     return [statement]
 }
 ```
-* ```def``` is a keyword used in order to define a function.
+* ```def``` is a keyword used in order to define a Function.
 * ```functionName``` is the name of the function.
-* ```list of parameters``` is whatever arguments that you want the program to pass.
-*```Return type``` and ```return [statement]``` is telling the program what to return.  The ```return [statement]``` must be of the same Datatype as the Return type or else an error is raised. 
+* ```( [List of parameters] ):``` is whatever arguments that you want the program to pass inside ().  Do not forget the Colon, or else an error will be raised.
+* ```Return type``` and ```return [statement]``` is telling the program what to return.  The ```return [statement]``` must be of the same Datatype as the Return type or else an error is raised. 
 
 ## As a Method
 ```
@@ -22,7 +22,7 @@ object ObjectName {
     }
 }
 ```
-* As you can see, nothing has changed when it comes to the syntax of the Function/Mehtod.
+* As you can see, the syntax has not changed.  Its scope is now within the Object named ```objectName```.
 
 # Main Class
 ```scala
@@ -30,14 +30,14 @@ def main(args: Array[String]): Unit = {
   println("Game Over");
 }
 ```
-* The Function declares the Main Function (Or Main Class).  As it currently presents, it will output the words, Game Over, to the console.  If you are in an IDE or a text editor, all code must go inside this Function including Functions called from it.
+* The code above declares a Function named main.  As it currently presents, it will output the words, Game Over, to the console.  If you are in an IDE or any Text Editor (eg: Notepad), you must put code inside some Function.  ```Unit``` is special and does not need a Return Statement at all.
 
 ## Returns
 ### Return Type
 A Return Type defines and constrains the Data type of the value to be returned.  This can be any Data Type.
 
 ### Return [Statement]
-A Return Statement is a statement to be returned when its Function is called.  If a String is to be returned at the end of a Function Block, its Return Type must be set to String and vice-versa.
+A Return Statement is a statement to be returned when its Function is called.  If a String is to be returned at the end of a Function Block, its Return Type must be set to String.  Likewise, if the Return type is an Int, the Return Statement must be of Int Datatype.
 * If a Function has no need to return anything, use ```Unit``` as in the Main Class example above.
 
 # Default Parameters vs Positional Parameters
