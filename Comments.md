@@ -1,16 +1,19 @@
-Comments are code that isn't compiled (Or read) when executed.  There are two ways to do this:
+Comments are code that isn't read when executed.  .There are two ways to do this:
+
 ```scala
 // This is a comment
 ```
 
 ```scala
-/* These are
-lines of
-comments
-*/
+/*
+ * These are
+ * lines of
+ * comments
+ *
+ */
 ```
 
-Anything in between ```/* */``` will not execute and can be used as to debug a cetain area of your script.
+Anything in between ```/*``` and ```*/``` will not execute and can be used as to debug a certain area of a script.  Consider below.
 ```scala
 /*
 object NoStart {
