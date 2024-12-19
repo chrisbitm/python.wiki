@@ -2,12 +2,12 @@
 Welcome to my Wiki.  [Work in Progress]
 
 # Scala
-* [[Datatypes | Data Types]]
-[Immutable vs Mutable](https://github.com/chrisbitm/python/wiki/Immutable-vs-Mutable)<br />
-[Comments](https://github.com/chrisbitm/python/wiki/Comments)<br />
+## Before jumping in.  Know this.
+* [[Data Types | Data Types]]
+* [[Immutable vs Mutable | Immutable vs Mutable]]
+* [[Comments | Comments]]
+* [[Methods and Functions]]
 
-
-[Methods and Functions](https://github.com/chrisbitm/python/wiki/Methods-and-Functions)<br />
-[Output](https://github.com/chrisbitm/python/wiki/Output)
-   * [Concatenate](https://github.com/chrisbitm/python/wiki/ConcatenateCatenate)<br/>
+* [[Output | Output]]
+  * [[Concatenate | Concatenate]]
 * [String Interpolation](https://github.com/chrisbitm/python/wiki/String-Interpolation)<br />
