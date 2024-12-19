@@ -2,7 +2,7 @@
 Welcome to my Wiki.  [Work in Progress]
 
 # Scala
-[Datatypes](https://github.com/chrisbitm/python/wiki/Data-Types)<br />
+* [[Datatypes | Data Types]]
 [Immutable vs Mutable](https://github.com/chrisbitm/python/wiki/Immutable-vs-Mutable)<br />
 [Comments](https://github.com/chrisbitm/python/wiki/Comments)<br />
 
