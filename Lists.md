@@ -1,4 +1,4 @@
-Lists in Scala are immutable.  This means that it doesn't matter if you pass ```var``` or `val``` to it.  
+Lists in Scala are immutable.  This means that you cannot make changes to it.  You also cannot delete elements from it.
 
 # Make List
 ```scala
