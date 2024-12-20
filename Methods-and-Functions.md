@@ -1,32 +1,35 @@
-You may hear Methods and Functions being interchangeable terms, but there is a slight difference between them.  A Function is a block of code that can perform a task while accepting parameters returning a specific result.  Likewise, a Method is a block of code that performs that same task, but its scope is defined within the Class or Object it is associated with.
+You may hear Methods and Functions being interchangeable terms, but there is a slight difference between them.
+
+A Function is defined as a block of code that performs a computation.  It can take inputs, known as Arguments or Parameters; and can return a result as Output depending on its Use Case.  Functions encourage organization of code, for ease of readability as well as efficiency. 
+
+Likewise, a Method is a Function that is associated with an Object or a Class. However, it only defines behavior that can be executed on that Object or Class.
 
 # Syntax
 ## As a Function
 ```
-def functionName( [List of parameters] ): [Return type] = {
+def functionName(parameters): [Return type] = {
     statements go here...
     return [statement]
 }
 ```
-* ```def``` is a keyword used in order to define a Function.
+* ```def``` is a keyword the defines a Function.
 * ```functionName``` is the name of the function.
-* ```( [List of parameters] ):``` is whatever arguments that you want the program to pass inside ().  Do not forget the Colon, or else an error will be raised.
+* ```(parameters):``` is whatever arguments that you want to pass.
 * ```Return type``` and ```return [statement]``` is telling the program what to return.  The ```return [statement]``` must be of the same Datatype as the Return type or else an error is raised. 
 
 ## As a Method
 ```
 object ObjectName {
-    def functionName( [List of parameters] ) : [return type] = {
+    def functionName(parameters) : [return type] = {
         statements go here...
         return [statement]
     }
 }
 ```
-* As you can see, the syntax has not changed.  Its scope is now within the Object named ```objectName```.
 
-# Main Class
+# Example
 ```scala
-def main(args: Array[String]): Unit = {
+def (args: Array[String]): Unit = {
   println("Game Over");
 }
 ```
