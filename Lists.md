@@ -59,7 +59,23 @@ List(5, 6, 7, 2, 3, 4)
 ```
 
 # List Buffer
+## Creation
 you have to import ```scala.collection.mutable.ListBuffer``` into your script at the top.  This basically makes a List immutable
+
+```
+var name = ListBuffer()
+
+```
+## Append
+ListBuffer += item (Add to end)
+item +=: listBuffer (Add to Start)
+
+## Remove
+"Buffers" the elements out of List 
+ListBuffer -= (element)
+
+Remove Specific Index
+ListBuffer.remove(0)
 
 # Delete List
 
