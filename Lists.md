@@ -11,9 +11,11 @@ List(1, 2, 3)
 ```
 
 # Append to List
+You can append to a List.  Since Lists are immutable as mentioned you would have to create another Variable and store a previous list plus the Element that you want to add. 
 ```scala
 val lst1 = List(1,2,3)
 val lst2 = lst1 :+ 4
+val lst3 = lst2 +: 0
 println(lst1)
 println(lst2)
 ```
@@ -21,7 +23,7 @@ println(lst2)
 List(1, 2, 3)
 List(1, 2, 3, 4)
 ```
-
+* ```:+``` operator adds an Element to the end
 ```scala
 val lst1 = List(1,2,3)
 val lst2 = lst1 :+ List(4,5,6)
