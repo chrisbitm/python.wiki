@@ -6,7 +6,7 @@ Welcome to my Wiki.  [Work in Progress]
 * [[Data Types | Data Types]]
 * [[Immutable vs Mutable | Immutable vs Mutable]]
 * [[Comments | Comments]]
-* [[Methods and Functions]]
+* [[Functions | Functions]]
 
 * [[Output | Output]]
   * [[Concatenate | Concatenate]]
