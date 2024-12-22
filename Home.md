@@ -13,6 +13,7 @@ Welcome to my Wiki.  [Work in Progress]
 
 ## Functions
 * [[Main| Main]]
+* [[Function Calls | Function Calls]]
 * [[Positional Arguments | Positional Arguments]]
 
 * [[Output | Output]]
