@@ -3,7 +3,7 @@ Welcome to my Wiki.  [Work in Progress]
 
 # Scala
 ## Introduction.  
-* [[Installation | Installing Scala]]
+* [[Installing JRE and Scala | Installing Scala]]
 
 
 ## Things to know before diving in
