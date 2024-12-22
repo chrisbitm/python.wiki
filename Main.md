@@ -1,6 +1,6 @@
 A Function is defined as a block of code that performs a computation.  It can take inputs, known as Arguments or Parameters (Depending on who you talk to.  Functions encourage organization of code, for ease of readability as well as efficiency.
 
-Any computation has to be within the scope of a Function, and it must have a ```main``` for Scala to compile the program correctly.
+Every Scala program must have ```main``` Function in order for Scala to compile.  Otherwise, you will raise an error.
 
 # Example
 ```scala
@@ -8,7 +8,7 @@ def main(args: Array[String]): Unit = {
   println("Game Over");
 }
 ```
-* The code above declares a Function named main.  As it currently presents, it will output the words, Game Over, to the console.  If you are in an IDE or any Text Editor (eg: Notepad), you must put code inside some Function.  ```Unit``` is special and does not need a Return Statement at all.
+> If you are in an IDE or any Text Editor (VS Code, Notepad, et cetera), you must put code inside some Function.
 
 ## Returns
 ### Return Type
