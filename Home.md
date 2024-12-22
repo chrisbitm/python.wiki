@@ -13,4 +13,4 @@ Welcome to my Wiki.  [Work in Progress]
 * [String Interpolation](https://github.com/chrisbitm/python/wiki/String-Interpolation)<br />
 
 ## Data Structures
-* [[Lists | Lists]]
+* [[Lists | List]]
