@@ -1,4 +1,4 @@
-Scala has a list of datatypes that act as Built-In Objects.  There are two ways that Scala declares datatypes.  You can either manually set them (Explicit) or the compiler will automatically infer it by default (Implicit).
+Scala has a list of datatypes that act as Built-In Objects.  There are two ways that Scala declares datatypes.  You can either declare them (Explicit) or the compiler will automatically infer based on the Element used. (Implicit).
 
 ## Explicit
 ```scala
@@ -36,4 +36,4 @@ If a Whole Number is declared implicitly, then Scala will initialize an ```Int``
 
 When implicitly declaring, use ```D```,```F```, and ```L``` to specify the desired datatype as in the above example.  With that in mind, consider the limitations of those Datatypes.
 
-The reason why it is generally a good idea to declare expressions in an explicit manner is for memory optimization and efficiency.  Consider you have stored somebody's age to a immutable expression of ```x```.  It wouldn't make to store an age number as ```x``` in RAM with an ```Int``` Datatype since no one lives to be over 2 billion years old.  In this case, ```Byte``` would suffice.
+The reason why it is generally a good idea to declare expressions in an explicit manner is for memory optimization and efficiency.  Consider you have stored somebody's age to an immutable Variable of ```x```.  It wouldn't make sense to store an age number as ```x``` in RAM with an ```Int``` Datatype since no one lives to be over 2 billion years old.  In this case, ```Byte``` would suffice.
