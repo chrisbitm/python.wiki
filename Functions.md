@@ -1,10 +1,8 @@
-You may hear Methods and Functions being interchangeable terms, but there is a slight difference between them.
+A Function is defined as a block of code that performs a computation.  It can take inputs, known as Arguments or Parameters (Depending on who you talk to.  Functions encourage organization of code, for ease of readability as well as efficiency.
 
-A Function is defined as a block of code that performs a computation.  It can take inputs, known as Arguments or Parameters; and can return a result as Output depending on its Use Case.  Functions encourage organization of code, for ease of readability as well as efficiency. 
+Any computation has to be within the scope of a Function, and it must have a ```main``` for Scala to compile the program correctly.
 
-Likewise, a Method is a Function that is associated with an Object or a Class. However, it only defines behavior that can be executed on that Object or Class.
-
-# As a Function
+# Example
 ```scala
 def main(args: Array[String]): Unit = {
   println("Game Over");
