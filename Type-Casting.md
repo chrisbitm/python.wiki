@@ -3,9 +3,9 @@ Type Casting is where you can convert one Datatype to another.  This is also kno
 # Finding out the DataType
 ```scala
 var b = 50;
-println(b.getClass.getName)  // int 
+println(b.getClass.getName)
 ```
-* Use ```getClass.getName``` to check the Datatype of whatever is declared.
+* In the above Example, ```var b``` is of Int Datatype.
 
 # Converting Datatypes
 **Byte <=> Short <=> Int <=> Long <=> Float <=> Double**
