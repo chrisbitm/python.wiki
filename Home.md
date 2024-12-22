@@ -2,7 +2,11 @@
 Welcome to my Wiki.  [Work in Progress]
 
 # Scala
-## Introduction.  Things to know before diving in
+## Introduction.  
+* [[Installation | Installing Scala]]
+
+
+## Things to know before diving in
 * [[Data Types | Data Types]]
 * [[Immutable vs Mutable | Immutable vs Mutable]]
 * [[Comments | Comments]]
