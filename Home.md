@@ -2,7 +2,7 @@
 Welcome to my Wiki.  [Work in Progress]
 
 # Scala
-## Things to know before diving in
+## Introduction.  Things to know before diving in
 * [[Data Types | Data Types]]
 * [[Immutable vs Mutable | Immutable vs Mutable]]
 * [[Comments | Comments]]
