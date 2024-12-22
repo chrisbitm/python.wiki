@@ -4,32 +4,9 @@ A Function is defined as a block of code that performs a computation.  It can ta
 
 Likewise, a Method is a Function that is associated with an Object or a Class. However, it only defines behavior that can be executed on that Object or Class.
 
-# Syntax
-## As a Function
-```
-def functionName(parameters): [Return type] = {
-    statements go here...
-    return [statement]
-}
-```
-* ```def``` is a keyword the defines a Function.
-* ```functionName``` is the name of the function.
-* ```(parameters):``` is whatever arguments that you want to pass.
-* ```Return type``` and ```return [statement]``` is telling the program what to return.  The ```return [statement]``` must be of the same Datatype as the Return type or else an error is raised. 
-
-## As a Method
-```
-object ObjectName {
-    def functionName(parameters) : [return type] = {
-        statements go here...
-        return [statement]
-    }
-}
-```
-
-# Example
+# As a Function
 ```scala
-def (args: Array[String]): Unit = {
+def main(args: Array[String]): Unit = {
   println("Game Over");
 }
 ```
