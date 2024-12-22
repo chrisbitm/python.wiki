@@ -1,11 +1,9 @@
-A Function is defined as a block of code that performs a computation.  It can take inputs, known as Arguments or Parameters (Depending on who you talk to.  Functions encourage organization of code, for ease of readability as well as efficiency.
-
 Every Scala program must have ```main``` Function in order for Scala to compile.  Otherwise, you will raise an error.
 
 # Example
 ```scala
 def main(args: Array[String]): Unit = {
-  println("Game Over");
+  println("Game Over);
 }
 ```
 > If you are in an IDE or any Text Editor (VS Code, Notepad, et cetera), you must put code inside some Function.
