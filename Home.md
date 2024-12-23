@@ -10,6 +10,7 @@ Welcome to my Wiki.  [Work in Progress]
 * [[Data Types | Data Types]]
 * [[Immutable vs Mutable | Immutable vs Mutable]]
 * [[Comments | Comments]]
+* [[Type Casting]]
 
 ## Functions
 * [[Return Statement |Return Statement]]
