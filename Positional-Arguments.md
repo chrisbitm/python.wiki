@@ -1,1 +1,3 @@
-Positional Arguments 
+Positional Arguments refer to the method of passing Arguments to a Function or Method based on their position. Each argument is matched to a corresponding parameter in the order they appear.
+
+In Scala, positional arguments refer to the method of passing arguments to a function or method based on their position in the parameter list. Each argument is matched to a corresponding parameter in the order they appear. Here's a bit more detail:
