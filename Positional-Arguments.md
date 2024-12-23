@@ -23,7 +23,7 @@ def add(a: Byte, b: Byte): Byte = {
 }
 
 def main(args: Array[String]): Unit = {
-    val result: Byte = add( = 3,b = 4);
+    val result: Byte = add(b = 4, a = 3);
     print(result)
 }
 ```
