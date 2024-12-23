@@ -18,12 +18,11 @@ Welcome to my Wiki.  [Work in Progress]
 * [[Function Calls | Function Calls]]
 * [[Placement of Arguments]]
 
-* [[Output | Output]]
-  * [[Concatenate | Concatenate]]
-* [String Interpolation](https://github.com/chrisbitm/python/wiki/String-Interpolation)<br />
-
 ## Place Somewhere Else
 * [[Properties]]
+* [[Output | Output]]
+  * [[Concatenate | Concatenate]]
+  * [[String Interpolation]]
 
 ## Data Structures
 * [[Lists | List]]
