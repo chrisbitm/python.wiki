@@ -19,10 +19,12 @@ Welcome to my Wiki.  [Work in Progress]
 * [[Placement of Arguments]]
 
 ## Place Somewhere Else
+* [[Operators]]
 * [[Properties]]
-* [[Output | Output]]
-  * [[Concatenate | Concatenate]]
+* [[Print Statement]]
   * [[String Interpolation]]
+* [[Concatenate | Concatenate]]
+
 
 ## Data Structures
 * [[Lists | List]]
