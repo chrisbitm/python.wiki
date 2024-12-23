@@ -1,9 +1,13 @@
-Every Scala program must have a ```main``` Function.  Otherwise, an error will be raised, and the compile will fail.
+Every Scala program must have a ```main``` Function.  Otherwise, an error will be raised, and the compile will fail.  The ```main``` Function is an entry point for a Scala program.
 
-# Example
+# ```main``` Function
 ```scala
 def main(args: Array[String]): Unit = {
-  println("Game Over);
+  print("Game Over);
 }
 ```
-> If you are in an IDE or any Text Editor (VS Code, Notepad, et cetera), you must put code inside some Function.
+* ```def``` is a Keyword that defines a Function.
+* ```main``` is the name of the Function.
+* ```(args: Array[String]):``` is a parameter that represents the command-line arguments passed to the program.  This Parameter is also needed in order for any Scala program to be compiled.
+* ```Unit =``` is a Return Type that tells the program that the Function does not Return anything.
+* ```{ print("Game Over); }``` prints ```Game Over``` in the Console per the above example, but any code that you want can go between the Curly Brackets.
