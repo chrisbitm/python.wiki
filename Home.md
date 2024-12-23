@@ -12,7 +12,7 @@ Welcome to my Wiki.  [Work in Progress]
 * [[Comments | Comments]]
 
 ## Functions
-* [[Returns | Returns]]
+* [[Return Statement |Return Statement]]
 * [[Main| Main]]
 * [[Function Calls | Function Calls]]
 * [[Positional Arguments | Positional Arguments]]
