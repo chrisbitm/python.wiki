@@ -6,7 +6,7 @@ Welcome to my Wiki.  [Work in Progress]
 * [[Installing JRE and Scala | Installing Scala]]
 
 
-## Things to know before diving in
+## Memory Optimization / Memory Management
 * [[Data Types | Data Types]]
 * [[Immutable vs Mutable | Immutable vs Mutable]]
 * [[Comments | Comments]]
