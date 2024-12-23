@@ -16,7 +16,7 @@ Welcome to my Wiki.  [Work in Progress]
 * [[Return Statement |Return Statement]]
 * [[Main| Main]]
 * [[Function Calls | Function Calls]]
-* [[Positional Arguments | Positional Arguments]]
+* [[Placement of Arguments]]
 
 * [[Output | Output]]
   * [[Concatenate | Concatenate]]
