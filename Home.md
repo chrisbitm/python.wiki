@@ -22,5 +22,8 @@ Welcome to my Wiki.  [Work in Progress]
   * [[Concatenate | Concatenate]]
 * [String Interpolation](https://github.com/chrisbitm/python/wiki/String-Interpolation)<br />
 
+## Place Somewhere Else
+* [[Properties]]
+
 ## Data Structures
 * [[Lists | List]]
