@@ -1,20 +1,20 @@
-[WORK IN PROGRESS]
-
+A Print Statement is a command that displays any data as Output to the Console. It can be used for debugging and used to provide feedback or any results to the user.
 
 # print()
-The ```print``` statement will display text in the console keeping the carriage return in place.
+The ```print``` statement will display text in the console keeping the carriage return in place.  <br><br>
+[Input]
 ```scala
-/*
-**     Game Over5
-*/
-print("Game ");  
+print("Game");  
 print("Over");
-print(2+3);
 ``` 
-* Notice how there is a space after Game in the first statement and not space in between the number 5 and 'r' in the word Over.
+[Output]:
+```
+GameOver
+```
+* Notice how there is no space after Game in the first statement.
 
 # println()
-The ```println``` statement will display a line of text in the console and will break-to a New Line after the statement has been executed.
+The ```println``` statement will display text in the console and will break-to a New Line after the statement has been executed.
 ```scala
 /*
 **     Game Over
