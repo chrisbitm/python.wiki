@@ -1,29 +1,37 @@
-String Interpolation is a way to format Print Statements to give it a more desirable result.
-# + Operator
-```scala
-var name: String = "Yoda";
-var age: Short = 900;
+String interpolation is a feature in that allows you to embed expressions within String literals. This makes it easier to construct dynamic strings without the need for concatenation, improving both readability and maintainability of your code.
 
-println("My Name is " + name + " and I am " + age + " Years old.");
+# s-Interpolator
+The s-interpolator allows you to embed variable values and expressions directly into a String.
+
+## Example 1
+```scala
+val name: String = "Yoda";
+val age: Short = 900;
+
+print(s"My name is $name and I am $age years old.");
 ```
 ```
 My name is Yoda and I am 900 years old
 ```
-# s-Interpolator
-There are various ways to format print statements.  One is arbitrary expressions and Calculation.
+* Notice a `$` next to the Variables `name` and `age` in the `print` statement
+
+## Example 2
 ```scala
 println(s"100 times 3 = ${100 * 3}")
 ```
 ```
 100 times 3 = 300
 ```
-It also works to display price.
+* It also works to Output Arithmetic Expression.  Do not forget to enclose the Expression inside `{}`
+
+## Example 3
 ```scala
 println(s"This book costs $$12.55!")
 ```
 ```
 This book costs $12.55!
 ```
+* If you want to display Currency with a Dollar Sybol.  You must use a double `$$` due to the Character being a delimiter.
  
 ```scala
  var name: String = "Yoda";
@@ -40,7 +48,9 @@ Game Over for you!
 
 
 # f-Interpolator
-Prepending an 'f' inside both a ```print()``` and ```println``` statement, you append a ```%``` Operator followed by an ```s```, ```d``` or ```f```.
+The f-interpolator is used for creating formatted strings. It allows you to embed expressions within string literals and format them in a way that's similar to `printf`. This is particularly useful when you need precise control over the output format of numbers, dates, and other datatypes.
+
+
 ```scala
 val name = "Alice";
 val bookCost = 877.99;
