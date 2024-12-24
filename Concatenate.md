@@ -1,19 +1,23 @@
 Concatenation refers to the process of joining two or more strings into a single string of data. This is a common operation when dealing with text and string manipulation. Different programming languages offer various ways to concatenate strings.
 
 # + Operator
-Concatenate doesn't add Numbers together, even if the Numbers are interpreted as Strings.
+Although, `+` is an Arithmetic Operator, it can also be used to Concatenate Strings together.  It will also Join Numbers together if they are interpreted as Strings.
 ```scala
-val str1 = "Good";
-val str2 = "Bye";
-val num1 = "123";
-val num2 = "456";
+val str1: String = "Good";
+val str2: String = "Bye";
+val num1: String = "123";
+val num2: String = "456";
 
 println(str1 + str2);
+println(str2 + str1);
 println(num1 + num2);
+println(num2 + num1);
 ```
 ```
 GoodBye
+ByeGood
 123456
+456123
 ```
 * Notice that there is no space between `Good` and `Bye`
 * Instead of the mathematical expression `123 + 456`, it is combining `123` and `456` into one String.
