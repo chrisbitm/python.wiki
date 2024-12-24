@@ -42,6 +42,7 @@ println( str2.concat(str1) );
 println( num1.concat(num2) );
 println( num2.concat(num1) );
 ```
+```
 GoodBye
 ByeGood
 123456
