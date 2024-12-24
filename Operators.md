@@ -2,11 +2,20 @@ An Operator is a Keyword that tells the compiler or interpreter to perform a spe
 
 ## Arithmetic
 ```scala 
-val a = 2 + 2;    // 2
-val b = 2 - (-3); // 5
-val c = 3 * 3;    // 9
-val d = 60 / 5;   //12
-val e = 15 / 6;   // 3
+// a = 4
+val a = 2 + 2; // a: Int = 4
+
+// b is (-5)
+val b = 2 - (-3);
+
+// c = 9
+val c = 3 * 3;
+
+// d = 60
+val d = 60 / 5;
+
+// e = 3
+val e = 15 % 6;
 ```
 * ```+``` is Addition.  2 + 2 = 4.
 * ```-``` is Subtraction.  2 - (-3) = 5.
@@ -26,10 +35,10 @@ x %= 1; // 0
 ```
 * ```x = 5``` at the start.
 * ```x += 1``` is the same as saying ```x = x + 1```.  The answer is 6 because ```5 + 1= 6```
-* ```x -= 1``` is the same as saying ```x = x - 1```.  The answer is 4 because ```6 - 1 = 5```
-* ```x *= 1``` is the same as saying ```x = x * 1```.  The answer is 6 because ```5 x 1= 5```
-* ```x /= 1``` is the same as saying ```x = x / 1```.  The answer is 6 because ```5 / 1= 5```
-* ```x %= 1``` is the same as saying ```x = x % 1```.  The answer is 6 because ```5 % 1= 0```
+* ```x -= 1``` is the same as saying ```x = x - 1```.  The answer is 5 because ```6 - 1 = 5```
+* ```x *= 1``` is the same as saying ```x = x * 1```.  The answer is 5 because ```5 x 1= 5```
+* ```x /= 1``` is the same as saying ```x = x / 1```.  The answer is 5 because ```5 / 1= 5```
+* ```x %= 1``` is the same as saying ```x = x % 1```.  The answer is 0 because there is no remainder.
 
 ## Comparison 
 ``` scala
@@ -43,7 +52,12 @@ x > y;   // false
 x >= y;  // false
 x <= y;  // true
 ```
-
+* `x == y` 5 is NOT equal to 6
+* `x != y` 5 IS NOT equal 
+* x < y;   // true
+* x > y;   // false
+* x >= y;  // false
+* x <= y;  // true
 | Operator | Description | Example |
 | :---: | :---: | :---: |
 | && | Is Equal | 5 == 5 
