@@ -8,7 +8,9 @@ Comments are code that isn't read when executed.  .There are two ways to do this
 /*
  * These are
  * lines of
- * comments
+ * comments.
+ * Everything between
+ * / will not execute.
  *
  */
 ```
