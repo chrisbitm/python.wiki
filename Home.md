@@ -13,8 +13,8 @@ Welcome to my Wiki.  [Work in Progress]
 * [[Type Casting]]
 
 ## Functions
-* [[Return Statement |Return Statement]]
-* [[Main| Main]]
+* [[Main]]
+* [[Return Statement]]
 * [[Function Calls | Function Calls]]
 * [[Placement of Arguments]]
 
