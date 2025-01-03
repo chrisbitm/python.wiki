@@ -39,5 +39,5 @@ println(d.getClass.getName);  // double
     
 b = d.toByte
 println(b);  // 50
-println{b.getClass.getName}; // Back to Byte Datatype
+println{b.getClass.getName}; // Byte Datatype
 ```
