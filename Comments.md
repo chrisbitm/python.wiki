@@ -9,9 +9,10 @@ Comments are code that isn't read when executed.  .There are two ways to do this
  * These are
  * lines of
  * comments.
- * Everything between
- * / will not execute.
- *
+ * -----------
+ * blah blah
+ * blah bah blah.
+ * blah
  */
 ```
 
