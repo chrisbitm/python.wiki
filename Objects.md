@@ -5,15 +5,12 @@ object Greet {
    def toGreet(): String = {
       return ("Hello")
    }
-   def main(args: Array[String]): Unit = {
-      var greeting = toGreet()
-      print(greeting)
-   
-   }
 }
-```
-```
-Hello
+def main(args: Array[String]): Unit = {
+   var greeting = Greet.toGreet()
+   print(greeting)
+
+}
 ```
 * ```object Greet``` defines the Object's Name.  It acts as a single instance of a class.  The Main Method along with any Functions to pass will go in here.  The name must start with a Capital Letter.
 * ```def toGreet``` is a function that has a String Return Type and returns ```greeting```.
