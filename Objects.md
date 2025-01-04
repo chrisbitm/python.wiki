@@ -2,19 +2,18 @@ An Object acts as a single instance.  An Object is an instance of a Class.
 # Objects
 ```scala
 object Greet {
-    def toGreet(greeting: String): String = {
-        return greeting
-    }
-    
-    def main(args: Array[String]): Unit = {
-        var greeting = "Good Morning"
-        var g1 = toGreet(greeting)
-        println(g1)
-    }
+   def toGreet(): String = {
+      return ("Hello")
+   }
+   def main(args: Array[String]): Unit = {
+      var greeting = toGreet()
+      print(greeting)
+   
+   }
 }
 ```
 ```
-Good Morning
+Hello
 ```
 * ```object Greet``` defines the Object's Name.  It acts as a single instance of a class.  The Main Method along with any Functions to pass will go in here.  The name must start with a Capital Letter.
 * ```def toGreet``` is a function that has a String Return Type and returns ```greeting```.
