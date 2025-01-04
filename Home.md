@@ -12,8 +12,9 @@ Welcome to my Wiki.  [Work in Progress]
 * [[Comments | Comments]]
 * [[Type Casting]]
 
-## Functions
+## Objects and Functions
 * [[Main]]
+* [[Objects]]
 * [[Return Statement]]
 * [[Function Calls | Function Calls]]
 * [[Placement of Arguments]]
