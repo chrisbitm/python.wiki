@@ -8,9 +8,7 @@ jane|smith|female|321 street|555-4321
 bill|gates|male|987 street|555-9876
 ```
 
-# Loading Data into Pandas
-
-## Loading a txt File and Comma-Separated Values (CSV) File.
+# Loading a txt File and Comma-Separated Values (CSV) File.
 Assuming you saved the above code into a text editor such as Notepad.exe, you can use the below code to transform the data.
 ```Python
 import pandas as pd
@@ -28,7 +26,7 @@ print(df)
 **If you choose to omit a variable when importing Pandas, you would have to use the snippet** `pandas.read_csv` **contrary to the example above.**
 
 ## Loading an Excel file
-If you have an Microsoft Excel File, 
+If you have an Microsoft Excel File, you use a different Property.
 ```Python
 import pandas
 
