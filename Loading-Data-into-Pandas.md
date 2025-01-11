@@ -1,4 +1,4 @@
-Depending how you would want to load a file into Pandas, you need to inspect the file to determine what is used as a Delimiter.  A Delimiter is one or more characters that separate Strings of Text.  You specify this with either the `delimiter` or `sep` Variable.  If none is specified, the Module will interpret each cell of data with a comma by default.
+If you have a Text File or a Comma-Separated File (CSV) Pandas, you need to inspect the file to determine what is used as a Delimiter.  A Delimiter is one or more characters that separate Strings of Text.  You specify this with either the `delimiter` or `sep` Variable.  If none is specified, the Module will interpret each cell of data with a comma by default.
 
 # Example of Delimiter file 
 ```
@@ -10,7 +10,7 @@ bill|gates|male|987 street|555-9876
 
 # Loading Data into Pandas
 
-## Loading a txt File and Comma-Separated (CSV) File.
+## Loading a txt File and Comma-Separated Values (CSV) File.
 Assuming you saved the above code into a text editor such as Notepad.exe, you can use the below code to transform the data.
 ```Python
 import pandas as pd
@@ -25,24 +25,10 @@ print(df)
   * `pd.read_csv` is a Method used to read a Comma-Separated (CSV) file in Python.
   * `(Location\\of\\txt\\file)` is the location of the CSV file stored on your device.
 
-## Loading a CSV File
-The code  
-```Python
-import pandas as pd
-
-df = pd.read_csv("Location\\of\\csv\\file.csv", sep="|")
-print(df)
-```
-
-
-**If you choose to omit a variable when importing Pandas, you would have to use the snippet** `df = pd.read_csv(Location\\of\\csv\\file)` **contrary to the example above.**
-
-
-
-
-
+**If you choose to omit a variable when importing Pandas, you would have to use the snippet** `pandas.read_csv` **contrary to the example above.**
 
 ## Loading an Excel file
+If you have an Microsoft Excel File, 
 ```Python
 import pandas
 
