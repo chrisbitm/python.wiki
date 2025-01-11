@@ -3,7 +3,7 @@ Welcome to my Wiki.  [Work in Progress]
 
 # Python
 ## Pandas
-* [[Pandas Cheat Sheet]]
+* [[Loading Data into Pandas]]
 
 # Scala
 ## Introduction.  
