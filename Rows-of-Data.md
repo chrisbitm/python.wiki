@@ -3,22 +3,28 @@ If you ever used a Terminal (Or Command Prompt, Console) on a Unix Machine, you 
 
 ## Head
 ```python
+# Modules
 import pandas
 
-df = pandas.read_csv("C:\\Users\\Christopher Brill\\Desktop\\wiki.csv", sep="|")
-
+# Expressions
+df = pandas.read_csv(Location of File, sep="xxx")
 anfang = df.head()
 
+# Statements
 print(anfang)
 ```
 ## Tail
 ```python
+# Modules
 import pandas
 
-df = pandas.read_csv("C:\\Users\\Christopher Brill\\Desktop\\wiki.csv", sep="|")
-
+# Expressions
+df = pandas.read_csv(Location of File, sep="xxx")
 ende = df.tail()
 
+# Statements
 print(ende)
 ```
-In both of the above Examples, if you do not pass a Parameter (Number of rows), you will get either the First Five or Last Five Rows by default.
+In both of the above Examples, if you do not pass a Parameter (Number of rows), Output will either be the First or Last Five Rows by default.  Contrary to the above, replace Value `xxx` with proper Delimiter
+
+Also, you can just use `print(df)` Statement but it won't display all the Data if the File has many Rows of Data.
