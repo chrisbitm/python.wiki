@@ -34,12 +34,6 @@ df = pandas.read_excel(Location of Excel File)
 print(df)
 ```
 
-### First / Last Ten Rows
-```Python
-print( df.head(10) )
-print( df.tail(10) )
-```
-
 ### List Headers (Column Names)
 ```Python
 print( df.columns )
