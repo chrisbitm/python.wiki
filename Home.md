@@ -3,7 +3,9 @@ Welcome to my Wiki.  [Work in Progress]
 
 # Python
 ## Pandas
+### Getting Started
 * [[Loading Data into Pandas]]
+### Reading Data into Pandas
 * [[Reading Data in Pandas]]
 
 # Scala
