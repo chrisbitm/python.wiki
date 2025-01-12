@@ -9,6 +9,8 @@ Welcome to my Wiki.  [Work in Progress]
 * [[Beginning / End of File]]
 * [[Header Names]]
   * [[Ind. Data]]
+### Arrays
+* [[Series]]
 
 # Scala
 ## Introduction.  
