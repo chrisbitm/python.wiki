@@ -8,7 +8,7 @@ Welcome to my Wiki.  [Work in Progress]
 ### Reading Data in Pandas
 * [[Beginning / End of File]]
 * [[Header Names]]
-  * [[Retrieving Ind. Data]]
+  * [[Ind. Data]]
 
 # Scala
 ## Introduction.  
