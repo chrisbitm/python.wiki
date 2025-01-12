@@ -25,6 +25,6 @@ ende = df.tail()
 # Statements
 print(ende)
 ```
-In both of the above Examples, if you do not pass a Parameter (Number of rows), Output will either be the First or Last Five Rows by default.  Contrary to the above, replace Value `xxx` with proper Delimiter.  If the Delimiter is a Comma, you needn't worry about passing a Value to `sep` since `,` is default. 
+In both of the above Examples, if you do not pass a Parameter (Number of rows), Output will either be the First or Last Five Rows by default.  Contrary to the above, replace Value `xxx` with proper Delimiter.  If the Delimiter is a Comma, you needn't worry about passing a Value to `sep` since the Character is default Delimiter to Pandas. 
 
 Also, you can just use `print(df)` Statement but it won't display all the Data if the File has many Rows of Data.
