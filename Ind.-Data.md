@@ -1,4 +1,4 @@
-If you know the names of the Columns, you can easily retrieve Data from Rows of individual (ind.) Column Data from Criteria that you specify.
+If you know the names of the Columns, you can easily retrieve Data from individual (ind.) Criteria (Column Data) that you specify.
 
 Assume you have loaded a Dataset in Python that contains the Columns: First Name, Age, Phone No. 
 # Single Column Approach
