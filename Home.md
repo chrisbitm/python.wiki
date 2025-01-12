@@ -6,7 +6,7 @@ Welcome to my Wiki.  [Work in Progress]
 ### Getting Started
 * [[Loading Data into Pandas]]
 ### Reading Data in Pandas
-* [[Reading Data in Pandas]]
+* [[Viewing Rows of Data]]
 
 # Scala
 ## Introduction.  
