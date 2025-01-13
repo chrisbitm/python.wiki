@@ -6,7 +6,8 @@ Welcome to my Wiki.  [Work in Progress]
 * [[Loading Data into Pandas]]
 * [[Beginning / End of File]]
 * [[Header Names]]
-* [[Ind. Data]]
+* [[Column Data]]
+* [[Row Data]]
 
 * [[Series]]
 
