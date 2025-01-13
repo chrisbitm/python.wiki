@@ -16,7 +16,7 @@ import pandas as pd
 df = pd.read_csv("Location\\of\\file", sep = "|")
 print(df)
 ```
-* `import pandas as pd` will allow you to use the Pandas Module in your Script.
+* `import pandas as pd` will allow you to use the Pandas Module.  `pd` is a defined alias as declared with `as` keyword
 * The Module is passed to the Variable is used to access its Methods instead of `pandas` for ease of use.
 * `df = pd.read_csv(Location of csv file)`
   * `df` is the name of a Variable for the Data Frame.  This can be named anything you want.  For convention purposes, `df` is best practice.
