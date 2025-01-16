@@ -1,7 +1,10 @@
+[Under Construction]
+
 # About
-Welcome to my Wiki.  [Work in Progress]
+Welcome to my Wiki. 
 
 # Python
+* Working with Lists
 ## Pandas
 * [[Loading Data into Pandas]]
 * [[Beginning / End of File]]
