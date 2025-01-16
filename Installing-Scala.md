@@ -8,7 +8,7 @@ Before installing Scala, you must install the Java Runtime Environment (JRE).  I
 **2.  Select Open to run the Executable (.exe) file. You can click on Save As to download the file to manually install at a later time if desired.** <br>
 ![Screenshot 2024-12-22 012049](https://github.com/user-attachments/assets/a3f2c1ea-4259-463c-9155-988fa81243ed)
 
-**3.  Select Install.** <br>
+**3.  Select Install.  Select the Checkbox if you wish to change the Destination Folder.** <br>
 ![Screenshot 2024-12-22 011615](https://github.com/user-attachments/assets/3005c593-ee86-4bef-9f9d-dfbbf3bfee46)
 
 **4. It may take a few minutes to install.  You can also upgrade future versions this way.** <br>
