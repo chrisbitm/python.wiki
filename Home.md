@@ -14,6 +14,8 @@ Welcome to my Wiki.
 
 * [[Series]]
 
+* Hypothesis Testing
+
 # Scala
 ## Introduction.  
 * [[Installing JRE and Scala | Installing Scala]]
