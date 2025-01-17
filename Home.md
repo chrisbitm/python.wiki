@@ -14,7 +14,7 @@ Welcome to my Wiki.
 
 * [[Series]]
 
-* Hypothesis Testing
+## Numpy
 
 # Scala
 ## Introduction.  
