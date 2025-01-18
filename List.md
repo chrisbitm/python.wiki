@@ -1,6 +1,5 @@
 Lists in Scala are immutable.  This means that you cannot make changes to it.  You also cannot delete elements from it.
 
-# Creation
 ```scala
 val lst1 = List(1,2,3)
 println(lst1)
