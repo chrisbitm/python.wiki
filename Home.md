@@ -3,6 +3,9 @@
 # About
 Welcome to my Wiki. 
 
+# Windows Powershell
+* Arrays
+
 # Python
 * Working with Lists
 ## Pandas
