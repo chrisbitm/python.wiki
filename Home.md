@@ -27,7 +27,6 @@ Welcome to my Wiki.
 ## Memory Optimization / Memory Management
 * [[Data Types | Data Types]]
 * [[Immutable vs Mutable | Immutable vs Mutable]]
-* [[Comments | Comments]]
 * [[Type Casting]]
 
 ## Objects and Functions
@@ -43,7 +42,7 @@ Welcome to my Wiki.
 * [[Print Statement]]
   * [[String Interpolation]]
 * [[Concatenate | Concatenate]]
-
+* [[Comments]]
 
 ## Data Structures
 * [[Lists | List]]
