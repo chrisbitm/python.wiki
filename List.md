@@ -6,7 +6,7 @@ println(lst1)
 ```
 
 # Adding to the List
-Since Lists are immutable as mentioned you cannot add to it.  However, you have to create a new List to either prepend or append new Elements to it and store it within another Variable.
+You have to assign a new List to a Variable in order to add Elements to it.
 
 ## Prepend
 ```scala
@@ -14,6 +14,28 @@ val lst1 = List(1,2,3)
 val lst2 = 0 +: lst1
 println(lst1)
 println(lst2)
+```
+* Use the `+:` to add 
+
+If you want to add 
+
+
+You can also use the `::` to Concatenate multiple Expressions together.
+
+```scala
+val lst2 = List(2,3,4);
+val lst3 = List(5,6,7);
+val lst4 = List(0,1);
+val lst1 = lst4 :: lst2 :: lst3;
+println(lst1);
+```
+Or, you can just add an individual Element.
+```scala
+val list = List(2, 3, 4)
+val result = 1 :: list
+
+// Output: List(1, 2, 3, 4)
+println(reslut)
 ```
 
 ## Append
@@ -26,7 +48,8 @@ println(lst2)
 println(lst3)
 ```
 
-# Combine multiple Elements into one List
+You can also use the `++` Operator to combine (Or Concatenate) multiple Lists into one.
+
 ```scala
 val lst1 = List(1,2,3)
 val lst2 = List(4,5,6)
@@ -35,12 +58,6 @@ val lst4 = lst1 ++ lst2 ++ lst3
 println(lst4)
 ```
 
-# Operator `:::`
-You can also either prepend or append in sequence with a triple colon. ```::```
-```scala
-val lst2 = List(2,3,4);
-val lst3 = List(5,6,7);
-val lst4 = List(0,1);
-val lst1 = lst4 ::: lst2 ::: lst3;
-println(lst1);
-```
+
+
+In the above example, notice where the `+` symbol is positioned in the code.  That is hint on remembering the structure when it comes to Prepending versus Appending Elements.
