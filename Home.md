@@ -20,8 +20,6 @@ Welcome to my Wiki.
 
 * [[Series]]
 
-## Numpy
-
 # Scala
 ## Introduction.  
 * [[Installing JRE and Scala | Installing Scala]]
