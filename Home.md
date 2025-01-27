@@ -8,6 +8,9 @@ Welcome to my Wiki.
 
 # Python
 * Working with Lists
+
+## Numpy
+* 
 ## Pandas
 * [[Loading Data into Pandas]]
 * [[Beginning / End of File]]
