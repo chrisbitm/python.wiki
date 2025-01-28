@@ -10,7 +10,7 @@ Welcome to my Wiki.
 * Working with Lists
 
 ## NumPY
-* [[NumPY Introduction | Introduction]]
+* [[Introduction | NumPy Introduction]]
 
 
 
