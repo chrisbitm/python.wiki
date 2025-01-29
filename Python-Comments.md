@@ -3,7 +3,7 @@ Comments are a way to add notes or explanations to your Code. It is incredibly u
 In Python, Comments are written using the `#` symbol and everything after it is omitted from execution.
 
 
-### Single-Line Comments
+# Single-Line Comments
 You can have the Comment above or next to code or both if you prefer.
 
 ```Python
@@ -18,4 +18,4 @@ b = 6
 print(a+b) # <- Output: 9
 ```
 
-### Multi-Line Comments
+# Multi-Line Comments
