@@ -7,17 +7,17 @@ Welcome to my Wiki.
 * Arrays
 
 # Python
-* [[Variables | Python Variables]]
-
-
 * Working with Lists
 
 ## NumPY
-* [[Introduction | NumPy Introduction]]
+* [[Introduction | Python NumPy Introduction]]
 
 
 
 ## Pandas
+* [[Introduction | Pandas Introduction]]
+* [[DataFrames | Python Pandas DataFrames]]
+--------------------------------
 * [[Loading Data into Pandas]]
 * [[Beginning / End of File]]
 * [[Header Names]]
@@ -25,8 +25,6 @@ Welcome to my Wiki.
 * [[Row Data]]
 
 * [[Series]]
-* [[DataFrame | Python Pandas DataFrame]]
-
 # Scala
 ## Introduction.  
 * [[Installing JRE and Scala | Installing Scala]]
