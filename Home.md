@@ -7,6 +7,9 @@ Welcome to my Wiki.
 * Arrays
 
 # Python
+* [[Variables | Python Variables]]
+
+
 * Working with Lists
 
 ## NumPY
