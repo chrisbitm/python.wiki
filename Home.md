@@ -8,6 +8,7 @@ Welcome to my Wiki.
 
 # Python
 * [[Variables | Python Variables]]
+  * [[Type Casting | Python Type Casting]]
 
 * Working with Lists
 
