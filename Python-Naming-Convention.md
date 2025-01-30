@@ -1,4 +1,4 @@
-Below are Naming Conventions with detailed explanations followed by examples of each.  in Python are crucial for several reasons:
+Below are Naming Conventions with detailed explanations followed by examples of each:
 
 ## Variable and Function Names
 Use Lowercase Letters with Words separated by Underscores.  This is called Snake Case.
@@ -51,18 +51,18 @@ class Person:
 
 ```
 
+***
 ## Readability
 Consistent naming makes your code easier to read and understand. When names follow a common pattern, other developers (or even your future self) can quickly grasp what a variable or function represents.
 
-# Maintainability
+## Maintainability
 With clear and consistent names, it's easier to navigate and update your Codebase. It reduces the time spent figuring out what different parts of the code do.
 
-# Collaboration
+## Collaboration
 When working as a team, consistency ensures everyone is on the same page. It avoids confusion and makes it easier for multiple developers to contribute to the same project.
 
-# Debugging
+## Debugging
 It can help you quickly identify where things might be going wrong in your code.  You can more easily trace the flow of data and logic.
 
-# Standardization
+## Standardization
 Adhering to conventions like PEP 8 in Python creates a standard that everyone can follow, which fosters a shared understanding and best practices within the developer community.
-
