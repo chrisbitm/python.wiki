@@ -17,3 +17,4 @@ y = 43
 
 Once you have assigned a value, you can use the Variable for various Calculations, Functions, and a plethora of other Operations.
 
+Variables can store different types of Data, such as Numbers (Integers, Floats), Strings, Lists, and more. You don't need to declare the type of the Variable; Python automatically knows what type it is based on the value you assign.
