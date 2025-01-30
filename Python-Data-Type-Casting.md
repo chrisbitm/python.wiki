@@ -8,7 +8,7 @@ y = 3.5   #<-- y: 3.5 is Float
 z = x + y #<-- z: 13.5 is Float
 ```
 
-### Explicitly
+### Explicitly Casting
 You can also manually convert a Variable from one Data Type to another using predefined built-in Functions.
 
 ```Python
