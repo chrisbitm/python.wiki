@@ -6,3 +6,4 @@ name = "Alex"
 x = 40.23
 y = 50
 ```
+Once you have assigned a value, you can use the Variable for various Calculations, Functions, and a plethora of other Operations.
