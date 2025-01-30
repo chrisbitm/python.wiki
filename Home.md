@@ -7,6 +7,7 @@ Welcome to my Wiki.
 * Arrays
 
 # Python
+* [[Print Statement | Python Print Statement]]
 * [[Variables | Python Variables]]
   * [[Type Casting | Python Type Casting]]
 
