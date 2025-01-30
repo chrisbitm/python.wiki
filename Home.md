@@ -9,7 +9,7 @@ Welcome to my Wiki.
 # Python
 * [[Print Statement | Python Print Statement]]
 * [[Variables | Python Variables]]
-  * [[Type Casting | Python Type Casting]]
+  * [[Data Type Casting | Python Data Type Casting]]
 
 * Working with Lists
 
