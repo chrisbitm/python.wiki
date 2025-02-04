@@ -1,3 +1,5 @@
+[Under Construction]
+
 Scope refers to the region of the code where a variable is recognized and can be accessed. There are four types of scope in Python.  This is known as the LEGB Rule (Local, Enclosing, Global and Built-in).
 
 ## Global Scope
