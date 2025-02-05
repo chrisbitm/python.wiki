@@ -18,8 +18,7 @@ print(message)
 multi_line_string = """This is a
 multi-line string"""
 ```
-
-The Tripe Quote example above will probably not output the String to Console as intended. Using the Escape Character `\` will deem more positive results.  Using an Escape Character `\` will alleviate this problem if it arises.
+The Tripe Quote example above will probably not iterate the String to Console as intended. Using the Escape Character `\` will deem more positive results.
 
 ```python
 multi_line_string = """This is a \
