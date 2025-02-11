@@ -25,4 +25,4 @@ multi_line_string = """This is a \
 multi-line string"""
 ```
 
-As you can possbily already tell, `'John'` is the same as `"Jonn"
+As you can possbily already tell, `'John'` is the same as `"Jonn"`
