@@ -9,7 +9,7 @@ z = x + y
 ```
 
 ## Explicitly Casting
-You can also either declare a specific Data Type or manually convert a Variable from one Data Type to another using predefined built-in Functions.
+You can also either declare a specific Data Type or manually convert a Variable from one Data Type to another using built-in Functions.
 ```Python
 x = float(10)
 y = str(3)
