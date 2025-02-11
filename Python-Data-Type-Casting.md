@@ -1,15 +1,21 @@
 Type casting in Python is the process of converting one data type into another. It can be done either implicitly or explicitly.
 
 ## Implicit Casting
-Python automatically converts a variable from one type to another.
+Python doesn't need to be declared.  It knows what Data Type to assign based on the Criteria. 
 ```python
-x = 10    #<-- x: 10 is Int
-y = 3.5   #<-- y: 3.5 is Float
-z = x + y #<-- z: 13.5 is Float
+x = 10
+y = 3.5   
+z = x + y 
 ```
 
 ## Explicitly Casting
-You can also manually convert a Variable from one Data Type to another using predefined built-in Functions.
+You can also either declare a specific Data Type or manually convert a Variable from one Data Type to another using predefined built-in Functions.
+```Python
+x = float(10)
+y = str(3)
+z = int(3.5)
+```
+* Keep in mind that if you declare `z = int(3.5)` you will get a `3` as Output since the Number `3` is an Integer and not a Floating Number
 
 ```Python
 # Integer to float
