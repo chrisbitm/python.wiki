@@ -24,3 +24,5 @@ The Tripe Quote example above will probably not iterate the String to Console as
 multi_line_string = """This is a \
 multi-line string"""
 ```
+
+As you can possbily already tell, `'John'` is the same as `"Jonn"
