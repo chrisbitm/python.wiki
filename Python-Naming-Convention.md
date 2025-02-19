@@ -35,9 +35,16 @@ from this_package import that_module
 ```
 
 ## Private Variables and Methods:
-Use the Underscore `_` Character to indicate they are intended for internal use.
+```Python
+class MyClass:
+    def __init__(self, name):
+        self._name = name  # Private variable
 
-##  Special Methods:
+    def _private_method(self):
+        print("This is a private method")
+```
+
+## Special Methods:
 
 Use double underscores before and after the name (also known as "dunder" methods).
 ```Python
@@ -48,21 +55,4 @@ class Person:
     
     def __str__(self):
         return f"Person(Name: {self.name}, Age: {self.age})"
-
 ```
-
-***
-## Readability
-Consistent naming makes your code easier to read and understand. When names follow a common pattern, other developers (or even your future self) can quickly grasp what a variable or function represents.
-
-## Maintainability
-With clear and consistent names, it's easier to navigate and update your Codebase. It reduces the time spent figuring out what different parts of the code do.
-
-## Collaboration
-When working as a team, consistency ensures everyone is on the same page. It avoids confusion and makes it easier for multiple developers to contribute to the same project.
-
-## Debugging
-It can help you quickly identify where things might be going wrong in your code.  You can more easily trace the flow of data and logic.
-
-## Standardization
-Adhering to conventions like PEP 8 in Python creates a standard that everyone can follow, which fosters a shared understanding and best practices within the developer community.
