@@ -7,6 +7,9 @@ Welcome to my Wiki.
 * Arrays
 
 # Python
+## Good Practices
+* [[Naming Convention | Python Naming Convention]]
+* [[Comments | Python Comments]]
 * [[Print Statement | Python Print Statement]]
 * [[Variables | Python Variables]]
   * [[Data Type Casting | Python Data Type Casting]]
