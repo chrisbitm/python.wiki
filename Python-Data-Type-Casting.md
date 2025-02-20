@@ -8,31 +8,48 @@ y = 3.5
 z = x + y 
 ```
 
-## Explicitly Casting
-You can also either declare a specific Data Type or manually convert a Variable from one Data Type to another using built-in Functions.
-```Python
-x = float(10)
-y = str(3)
-z = int(3.5)
+## Explicit Casting
+
+### Converting a Value to an `int()`
+```python
+a = "10"
+b = int(a)
 ```
-* Keep in mind that if you declare `z = int(3.5)` you will get a `3` as Output since the Number `3` is an Integer and not a Floating Number
 
-```Python
-# Integer to float
-x = 5
-y = float(x)  # y will be 5.0
-
-# Float to integer
-a = 7.2
-b = int(a)  # b will be 7
-
-# Integer to string
-c = 10
-d = str(c)  # d will be '10'
-
-# String to integer
-e = '20'
-f = int(e)  # f will be 20
-
+### Converting a Value to a `float()`
+```python
+a = "10.5"
+b = float(a)
 ```
-* This ability to cast one Data Type has its uses as it helps ensure the correct operations and manipulations are performed.
+
+### Converts a Value to a `str()`
+```Python
+a = 10
+b = str(a)
+```
+### Converting a Value to a `list()`.
+```Python
+a = "hello"
+b = list(a)
+```
+* `b` will be of `list` Data Type and contain each letter as an Index
+
+### Converting a Value to a `tuple()`
+```python
+a = [1, 2, 3]
+b = tuple(a)
+```
+
+### Converting a Value to a `set()`
+```Python
+a = [1, 2, 2, 3, 3]
+b = set(a)
+```
+
+### Converting a Sequence of key-value pairs to a `dict()`ionary.
+```python
+a = [("name", "Alice"), ("age", 30)]
+b = dict(a)  # b will be {'name': 'Alice', 'age': 30} (dict)
+```
+
+The ability to cast one Data Type has its uses as it helps ensure the correct operations and manipulations are performed.
