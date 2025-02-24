@@ -6,4 +6,4 @@ def main(args: Array[String]): Unit = {
 }
 ```
 * ```str1``` stores the String ```Game Over```
-* The number of characters 
+* The number of characters that make the String is Outputted to Console 
