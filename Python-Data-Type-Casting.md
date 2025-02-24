@@ -49,7 +49,29 @@ b = set(a)
 ### Converting a Sequence of key-value pairs to a `dict()`ionary.
 ```python
 a = [("name", "Alice"), ("age", 30)]
-b = dict(a)  # b will be {'name': 'Alice', 'age': 30} (dict)
+b = dict(a)
 ```
 
 The ability to cast one Data Type has its uses as it helps ensure the correct operations and manipulations are performed.
+
+## Getting the Class (Type) of Data
+The `type()` Function is used to determine the Objects' Class.   When you pass an Object as an Argument to `type()`, it returns the Class Type of that Object.
+```Python
+print(type(42))            # <class 'int'>
+print(type(3.14))          # <class 'float'>
+print(type("Hello"))       # <class 'str'>
+print(type([1, 2, 3]))     # <class 'list'>
+print(type((1, 2, 3)))     # <class 'tuple'>
+print(type({'a': 1}))      # <class 'dict'>
+```
+```Python
+n = 42
+print(type(n))
+
+
+print(type(3.14))          # <class 'float'>
+print(type("Hello"))       # <class 'str'>
+print(type([1, 2, 3]))     # <class 'list'>
+print(type((1, 2, 3)))     # <class 'tuple'>
+print(type({'a': 1}))      # <class 'dict'>
+```
