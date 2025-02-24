@@ -1,7 +1,7 @@
 Type casting in Python is the process of converting one data type into another. It can be done either implicitly or explicitly.
 
 ## Implicit Casting
-Python doesn't need to be declared.  It knows what Data Type to assign based on the Criteria. 
+In Python, a Value doesn't need to be declared; it knows what Data Type to assign based on the Criteria. 
 ```python
 x = 10
 y = 3.5   
@@ -9,12 +9,15 @@ z = x + y
 ```
 
 ## Explicit Casting
-
+But, if you want to Declare a Value...
 ### Converting a Value to an `int()`
 ```python
 a = "10"
 b = int(a)
 ```
+* `a` holds a Value of `"10"`.  The Quotes deem it as a String despite being an Integer.
+* `b` changes the Type to `int()`.
+* You can declare `a = int(10)` but it is pointless to do so.  Just don't use Quotes.  This works for the below examples as well.
 
 ### Converting a Value to a `float()`
 ```python
@@ -32,7 +35,8 @@ b = str(a)
 a = "hello"
 b = list(a)
 ```
-* `b` will be of `list` Data Type and contain each letter as an Index
+* `b` will output ['h', 'e', 'l', 'l', 'o']
+* This only works for Strings 
 
 ### Converting a Value to a `tuple()`
 ```python
