@@ -1,3 +1,6 @@
+Below are reserved words that have a predefined meaning.
+
+They cannot be used as Identifiers (Variable Names, Function Names, etc.).
 
 | Keyword  |                Description                     |
 |----------|------------------------------------------------|
