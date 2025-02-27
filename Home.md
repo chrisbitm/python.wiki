@@ -45,7 +45,7 @@ Welcome to my Wiki.
 
 ## Memory Optimization / Memory Management
 * [[Data Types | Scala Data Types]]
-* [[Immutable vs Mutable | Immutable vs Mutable]]
+* [[Immutable vs Mutable Variables | Scala Immutable vs Mutable Variables]]
 * [[Data Type Casting| Scala: Data Type Casting]]
 
 ## Objects and Functions
