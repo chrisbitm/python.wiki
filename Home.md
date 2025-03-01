@@ -49,19 +49,19 @@ Welcome to my Wiki.
 * [[Data Type Casting| Scala: Data Type Casting]]
 
 ## Objects and Functions
-* [[Main]]
-* [[Objects]]
-* [[Return Statement]]
-* [[Function Calls | Function Calls]]
-* [[Placement of Arguments]]
+* [[Main | Scala Main]]
+* [[Objects | Scala Objects]]
+* [[Return Statement | Scala Return Statement]]
+* [[Function Calls | Scala Function Calls]]
+* [[Arguments | Scala Arguments]]
 
 ## Place Somewhere Else
-* [[Operators]]
-* [[Properties]]
-* [[Print Statement]]
+* [[Operators | Scala Operators]]
+* [[Properties | Scala Properties]]
+* [[Print Statement | Scala print() Statement]]
   * [[String Interpolation]]
-* [[Concatenate | Concatenate]]
-* [[Comments]]
+* [[Concatenate | Scala Concatenate]]
+* [[Scala Comments]]
 
 ## Data Structures
-* [[Lists | List]]
+* [[Lists | Scala Lists]]
