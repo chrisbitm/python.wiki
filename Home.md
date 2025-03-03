@@ -1,8 +1,5 @@
 [Under Construction]
 
-# About
-Welcome to my Wiki. 
-
 # Windows Powershell
 * Arrays
 
@@ -15,7 +12,6 @@ Welcome to my Wiki.
 * [[Print Statement | Python Print Statement]]
 * [[Variables | Python Variables]]
   
-
 ## Data Types
 * [[Finding the Data Type | Python Finding Data Type]]
 * [[Data Type Casting | Python Data Type Casting]]
