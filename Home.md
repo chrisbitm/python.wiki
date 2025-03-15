@@ -46,6 +46,7 @@
 
 ## Objects and Functions
 * [[Main Function | Scala Main Function]]
+  * [[Working with Command-Line Inputs | Scala Working with Command-Line Inputs]]
 * [[Objects | Scala Objects]]
 * [[Return Statement | Scala Return Statement]]
 * [[Function Calls | Scala Function Calls]]
