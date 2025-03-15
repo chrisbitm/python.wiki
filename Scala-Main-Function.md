@@ -1,6 +1,6 @@
-***
+
 In Scala, the main function serves as the entry point of a program, similar to other languages like Java. When you execute a Scala application, the runtime looks for this Function to begin execution.  This snippet of Code is the bare essentials needed to run any project.
-***
+
 ```scala
 def main(args: Array[String]): Unit = {
   print("Game Over);
