@@ -45,7 +45,7 @@
 * [[Data Type Casting| Scala Data Type Casting]]
 
 ## Objects and Functions
-* [[Main | Scala Main]]
+* [[Main Function | Scala Main Function]]
 * [[Objects | Scala Objects]]
 * [[Return Statement | Scala Return Statement]]
 * [[Function Calls | Scala Function Calls]]
