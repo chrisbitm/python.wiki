@@ -1,0 +1,2 @@
+The `main` Function needs to have a parameter wrapped in order for the Function to be recognized.  It tells the Interpreter where the Entry Point of a program is.
+This parameter is called `args: Array[String]`.  This parameter is expected by the Entry Point, like a signature to confirm that it is what it is supposed to be.  You will get errors 
