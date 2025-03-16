@@ -1,4 +1,4 @@
-The basic structure of an HTML document (Or HTML Skeleton), provides a foundation for creating web pages. It consists of several essential elements that establish the structure and define the content of the page.
+The basic structure of an HTML document provides a foundation for creating web pages. It consists of several essential elements that establish the structure and define the content of the page.
 
 ```HTML
 <!DOCTYPE html>
