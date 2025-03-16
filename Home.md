@@ -1,22 +1,49 @@
-[Under Construction]
+# [UNDER CONSTRUCTION]
+
+# About
+
+# HTML
+Hypertext Markup Language (HTML) is the standard mark-up language for documents designed to be displayed in a web browser.  It defines the content and structure of web content. <br />
+<br />
+Web browsers can either render HTML documents from a Web Server or from local storage and its purpose is to describe the structure of a Web Page. <br />
+<br />
+HTML elements are the building blocks of HTML pages.  It uses elements that are delineated by the use of tags, written using angle brackets `<>` and, the Web Browsers do not display the HTML tags. They are only used to interpret content on the page.<br />
+<br />
+Below is based on the current version, HTML 5
+
+* [[HTML Skeleton | HTML Skeleton]]
+
+# CSS
+
+# JavaScript
+
+# Batch
 
 # Windows Powershell
 * Arrays
 
 # Python
+Python is a high-level, general-purpose programming language.  Its design philosophy emphasizes code readability with the use of significant indentation. 
+ It supports multiple programming paradigms, including Structured, Object-Oriented and Functional Programming. <br />
+<br />
+Python 3 was release in 2008.  It is not backward compatible with previous versions.  Python 2, had its last release in 2020, which debuted in 2000.   
+
+## Getting Started
+
+
 ## Good Practices
+Adopting good practices is key to writing clean, efficient, and maintainable Python code. This section focuses on guidelines and techniques to help developers adhere to Pythonic principles, such as adhering to the PEP 8 style guide, employing meaningful variable names, leveraging Python's built-in libraries, and following modular design. These habits not only improve code quality but also foster collaboration and ensure scalability in projects.
 * [[Naming Convention | Python Naming Convention]]
 * [[Comments | Python Comments]]
 
 ## Basics
 * [[Print Statement | Python Print Statement]]
 * [[Variables | Python Variables]]
+* [[Lists | Python Lists]]
   
 ## Data Types
 * [[Finding the Data Type | Python Finding Data Type]]
 * [[Data Type Casting | Python Data Type Casting]]
-
-* Working with Lists
 
 ## NumPY
 * [[Introduction | Python NumPy Introduction]]
@@ -26,7 +53,6 @@
 ## Pandas
 * [[Introduction | Pandas Introduction]]
 * [[DataFrames | Python Pandas DataFrames]]
---------------------------------
 * [[Loading Data into Pandas]]
 * [[Beginning / End of File]]
 * [[Header Names]]
@@ -34,6 +60,9 @@
 * [[Row Data]]
 
 * [[Series]]
+
+# Java
+***
 # Scala
 ## Introduction.  
 * [[Installing JRE and Scala | Installing Scala]]
