@@ -3,12 +3,6 @@
 # About
 
 # HTML
-Hypertext Markup Language (HTML) is the standard mark-up language for documents designed to be displayed in a web browser.  It defines the content and structure of web content. <br />
-<br />
-Web browsers can either render HTML documents from a Web Server or from local storage and its purpose is to describe the structure of a Web Page. <br />
-<br />
-HTML elements are the building blocks of HTML pages.  It uses elements that are delineated by the use of tags, written using angle brackets `<>` and, the Web Browsers do not display the HTML tags. They are only used to interpret content on the page.<br />
-<br />
 Below is based on the current version, HTML 5
 
 * [[Simple HTML Document | HTML Simple HTML Document]]
