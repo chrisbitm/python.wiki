@@ -15,6 +15,7 @@ Below is based on the current version, HTML 5
 * [[Empty Elements | HTML Empty Elements]]
 * [[Headings | HTML Headings]]
 * [[Paragraphs | HTML Paragraphs]]
+* [[Anchors | HTML Anchors]]
 * [[Images | HTML Images]]
 * [[Advanced Skeleton | HTML Advanced Skeleton]]
 
