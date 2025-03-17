@@ -13,6 +13,7 @@ Below is based on the current version, HTML 5
 
 * [[Simple HTML Document | HTML Simple Document]]
 * [[Advanced Skeleton | HTML Advanced Skeleton]]
+* [[Headings | HTML Headings]]
 
 # CSS
 
