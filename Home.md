@@ -12,9 +12,10 @@ HTML elements are the building blocks of HTML pages.  It uses elements that are 
 Below is based on the current version, HTML 5
 
 * [[Simple HTML Document | HTML Simple Document]]
+* [[Empty Elements | HTML Empty Elements]]
 * [[Headings | HTML Headings]]
 * [[Paragraphs | HTML Paragraphs]]
-* [[Empty Elements | HTML Empty Elements]]
+* [[Images | HTML Images]]
 * [[Advanced Skeleton | HTML Advanced Skeleton]]
 
 
