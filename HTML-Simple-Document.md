@@ -4,13 +4,11 @@ HTML stands for Hyper Text Markup Language.  It is considered the standard marku
 <!DOCTYPE html>
 <html>
 <head>
-<title>Page Title</title>
+    <title>Page Title</title>
 </head>
 <body>
-
-<h1>My First Heading</h1>
-<p>My first paragraph.</p>
-
+    <h1>My First Heading</h1>
+    <p>My first paragraph.</p>
 </body>
 </html>
 ```
@@ -28,3 +26,6 @@ Most HTML element follows this pattern:
 ```
 <tag name> Content goes here </tag name>
 ```
+
+**Everything in the `<body>` box below is what the user sees. <br />**
+![image](https://github.com/user-attachments/assets/3f6fd935-4aa8-4821-afa1-26b1d69a0dc9)
