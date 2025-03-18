@@ -1,7 +1,29 @@
-NumPy, short for Numerical Python, is a powerful library for numerical computing in Python. It's widely used for working with arrays and matrices of data, and it provides a vast collection of mathematical functions to operate on these arrays.
+```Python
+# Imports
+import numpy as np
 
-In Python, The Datatype Lists serve the purpose of arrays, but they are slow in Computation.  NumPy aims to half the time it takes to compute Lists.
+# Variables
+arr = np.array([2, 4, 6, 8, 10])
 
-The array object in NumPy is called ndarray, it provides a lot of supporting functions that make working with ndarray very easy.
+# Output
+print(arr)
+print(type(arr))
+```
+* `import numpy as np` will allow you to use the Python Library known as NumPY.  The `as` Keyword allows you to refer it as its Alias.
+* `arr = np.array([1, 2, 3, 4, 5])` assigns Numbers 1 -5 to an Array and is stored in `arr` Variable.
+* `print(arr)` displays its contents to Console.
+* `print(type(arr))` displays the Data Type to Console, which is `<class 'numpy.ndarray'>`
 
-Arrays are very frequently used in data science, where speed and resources are very important.
+You can also do this without an Alias.  It's as follows
+
+```Python
+# Imports
+import numpy
+
+# Variables
+arr = numpy.array([3, 5, 7, 11])
+
+# Output
+print(arr)
+print(type(arr))
+```
