@@ -55,7 +55,7 @@ Adopting good practices is key to writing clean, efficient, and maintainable Pyt
 
 ## NumPY
 NumPy (Numerical Python) is a powerful Open-Source Library in Python that specializes in handling large, multi-dimensional Arrays and Matrices, as well as a wide range of Mathematical Functions to operate upon. It's widely used in Scientific Computing, Data Analysis, Machine Learning (ML), and Engineering.
-* [[Introduction | Python NumPy Introduction]]
+* [[Introduction | NumPy Introduction]]
 
 
 
