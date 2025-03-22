@@ -6,4 +6,4 @@ A Runtime Environment is the Setup or Ecosystem that enables Programs and Applic
 * Error Handling provides mechanisms to detect and manage any Runtime Errors
 * Platform-Specific Resources offers System-Specific Services, such as File Handling or Network Communication.
 
-Whether it's a simple Command-line Application or a complex Web App, the Runtime Environment ensures everything operates smoothly and as expected.
+Whether it's a simple Command-line Application or a complex Web App, the Runtime Environment ensures everything operates smoothly and as expected by the ones who Develops such Programs.
