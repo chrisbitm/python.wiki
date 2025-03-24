@@ -57,35 +57,31 @@ Displays a bare format with no heading or Summary Information.
 
 # Quirks
 Below are Common Issues.  The discrepancies (Or Confusing) that you may find with the Command Prompt vs The Graphical User Interface (GUI). 
+
 ## Timestamps
 The Timestamp corresponds to the last modification Date and Time of the File or Folder. This means it reflects the last time the File's Content was changed or edited.
 
 It does not represent the Last Access Date (The last time the file was opened or read). To see the last access time, you'd typically need to use a different tool or command, or examining File Properties in a Graphical Interface (File Explorer).
 
-### Format Differences
+Sometimes the Timestamp in the GUI includes adjustments for Time Zone Settings or Daylight-Saving Time (DST), which could lead to small differences compared to what you see in Command Prompt.
+
 The Command Prompt the GUI (File Explorer) might display Timestamps in different formats. 
 * The Command Prompt might only show the last modified timestamp, often rounded to the nearest second or minute.
 * The GUI might show additional precision or reflect metadata changes that aren't captured by the `DIR` Command.
 
-### Metadata Updates
-When you view File Properties in the GUI, you're seeing information pulled directly from the file system, which might include more recent updates to Metadata. In contrast, the `DIR` command may show slightly outdated information cached by the shell or File System.
+## Metadata Updates
+When you view File Properties in the GUI, you're seeing information pulled directly from the File System (FS), which might include more recent updates to Metadata. In contrast, the `DIR` command may show slightly outdated information cached by the Shell or FS.
 
-### Time Zone Adjustments
-Sometimes the Timestamp in the GUI includes adjustments for Time Zone Settings or Daylight-Saving Time (DST), which could lead to small differences compared to what you see in Command Prompt.
-
-## Size in Bytes
-There can sometimes be slight differences in how the Size in Bytes is reflected between the Command Prompt and the GUI.
-
-### File Allocation
+## File Allocation
 The size displayed in the Command Prompt is the actual File Size in Bytes.
 
 In the GUI, File Explorer often accounts for the allocated size on the disk (which depends on the File system and Cluster Size). This means a small file might show as larger in the GUI due to the minimum Cluster Size used for storage.
 
-### Hidden Metadata
+## Hidden Metadata
 File Explorer may include hidden metadata or additional information in its size calculations (e.g., alternate data streams or disk compression).
 
-### Disk Compression
+## Disk Compression
 If disk compression is enabled, the size shown in File Explorer might differ because it sometimes provides both the compressed size and the actual size on disk, while the Command Prompt only displays the actual size.
 
-### Symbolic Links or Junctions
+## Symbolic Links or Junctions
 In cases involving symbolic links or directory junctions, the GUI and Command Prompt may display sizes differently because dir might treat the link as a separate entity, while the GUI could factor in the linked data.
