@@ -31,7 +31,8 @@ Batch programming involves writing scripts, often called Batch Files, that execu
 * [[Command Prompt Window | Batch Command Prompt Window]]
 * [[System Environment Variables | Batch System Environment Variables]]
   * [[Runtime Environment | Batch Runtime Environment]]
-## Common Commands  
+## Common Commands
+* [[PWD | Batch PWD Command]]
 * [[DIR | Batch DIR Command]]
 * cd
 * ver
