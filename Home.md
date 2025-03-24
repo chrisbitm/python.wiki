@@ -26,19 +26,20 @@ Below is based on the current version, HTML 5
 # JavaScript
 
 # Batch
-Batch programming involves writing scripts, often called Batch Files, that execute a series of commands in sequence within a Command-Line Interface (CLI).  These scripts are typically used for automating repetitive tasks, such as File Management, Software Installation, or System Maintenance. Batch Files have a .bat or .cmd file extension and contain a list of commands written in a Plain Text Format (PTF), which typically have a Files saved with the `.txt` Extention
+Batch programming involves writing scripts, often called Batch Files, that execute a series of commands in sequence within a Command-Line Interface (CLI).  These scripts are typically used for automating repetitive tasks, such as File Management, Software Installation, or System Maintenance. Batch Files have a .bat or .cmd file extension and contain a list of commands written in a Plain Text Format (PTF), which typically have a Files saved with the `.txt` Extension
 
 * [[Command Prompt Window | Batch Command Prompt Window]]
 * [[System Environment Variables | Batch System Environment Variables]]
   * [[Runtime Environment | Batch Runtime Environment]]
+* [[help | Batch help Command]]
 ## Common Commands
 * [[CD | Batch CD Command]]
 * [[DIR | Batch DIR Command]]
-* ver
-* cls
-* pause
+* [[VER | Batch VER Command]]
+* [[CLS | Batch CLS Command
+* [[PAUSE | Batch PAUSE Command]]
 
-# Windows Powershell
+# Windows PowerShell
 * Arrays
 
 # Python
