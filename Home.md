@@ -31,13 +31,16 @@ Batch programming involves writing scripts, often called Batch Files, that execu
 * [[Command Prompt Window | Batch Command Prompt Window]]
 * [[System Environment Variables | Batch System Environment Variables]]
   * [[Runtime Environment | Batch Runtime Environment]]
-* [[help | Batch help Command]]
+* [[HELP Command | Batch HELP Command]]
+* [[SET Command | Batch SET Command]]
 ## Common Commands
 * [[CD | Batch CD Command]]
 * [[DIR | Batch DIR Command]]
 * [[VER | Batch VER Command]]
 * [[CLS | Batch CLS Command
 * [[PAUSE | Batch PAUSE Command]]
+
+
 
 # Windows PowerShell
 * Arrays
