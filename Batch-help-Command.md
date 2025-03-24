@@ -2,13 +2,13 @@ The `HELP` Command in a Batch Script is a Command-Line Utility used to display d
 
 # Usage
 ```batch
-HELP
+C:\Users\username> HELP
 ```
 * This will display a list of all of the available Commands along with its Description.
 
 If you want to Shortcut your way into learning more about a particular Command:
 ```batch
-HELP [command]
+C:\Users\username> HELP [command]
 ```
 
 # Why use it 
