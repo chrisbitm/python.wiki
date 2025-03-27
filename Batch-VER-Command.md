@@ -25,12 +25,8 @@ Back in the day, `VER` played a critical role in debugging and system management
 Despite its simplicity, the `VER` command remains useful even now. Its persistence across decades demonstrates Microsoft's commitment to maintaining consistency in its command-line tools, ensuring older scripts and workflows continue to function.
 
 The command has stood the test of time, adapting to the evolution of the Operating System (OS) while still staying true to its original purpose.
-
-# Takeaways
-* `VER` has no Arguments or Switches.
-* The reason as to why the Command is important to use is to ensure a Batch Script's compatibility with the System that you are using it on.  Some Batch Commands may require Some Tools/Features that are only available on later versions of Windows.
-
-# 
+ 
+# Batch Integration
 Here's an example of how you can integrate the `VER` command into a batch file, capturing and utilizing its output:
 
 ```batch
@@ -67,7 +63,7 @@ pause
 This example not only demonstrates how to use `VER` but also integrates it into a practical workflow. Let me know if you’d like further adjustments!
 
 
-
-
-
+# Takeaways
+* `VER` has no Arguments or Switches.
+* The reason as to why the Command is important to use is to ensure a Batch Script's compatibility with the System that you are using it on.  Some Batch Commands may require Some Tools/Features that are only available on later versions of Windows.
 * Due to the simplicity of the Command's Functionality, it will **NOT** provide the Edition (Home, Pro, Education, etc.) nor its Architecture (32 / 64 bit) in its Output.
