@@ -32,13 +32,19 @@ Batch programming involves writing scripts, often called Batch Files, that execu
 * [[Runtime Environment | Batch Runtime Environment]]
   * [[System Environment Variables | Batch System Environment Variables]]
 * [[HELP Command | Batch HELP Command]]
-* [[SET Command | Batch SET Command]]
+------Known-----------
+* [[Echo Command | Batch Echo Command
+* [[Set Command | Batch Set Command]]
+-----------------------
 ## Common Commands
+* [[REM | Batch REM Command]]
 * [[CD | Batch CD Command]]
 * [[DIR | Batch DIR Command]]
 * [[VER | Batch VER Command]]
 * [[CLS | Batch CLS Command
 * [[PAUSE | Batch PAUSE Command]]
+----------
+* [[FOR | Batch FOR Command]]
 
 
 
