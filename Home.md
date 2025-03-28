@@ -33,7 +33,7 @@ Batch programming involves writing scripts, often called Batch Files, that execu
   * [[System Environment Variables | Batch System Environment Variables]]
 * [[HELP Command | Batch HELP Command]]
 ------Known-----------
-* [[Echo Command | Batch Echo Command
+* [[Echo Command | Batch Echo Command]]
 * [[Set Command | Batch Set Command]]
 -----------------------
 ## Common Commands
