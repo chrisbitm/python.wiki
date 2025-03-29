@@ -41,4 +41,9 @@ SET text=%text:Start=End%
 ECHO %text%
 ```
 * This replaces `Start` with `End` in the String passed to `text` Environment Variable.
-* In the Second Line, the `:` signifies what word to be replaced.  `CMD` finds the Verbatim Text in the String and replaces it with the Text after the `=`
+* In the Second Line, the `:` signifies what word to be replaced.  The **Exact** Text is replaced the Text after the `=` sign
+
+You cannot use the Environmental variable by itself in Console.  You will generate an error if you do.  The reason as to why this occurs because when you directly type `%greeting%` into the console, it evaluates the variable and substitutes its value `hello`. The Console then tries to execute `hello` as if it were a command or program, but since `hello` isn't a valid command or executable, it raises the error.
+
+![image](https://github.com/user-attachments/assets/b5260965-9bee-4ad9-af2f-73570ed9f486)
+
