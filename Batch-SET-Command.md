@@ -8,7 +8,12 @@ SET [variable=[string]]
 # Usage
 ## Create or Set a Variable
 ```batch
-SET greeting=hello
+SET greeting=Game
+```
+
+# String Concatenation
+```Batch
+SET greeting=%greeting% is Over
 ```
 
 ## Display a Variable
@@ -20,10 +25,6 @@ ECHO %greeting%
 ```batch
 SET /p greeting=How do you normally greet people:
 ```
-### Output
-![image](https://github.com/user-attachments/assets/0663c576-f6bc-411e-811d-4ec3fc2593bf)
-
-Now, if you run the `ECHO` Command again.  Output is a `Yo!` because `greeting` is overwritten
 
 ## Manipulate Strings
 Using `SET` with parameters like `/A` allows for basic arithmetic:
@@ -31,7 +32,6 @@ Using `SET` with parameters like `/A` allows for basic arithmetic:
 SET /A result=5+3
 ECHO %result%
 ```
-* This sets `result` to `8`.
 
 ## Conditional Variable Expansion
 Use `SET` with string substitution:
@@ -46,4 +46,3 @@ ECHO %text%
 You cannot use the Environmental variable by itself in Console.  You will generate an error if you do.  The reason as to why this occurs because when you directly type `%greeting%` into the console, it evaluates the variable and substitutes its value `hello`. The Console then tries to execute `hello` as if it were a command or program, but since `hello` isn't a valid command or executable, it raises the error.
 
 ![image](https://github.com/user-attachments/assets/b5260965-9bee-4ad9-af2f-73570ed9f486)
-
