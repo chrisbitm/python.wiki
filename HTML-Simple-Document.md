@@ -27,5 +27,5 @@ Most HTML element follows this pattern:
 <tag name> Content goes here </tag name>
 ```
 
-**Everything in the `<body>` box below is what the user sees. <br />**
+**Everything in the `<body>` box below is what the user sees.  AKA What is on the page<br />**
 ![image](https://github.com/user-attachments/assets/3f6fd935-4aa8-4821-afa1-26b1d69a0dc9)
