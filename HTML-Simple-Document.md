@@ -20,7 +20,7 @@ HTML stands for Hyper Text Markup Language.  It is considered the standard marku
 * The `<h1>` tag defines a Heading.
 * The `<p>` tag defines a Paragraph of Text.
 
-Most HTML element follows this pattern:
+Most HTML elements follows this pattern:
 
 ```
 <tag name> Content goes here </tag name>
