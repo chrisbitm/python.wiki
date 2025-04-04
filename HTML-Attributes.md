@@ -1,14 +1,11 @@
-HTML attributes are used to define the characteristics or properties of an HTML element, providing additional information or functionality. They are always included within the opening tag of an HTML element. Here's a quick overview of some common types:
+HTML attributes provide additional information about an element and help control its behavior or appearance. They're always included in the opening tag of an element and typically consist of a name-value pair. Here are some common attributes:
 
-Below are what is known as Global Attributes and they can be applied to almost every HTML Element.
-
-*Unique identifier for an element.
-
-class: Assigns one or more class names for styling or scripting.
-
-style: Inline CSS for the element.
-
-title: Provides extra information, often displayed as a tooltip.
-
-data-*: Custom data attributes for use with JavaScript.
-
+- **`href`** (for `<a>`): Specifies the URL a link should navigate to.
+- **`src`** (for `<img>` and `<script>`): Defines the source file for images or scripts.
+- **`alt`** (for `<img>`): Provides alternative text if the image cannot be displayed.
+- **`class`** & **`id`** (for styling): Used to apply CSS styles or JavaScript functionality to specific elements.
+- **`style`**: Allows inline CSS styling directly within an HTML tag.
+- **`title`**: Adds a tooltip when the user hovers over an element.
+- **`disabled`**, **`readonly`** (for form elements): Controls user interaction with input fields.
+- **`target`** (for `<a>`): Specifies where to open a linked document (e.g., `_blank` for a new tab).
+- **`data-*`**: Custom attributes for storing extra information, often used in JavaScript.
