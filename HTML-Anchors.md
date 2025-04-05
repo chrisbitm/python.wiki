@@ -15,6 +15,12 @@ Anchor Tags, represented by the `<a>` Tag, are used to create Hyperlinks in a We
 * `rel="noopener"` shows the Relationship between the Website that you are one compared to the one that you are going to go to.  More on this below.
 * `Visit Example` should be replaced with whatever text you want to show.  This Text will be Blue and Underlined by default.
 
+## Placeholder
+```HTML
+<a href="#">Click Here</a>
+```
+* If you are a Developer and creating a Website.  You can use `#` as a Placeholder and replace `Click Here` with whatever Text you want to test to see how the Document will look.  Since there is no URL specified, the Anchor will not redirect.
+
 ## target
 ### _self
 This will open the new page or section in the same Tab on your Web Browser.  In other words, you will be redirected from the Page that you were currently on.  If you want to go back to it, you will have to Push the Back Button to go back to where you were at.  If a `target` attribute is not specified.  This is default.
