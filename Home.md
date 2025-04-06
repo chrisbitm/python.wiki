@@ -38,6 +38,7 @@ Batch programming involves writing scripts, often called Batch Files, that execu
 * [[Set Command | Batch Set Command]]
 -----------------------
 ## Common Commands
+* [[VOL | Batch VOL Command]]
 * [[REM | Batch REM Command]]
 * [[CD | Batch CD Command]]
 * [[DIR | Batch DIR Command]]
