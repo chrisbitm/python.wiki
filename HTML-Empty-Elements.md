@@ -4,7 +4,8 @@ Empty elements are tags that don’t have any content between opening and closin
 ## `<br>` (Line Break)
 This creates a simple Line Break between Text:
 ```html
-<p>Roses are Red.<br>Violets are Blue.<br>You are very ugly.<br>And yet I am falling even more in love with you.</p>
+<p>Roses are Red.<br>Violets are Blue.<br>You are very ugly.<br>
+And yet I am falling even more in love with you.</p>
 ```
 
 ## `<hr>` (Horizontal Rule)
