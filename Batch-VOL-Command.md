@@ -10,7 +10,7 @@ VOL C:
 
 You can do this with any Partition on your Hard Drive to find out info about it.
 
-You can also check to see if Media is Mounted.  If, for instance, there is no USB Drive, External Hard Drive, or DVD inserted into the System, you will get this below message.
+You can also check to see if Media is Mounted.  If, for instance, there is no USB Drive, External Hard Drive, or DVD inserted into the System, you will get this below message.<br />
 ![image](https://github.com/user-attachments/assets/79070521-c51a-47c8-aace-a2848aa00f71)
 
 If, however, a Drive Letter is not mapped, you will receive this message.<br />
