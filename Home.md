@@ -34,29 +34,39 @@ Batch programming involves writing scripts, often called Batch Files, that execu
   * [[System Environment Variables | Batch System Environment Variables]]
     * [[Path Variable | Batch Path Variable]]
 
-## Display & Output
-* [[@ Symbol | Bach @ Symbol]]
-  * [[Echo Command | Batch Echo Command]]
-* [[CLS Command | Batch CLS Command]]
-
-## Variable & Environment Management
-* [[Set Command | Batch Set Command]]
-
-## System Information
-* [[Vol Command | Batch VOL Command]]
-* [[Ver Command | Batch VER Command]]
-
-## Command Documentation (Reference & Assistance)
+## Command Reference & Assistance
 * [[Help Command | Batch HELP Command]]
 * [[Rem Command | Batch REM Command]]
+* [[:: | Batch :: Command]]
 
 ## Navigation & File Management
 * [[CD Command | Batch CD Command]]
 * [[Dir Command | Batch DIR Command]]
 
-## Batch Scripting / Flow Control
+## Display & Output Commands
+* [[Echo Command | Batch Echo Command]]
+* [[CLS Command | Batch CLS Command]]
+* [[@ Symbol | Bach @ Symbol]]
+
+## Variable & Environment Management
+* [[Set Command | Batch Set Command]]
+
+## System Information Commands
+* [[Vol Command | Batch VOL Command]]
+* [[Ver Command | Batch VER Command]]
+
+## User Interaction / Script Control
 * [[Pause Command | Batch PAUSE Command]]
+* [[Timeout Command | Batch Timeout Command]]
+
+## Batch Scripting & Flow Control
+* [[If | Batch If]]
+* [[Goto | Batch Goto]]
+* [[Call | Batch Call]]
 * [[For Command | Batch FOR Command]]
+
+
+
 
 
 
