@@ -105,31 +105,33 @@ NumPy (Numerical Python) is a powerful Open-Source Library in Python that specia
 
 # Java
 ***
+
 # Scala
 ## Introduction.  
 * [[Installing JRE and Scala | Installing Scala]]
 
-
-## Memory Optimization / Memory Management
+## Core Concepts
 * [[Data Types | Scala Data Types]]
 * [[Immutable vs Mutable Variables | Scala Immutable vs Mutable Variables]]
 * [[Data Type Casting| Scala Data Type Casting]]
+* [[Operators | Scala Operators]]
+* [[Properties | Scala Properties]]
 
-## Objects and Functions
+## Functions and Methods
 * [[Main Function | Scala Main Function]]
   * [[Working with Command-Line Inputs | Scala Working with Command-Line Inputs]]
-* [[Objects | Scala Objects]]
 * [[Return Statement | Scala Return Statement]]
 * [[Function Calls | Scala Function Calls]]
 * [[Arguments | Scala Arguments]]
 
-## Place Somewhere Else
-* [[Operators | Scala Operators]]
-* [[Properties | Scala Properties]]
-* [[Print Statement | Scala print() Statement]]
-  * [[String Interpolation]]
+## Object-Oriented Programming
+* [[Objects | Scala Objects]]
+
+## Input/Output & String Manipulation
+* [[Print Statement | Scala Print Statement]]
+  * [[String Interpolation | Scala String Interpolation]]
 * [[Concatenate | Scala Concatenate]]
-* [[Scala Comments]]
+* [[Comments | Scala Comments]]
 
 ## Data Structures
 * [[Lists | Scala Lists]]
