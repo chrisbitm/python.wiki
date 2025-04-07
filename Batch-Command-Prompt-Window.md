@@ -3,9 +3,12 @@ The Command Prompt is a Command-Line Interpreter Application available in Window
 # Ways to Open Command Prompt Window
 
 ## Search Bar
+### Windows 7 / 8.1 / 10+
 Click the Start menu (or press the Windows key) and type `cmd`. Select *Command Prompt* from the search results.
 * Depending on the Operating System, you can also select **Pin to Start** or **Pin to Taskbar** for easier access.
 * If you need to Run with Elevated Privileges, select **Run as Administrator**
+### Windows 8
+On a Touchscreen, swipe right to open the Charms Menu.  You can alternately hover your mouse over the the Top and Bottom Corners of the screen to access the Charms Menu, which you can type `cmd` to bring the Command Prompt.
 
 ## Run Dialog
 Press the **Windows** and **R** keys on your Keyboard simultaneously. Type `cmd` in the Run Prompt box, and press Enter.
