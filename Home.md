@@ -28,27 +28,35 @@ Below is based on the current version, HTML 5
 # Batch
 Batch programming involves writing scripts, often called Batch Files, that execute a series of commands in sequence within a Command-Line Interface (CLI).  These scripts are typically used for automating repetitive tasks, such as File Management, Software Installation, or System Maintenance. Batch Files have a .bat or .cmd file extension and contain a list of commands written in a Plain Text Format (PTF), which typically have a Files saved with the `.txt` Extension
 
-
+## Getting Started
+* [[Command Prompt Window | Batch Command Prompt Window]]
 * [[Runtime Environment | Batch Runtime Environment]]
   * [[System Environment Variables | Batch System Environment Variables]]
     * [[Path Variable | Batch Path Variable]]
-* [[HELP Command | Batch HELP Command]]
-------Known-----------
-## Basics
-* [[Command Prompt Window | Batch Command Prompt Window]]
-* [[Echo Command | Batch Echo Command]]
+
+## Display & Output
+* [[@ Symbol | Bach @ Symbol]]
+  * [[Echo Command | Batch Echo Command]]
+* [[CLS Command | Batch CLS Command]]
+
+## Variable & Environment Management
 * [[Set Command | Batch Set Command]]
------------------------
-## Common Commands
-* [[VOL | Batch VOL Command]]
-* [[REM | Batch REM Command]]
-* [[CD | Batch CD Command]]
-* [[DIR | Batch DIR Command]]
-* [[VER | Batch VER Command]]
-* [[CLS | Batch CLS Command
-* [[PAUSE | Batch PAUSE Command]]
-----------
-* [[FOR | Batch FOR Command]]
+
+## System Information
+* [[Vol Command | Batch VOL Command]]
+* [[Ver Command | Batch VER Command]]
+
+## Command Documentation (Reference & Assistance)
+* [[Help Command | Batch HELP Command]]
+* [[Rem Command | Batch REM Command]]
+
+## Navigation & File Management
+* [[CD Command | Batch CD Command]]
+* [[Dir Command | Batch DIR Command]]
+
+## Batch Scripting / Flow Control
+* [[Pause Command | Batch PAUSE Command]]
+* [[For Command | Batch FOR Command]]
 
 
 
