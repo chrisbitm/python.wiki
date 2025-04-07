@@ -1,20 +1,20 @@
-The `ECHO` Command is used to display messages, turn command-echoing on or off, or even write text to files.
+The `ECHO` Command is used to display messages, turning command-echoing on or off, and writing Text to files.
 
 # Syntax
 ```
 ECHO [ON | OFF]
 ECHO [message]
-```
-
-# Turning Off `ECHO` Command
-By default, batch scripts display the commands as they execute. To suppress this, you can use:
+``` 
+# Usage
+## Turning Off `ECHO` Command
+The Command-Line Interpreter displays whatever commands passed by default before being executed.  There is a way to alleviate this.
 ```batch
-@ECHO OFF
+ECHO OFF
 ```
-* `@ECHO OFF` ensures no commands are echoed (Displayed on Screen).
+* `ECHO OFF` ensures no commands are echoed.  This also means that the Current Directory no longer shows despite how many times the **Enter** Key is pressed.  You can still run Commands though.
 
-# Displaying a Message
-`ECHO` will display messages as Strings.  The use of Quotes is not needed, unless you want the message to display them as well. Integers, Floats and Fractions will also be interpreted as Strings.
+## Displaying a Message
+`ECHO` will display messages as Strings.  The use of Quotes is not needed, unless you want the message to display them as well. Integers, Floats and Fractions will also be interpreted as such.
 ```batch
 ECHO Game is Over!
 ```
@@ -28,7 +28,7 @@ ECHO 25.5!
 ECHO 3 3/4!
 ```
 
-# Creating Blank Lines
+## Creating Blank Lines
 To output a blank line, use:
 ```batch
 echo.
@@ -42,3 +42,5 @@ echo(
 ```
 * This works because the parentheses prevent ambiguity with any file named `echo`.
 * This can be used as the "de facto" method for blank lines just to be on the Safe side.
+
+In Batch Scripting, the Command `ECHO OFF` will just be interpreted 
