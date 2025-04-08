@@ -17,14 +17,8 @@ ECHO OFF
 `ECHO` will display messages as Strings.  The use of Quotes is not needed, unless you want the message to display them as well. Integers, Floats and Fractions will also be interpreted as such.
 ```batch
 ECHO Game is Over!
-```
-```batch
 ECHO 12345
-```
-```batch
 ECHO 25.5!
-```
-```batch
 ECHO 3 3/4!
 ```
 
