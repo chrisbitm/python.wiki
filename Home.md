@@ -80,7 +80,7 @@ Python is a high-level, general-purpose programming language.  Its design philos
 Python 3 was release in 2008.  It is not backward compatible with previous versions.  Python 2, had its last release in 2020, which debuted in 2000.   
 
 ## Getting Started
-
+* [[Installing Python | Python Install]]
 
 ## Good Practices
 Adopting good practices is key to writing clean, efficient, and maintainable Python code. This section focuses on guidelines and techniques to help developers adhere to Pythonic principles, such as adhering to the PEP 8 style guide, employing meaningful variable names, leveraging Python's built-in libraries, and following modular design. These habits not only improve code quality but also foster collaboration and ensure scalability in projects.
