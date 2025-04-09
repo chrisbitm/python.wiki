@@ -114,7 +114,11 @@ NumPy (Numerical Python) is a powerful Open-Source Library in Python that specia
 * [[Series]]
 
 # Java
-***
+Java is a widely used, high-level programming language known for its portability, security, and ease of use. It was developed by Sun Microsystems (now owned by Oracle) and released in 1995. Java follows the principle of "write once, run anywhere," meaning that code written in Java can be executed on different platforms without modification, thanks to the Java Virtual Machine (JVM).
+
+Java is commonly used for building applications ranging from web and mobile development to enterprise systems and embedded applications. It boasts a vast ecosystem with strong community support, extensive libraries, and frameworks that make development efficient.
+
+* [[Installing the Java Development Kit | Java Install JDK]]
 
 # Scala
 ## Introduction.  
