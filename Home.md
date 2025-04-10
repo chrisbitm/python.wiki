@@ -122,7 +122,7 @@ Java is commonly used for building applications ranging from web and mobile deve
 
 # Scala
 ## Introduction.  
-* [[Installing JRE and Scala | Installing Scala]]
+* [[Installing Scala | Scala Install]]
 
 ## Core Concepts
 * [[Data Types | Scala Data Types]]
