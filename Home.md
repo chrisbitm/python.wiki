@@ -119,6 +119,7 @@ Java is a widely used, high-level programming language known for its portability
 Java is commonly used for building applications ranging from web and mobile development to enterprise systems and embedded applications. It boasts a vast ecosystem with strong community support, extensive libraries, and frameworks that make development efficient.
 
 * [[Installing the Java Development Kit | Java Install JDK]]
+* [[Main Method | Java Main Method]]
 
 # Scala
 ## Introduction.  
