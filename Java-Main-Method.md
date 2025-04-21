@@ -21,5 +21,4 @@ Every Statement must end with a semi-colon `;`
 
 The `main` method **must** be `public` because it's the entry point of a Java application, and the Java Virtual Machine (JVM) needs to call it from outside the class.  
 
-If you change it from **public**` to **private** or remove it altogether, the JVM won't be able to access and run the method, resulting in an error. However, if you **remove static**, the code will compile but require an instance of the class to be created before calling `main()`, which isn't the intended behavior for Java applications.  With that said, it is best to keep `main` **public and static** ensures that Java can correctly execute your program without requiring an instance of the class.
-
+If you change it from **public**` to **private** or remove it altogether, the JVM won't be able to access and run the method, resulting in an error.
