@@ -120,6 +120,16 @@ Java is commonly used for building applications ranging from web and mobile deve
 
 * [[Installing the Java Development Kit | Java Install JDK]]
 * [[Main Method | Java Main Method]]
+* [[Return Statement | Java Return Statement]]
+* [[Comments | Java Comments]]
+* [[Naming Conventions | Java Naming Conventions]]
+* [[Print Statement | Java Print Statement]]
+* [[Lists | Java Lists]]
+* [[Arrays | Java Arrays]]
+* [[Data Types | Java Data Types]]
+* [[Type Casting | Java Type Casting]]
+* [[Operators | Java Operators]]
+
 
 # Scala
 ## Introduction.  
