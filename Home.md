@@ -91,10 +91,15 @@ Adopting good practices is key to writing clean, efficient, and maintainable Pyt
 * [[Print Statement | Python Print Statement]]
 * [[Variables | Python Variables]]
 * [[Lists | Python Lists]]
+* [[If Statement | Python If Statement]]
+* [[While Loop | Python While Loop]]
+* [[For Loop | Python For Loop]]
   
 ## Data Types
 * [[Finding the Data Type | Python Finding Data Type]]
 * [[Data Type Casting | Python Data Type Casting]]
+-----
+* [[Return Statement | Python Return Statement]]
 
 ## NumPY
 NumPy (Numerical Python) is a powerful Open-Source Library in Python that specializes in handling large, multi-dimensional Arrays and Matrices, as well as a wide range of Mathematical Functions to operate upon. It's widely used in Scientific Computing, Data Analysis, Machine Learning (ML), and Engineering.
