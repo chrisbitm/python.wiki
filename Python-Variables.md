@@ -1,17 +1,17 @@
-In Python, a Variable is like a Container that holds Data Values. You can think of it as a label attached to a Value that you want to store for future use.
+In Python, variables are used to store data values. A variable is essentially a name that refers to a value stored in the computer's memory. Python is dynamically typed, meaning you don't have to declare the variable type explicitly — Python will infer it for you based on the value assigned.
 
 ```Python
-number = 10
-name = 'Alex'
-x = 40.23
-y = 50
+x = 10
+name = "Alice"
+height = 5.7
+is_active = True
 ```
 If you want to assign the "Label" to a different Value.  You can do so just by declaring it.
 ```python
 number = 5
 name = 'Mike'
-x = 10.12
-y = 43
+height = 3.6
+is_active = False
 ```
 Once you have assigned a value, you can use the Variable for various Calculations, Functions, and a plethora of other Operations.
 
