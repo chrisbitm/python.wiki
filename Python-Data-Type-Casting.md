@@ -9,34 +9,36 @@ z = x + y
 ```
 
 ## Explicit Casting
-But, if you want to Declare a Value...
-### Converting a Value to an `int()`
+### Converting to a Float
 ```python
-a = "10"
-b = int(a)
-```
-* `a` holds a Value of `"10"`.  The Quotes deem it as a String despite being an Integer.
-* `b` changes the Type to `int()`.
-* You can declare `a = int(10)` but it is pointless to do so.  Just don't use Quotes.  This works for the below examples as well.
-
-### Converting a Value to a `float()`
-```python
-a = "10.5"
+a = 10
 b = float(a)
 ```
+* `b` is 10.0
 
-### Converts a Value to a `str()`
+### Converts a Value to a String
 ```Python
 a = 10
 b = str(a)
 ```
-### Converting a Value to a `list()`.
+* `b` is "10".  Despite being a Number, its Type is now a String
+
+### Converting to a List.
+Converting Values to a List have two different behaviors.  Take note of the Parathesis vs Brackets in the following examples.
 ```Python
+# Converting a String
+
 a = "hello"
 b = list(a)
 ```
-* `b` will output ['h', 'e', 'l', 'l', 'o']
-* This only works for Strings 
+* `b` will output ['h', 'e', 'l', 'l', 'o'].
+
+# Converting an Integer
+
+c = 3
+d = list[c]
+```
+* Notice the chang e
 
 ### Converting a Value to a `tuple()`
 ```python
