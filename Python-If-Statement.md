@@ -1,6 +1,6 @@
 An if statement in Python is a control flow structure that lets you execute a block of code only if a specific condition is true. It's how Python makes decisions.
 
-# Simple If Block
+# Simple If Statement
 
 ```Python
 age = 18
@@ -31,16 +31,35 @@ else:
    print("You are a minor")
 ```
 
-# If-Elif-Else
-An If-Elif-Else lets you execute a block of code that Checks various Conditions.
+# If-Elif-Else Statement
+An If-Elif-Else lets you execute a block of code that checks various conditions.  You can have as many as you want, but for simplicity, it may not be wise.  The `else` statement executes.
 
 ```Python
-score = 85
+score = 75
 
 if score >= 90:
-    print("Grade: A")
-elif score >= 80:
-    print("Grade: B")
+    print("Excellent!")
+elif score >= 75:
+    print("Good job.")
+elif score >= 60:
+    print("You passed.")
 else:
-    print("Grade: C or below")
+    print("You failed.")
 ```
+
+# Nested If Statement
+A nested if statement in Python is an If Statement placed inside another If statement.
+```Python
+age = 20
+has_id = True
+
+if age >= 18:
+    if has_id:
+        print("Access granted.")
+    else:
+        print("ID required.")
+else:
+    print("Access denied. You must be 18 or older.")
+```
+* `age` is **Greater Than OR Equal** to 18, so the first statement executes.
+* `has_id` is `True` and thus `Access is granted`.
