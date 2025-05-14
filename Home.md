@@ -86,6 +86,7 @@ Python 3 was release in 2008.  It is not backward compatible with previous versi
 Adopting good practices is key to writing clean, efficient, and maintainable Python code. This section focuses on guidelines and techniques to help developers adhere to Pythonic principles, such as adhering to the PEP 8 style guide, employing meaningful variable names, leveraging Python's built-in libraries, and following modular design. These habits not only improve code quality but also foster collaboration and ensure scalability in projects.
 * [[Naming Convention | Python Naming Convention]]
 * [[Comments | Python Comments]]
+* [[Else Clause | Python Else Clause]]
 
 ## Basics
 * [[Print Statement | Python Print Statement]]
