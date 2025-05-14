@@ -35,12 +35,12 @@ else:
 An If-Elif-Else lets you execute a block of code that Checks various Conditions.
 
 ```Python
-age = 0
+score = 85
 
-if age >= 18:
-    print("You are an adult.")
-elif:
-   print("You are a minor")
+if score >= 90:
+    print("Grade: A")
+elif score >= 80:
+    print("Grade: B")
 else:
-   print("You aren't even born yet.")
+    print("Grade: C or below")
 ```
