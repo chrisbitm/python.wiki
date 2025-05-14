@@ -5,7 +5,7 @@ name = "Alice"
 height = 5.7
 is_active = True
 ```
-If you want to assign the "Label" to a different Value.  You can do so just by declaring it.
+If you want to assign different values to the variables.  You can do so just by declaring it.
 ```python
 number = 5
 name = 'Mike'
