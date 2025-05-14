@@ -14,45 +14,32 @@ z = x + y
 a = 10
 b = float(a)
 ```
-* `b` is 10.0
 
-### Converts a Value to a String
+### Converts to a String
 ```Python
 a = 10
 b = str(a)
 ```
-* `b` is "10".  Despite being a Number, its Type is now a String
 
 ### Converting to a List.
-Converting Values to a List have two different behaviors.  Take note of the Parathesis vs Brackets in the following examples.
 ```Python
-# Converting a String
-
 a = "hello"
 b = list(a)
 ```
-* `b` will output ['h', 'e', 'l', 'l', 'o'].
 
-# Converting an Integer
-
-c = 3
-d = list[c]
-```
-* Notice the chang e
-
-### Converting a Value to a `tuple()`
+### Converting to a `tuple()`
 ```python
 a = [1, 2, 3]
 b = tuple(a)
 ```
 
-### Converting a Value to a `set()`
+### Converting to a `set()`
 ```Python
 a = [1, 2, 2, 3, 3]
 b = set(a)
 ```
 
-### Converting a Sequence of key-value pairs to a `dict()`ionary.
+### Converting a Sequence of key-value pairs to a Dictionary.
 ```python
 a = [("name", "Alice"), ("age", 30)]
 b = dict(a)
