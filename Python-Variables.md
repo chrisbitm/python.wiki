@@ -30,7 +30,7 @@ is_active = True
 is_authenticated = True
 ```
 
-You can even assign various variables with various values on one line or the standard way.
+You can even assign various variables with various values in a similar fashion.
 ```Python
 x, y = 10, 50
 name, age = "Luke", 5
