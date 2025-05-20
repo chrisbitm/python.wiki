@@ -173,3 +173,4 @@ Java is commonly used for building applications ranging from web and mobile deve
 * [[Comments | C-Sharp Comments]]
 * [[Main Method | C-Sharp Main Method]]
 * [[Console.Write | C-Sharp Console.Write]]
+* [[Variables | C-Sharp Variables]]
