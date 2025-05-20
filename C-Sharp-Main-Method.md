@@ -10,3 +10,9 @@ class Program
 }
 ```
 * In C# Programming Language, the parameters `string[] args` can be omitted and not necessary for a program to run.
+
+Below are acceptable `Main` Methods 
+static void Main()
+static void Main(string[] args)
+static int Main()
+static int Main(string[] args)             // With arguments and exit code
