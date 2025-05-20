@@ -168,5 +168,7 @@ Java is commonly used for building applications ranging from web and mobile deve
 * [[Lists | Scala Lists]]
 
 # C-Sharp
-* Introduction
- * [[Installing .NET SDK]]
+Introduction
+* [[Installing .NET SDK || C# Installing .NET SDK]]
+
+* [[Console.Write || C# Console.Write]]
