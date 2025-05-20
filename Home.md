@@ -169,6 +169,6 @@ Java is commonly used for building applications ranging from web and mobile deve
 
 # C-Sharp
 ## Introduction
-* [[Installing .NET SDK || C# Installing .NET SDK]]
+* [[Installing .NET SDK || C-Sharp Installing .NET SDK]]
 * [[Main Method || C-Sharp Main Method]]
-* [[Console.Write || C# Console.Write]]
+* [[Console.Write || C-Sharp Console.Write]]
