@@ -180,3 +180,7 @@ Java is commonly used for building applications ranging from web and mobile deve
 * [[Data Types | C-Sharp Data Types]]
 * [[Type Casting | C-Sharp Type Casting]]
 * [[User Input | C-Sharp User Input]]
+* [[Arithmetic Operators | C-Sharp Arithmetic Operators]]
+* [[Assignment Operators | C-Sharp Assignment Operators]]
+* [[Logical Operators | C-Sharp Logical Operators]]
+* [[Comparison Operators | Comparison Operators]]
