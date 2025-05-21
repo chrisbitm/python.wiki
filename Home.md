@@ -177,3 +177,4 @@ Java is commonly used for building applications ranging from web and mobile deve
 * [[Constants | C-Sharp Constants]]
 * [[Concatenation | C-Sharp Concatenation]]
 * [[Best Practices | C-Sharp Best Practices]]
+* [[Data Types | C-Sharp Data Types]]
