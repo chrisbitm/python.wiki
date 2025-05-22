@@ -131,5 +131,5 @@ int y = 4;  // Binary: 0100
 x >>= y
 
 // Write new value 'x' to Console
-Console.WriteLine(x)  // 00000000000 = 5 
+Console.WriteLine(x)  // 00000000 = 0 
 ```
