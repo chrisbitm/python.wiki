@@ -182,5 +182,6 @@ Java is commonly used for building applications ranging from web and mobile deve
 * [[User Input | C-Sharp User Input]]
 * [[Arithmetic Operators | C-Sharp Arithmetic Operators]]
 * [[Assignment Operators | C-Sharp Assignment Operators]]
+* [[Unary Operators | C-Sharp Unary Operators]]
 * [[Logical Operators | C-Sharp Logical Operators]]
 * [[Comparison Operators | Comparison Operators]]
