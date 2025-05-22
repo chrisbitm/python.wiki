@@ -79,29 +79,3 @@ int remainder = num1 / num2;
 Console.WriteLine(x % y);
 Console.WriteLine(remainder);
 ```
-
-## Increment
-```C#
-// Variables
-int x = 2;
-int y = 3;
-
-// Write Increment 
-Console.WriteLine(++x);
-Console.WriteLine(x);
-Console.WriteLine(y++);
-Console.WriteLine(y);
-```
-
-## Decrement
-```C#
-// Variables
-int x = 2;
-int y = 3;
-
-// Write Increment 
-Console.WriteLine(--x);
-Console.WriteLine(x);
-Console.WriteLine(y--);
-Console.WriteLine(y);
-```
