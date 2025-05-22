@@ -10,13 +10,10 @@ int x = 5;
 // Variables
 int x = 5;
 
-// Write value of 'x' to output
-Console.WriteLine(x)
-
 // Add to the value of 'x'
 x += 3
 
-// Write new value of 'x' to output
+// Write new value of 'x' to Console
 Console.WriteLine(x)
 ```
 
@@ -24,14 +21,9 @@ Console.WriteLine(x)
 ```C#
 // Variables
 int x = 5;
-
-// Write value of 'x' to output
-Console.WriteLine(x)
-
-// Subtract to the value of 'x'
 x -= 3
 
-// Write new value of 'x' to output
+// Write new value of 'x' to Console
 Console.WriteLine(x)
 ```
 
@@ -39,14 +31,9 @@ Console.WriteLine(x)
 ```C#
 // Variables
 int x = 5;
-
-// Write value of 'x' to output
-Console.WriteLine(x)
-
-// Add to the value of 'x'
 x *= 3
 
-// Write new value of 'x' to output
+// Write new value of 'x' to Console
 Console.WriteLine(x)
 ```
 
@@ -54,14 +41,9 @@ Console.WriteLine(x)
 ```C#
 // Variables
 int x = 5;
-
-// Write value of 'x' to output
-Console.WriteLine(x)
-
-// Add to the value of 'x'
 x /= 3
 
-// Write new value of 'x' to output
+// Write new value of 'x' to Console
 Console.WriteLine(x)
 ```
 
@@ -69,13 +51,85 @@ Console.WriteLine(x)
 ```C#
 // Variables
 int x = 5;
-
-// Write value of 'x' to output
-Console.WriteLine(x)
-
-// Add to the value of 'x'
 x %= 3
 
-// Write new value of 'x' to output
+// Write new value of 'x' to Console
 Console.WriteLine(x)
+```
+
+## Bitwise AND and assign
+```C#
+// Variables
+int x = 5;  // Binary: 0101
+int y = 4;  // Binary: 0100
+
+/*
+ Comparing Bitwise
+ 0101 AND 0100 = 0100 
+*/
+x &= y
+
+// Write new value of 'x' to Console
+Console.WriteLine(x)
+```
+
+## Bitwise OR and assign
+```C#
+// Variables
+int x = 5;  // Binary: 0101
+int y = 4;  // Binary: 0100
+
+/*
+ Comparing Bitwise
+ 0101 OR 0100 = 0101 
+*/
+x &= y
+
+// Write current value of 'x' to Console
+Console.WriteLine(x)
+```
+
+## Bitwise XOR (Exclusive OR) and assign
+```C#
+// Variables
+int x = 5;  // Binary: 0101
+int y = 4;  // Binary: 0100
+
+/*
+ Comparing 5 and 4
+ or 0101 XOR 0100 = 0001 
+*/
+x &= y
+
+// Write 'x &= y' to Console
+Console.WriteLine(x)
+```
+
+## Bitwise << (Left Shift) and assign
+```C#
+// Variables
+int x = 5;  // Binary: 0101
+int y = 4;  // Binary: 0100
+
+/*
+ Shifting 0101 by 'y' bits 
+*/
+x <<= y
+
+// Write new value 'x' to Console
+Console.WriteLine(x)  // 01010000 = 80 
+```
+
+## Bitwise >> (Right Shift) and assign
+```C#
+// Variables
+int x = 5;  // Binary: 0101
+int y = 4;  // Binary: 0100
+
+
+// Shifting 0101 by 'y' bits
+x >>= y
+
+// Write new value 'x' to Console
+Console.WriteLine(x)  // 00000000000 = 5 
 ```
