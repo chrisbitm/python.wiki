@@ -5,13 +5,12 @@ Here are the Instructions on how to Install both versions of the Programming Lan
 
 ### Step 1: Download Python
 1. Visit the official Python website: [https://www.python.org/downloads/](https://www.python.org/downloads/)
-2. Click the yellow **“Download Python X.X.X”** button.
-
+2. Click the yellow **“Download Python X.X.X”** button to download the latest version.
 3. You can alternatively download a previous version towards the bottom of the page.
 
 ### Step 2: Run the Installer
 1. Open the downloaded `.exe` file.
-2. Check the box that says **Add Python to PATH**.  This makes it easier to run Python in the Terminal later on.
+2. Check the box that says **Add Python to PATH**.
 3. Click **Install Now**.
 4. Wait for the installation to complete, then click **Close**.
 
@@ -27,6 +26,17 @@ Here are the Instructions on how to Install both versions of the Programming Lan
    python
    ```
 
+### Step 4: Verify `pip` Installation
+1. To check if pip is installed, open Command Prompt and type:
+   ```bash
+   pip --version
+   ```
+2. If you see a version number, you're good to go.  
+   * If not, Re-run the Python installer.  
+   * Choose "Modify".
+   * Make sure pip is selected.
+
+Proceed with the repair.
 ## macOS
 
 ### Step 1: Install Homebrew (If You Don't Have It already)
