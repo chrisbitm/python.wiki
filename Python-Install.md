@@ -1,8 +1,6 @@
-Here are the Instructions on how to Install both versions of the Programming Language, Python.
+Here are the Instructions on how to Install the Programming Language, Python.
 
-# Python 3
 ## Windows
-
 ### Step 1: Download Python
 1. Visit the official Python website: [https://www.python.org/downloads/](https://www.python.org/downloads/)
 2. Click the yellow **“Download Python X.X.X”** button to download the latest version.
@@ -35,10 +33,9 @@ Here are the Instructions on how to Install both versions of the Programming Lan
    * If not, Re-run the Python installer.  
    * Choose "Modify".
    * Make sure pip is selected.
+   * Proceed with the repair.
 
-Proceed with the repair.
 ## macOS
-
 ### Step 1: Install Homebrew (If You Don't Have It already)
 Open **Terminal**, and type:
 ```bash
@@ -83,3 +80,7 @@ To run the Python shell:
 ```bash
 python3
 ```
+
+`pip` is a Package Installer for Python.  It lets you easily install and manage Python libraries and tools from the command line.
+
+Homebrew is a package manager for macOS and Linux that makes it easy to install, manage, and update software and development tools from its command line.
