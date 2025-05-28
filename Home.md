@@ -90,6 +90,7 @@ Adopting good practices is key to writing clean, efficient, and maintainable Pyt
 
 ## Basics
 * [[Print Statement | Python Print Statement]]
+  * [[Escape Sequences | Python Escape Sequences]]
 * [[printf vs str.format() | Python printf vs str.format()]]
 * [[Variables | Python Variables]]
 * [[Lists | Python Lists]]
