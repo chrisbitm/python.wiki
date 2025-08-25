@@ -187,3 +187,10 @@ Java is commonly used for building applications ranging from web and mobile deve
 * [[Unary Operators | C-Sharp Unary Operators]]
 * [[Logical Operators | C-Sharp Logical Operators]]
 * [[Comparison Operators | Comparison Operators]]
+
+# SQL
+
+## Snowflake
+- Create or Replace Database
+- Use Database
+- Create Schema 
