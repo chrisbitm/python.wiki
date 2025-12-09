@@ -44,4 +44,4 @@ In Scala, Casting converts the Value, not the Variable.  Once a variable has a D
 var b: Int = 50
 b = b.toByte
 ```
-* The variable `b` remains an `Int` Data Type because its Data Type was already chosen when it was declared.
+* The variable `b` remains an `Int` Data Type because its Data Type was already declared.
