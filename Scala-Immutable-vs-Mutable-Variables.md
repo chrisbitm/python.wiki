@@ -1,4 +1,7 @@
-There are two ways to store arguments.  These are either immutable or mutable expressions.  You can also use simple mathematical statements to declare them as well.  These are declared with ```val``` and ```var```.
+There are two ways to store arguments.  These are either immutable or mutable expressions.  These are declared with ```val``` and ```var```.
+
+`val` means an Immutable Variable while `var` means a Mutable Variable
+
 
 ```scala
 val x: Byte = 2+2;
