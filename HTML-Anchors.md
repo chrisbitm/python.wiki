@@ -12,9 +12,14 @@ Anchor Tags, represented by the `<a>` Tag, are used to create Hyperlinks in a We
 * `href` stands for Hypertext Reference.  It is an Attribute use to create a Hyperlink to either a different portion of the same Page, different Website, or a different Page on the same website.
 * `http://www.youtube.com/` is the website that you will go to when clicking on `Visit YouTube`.
 
-### Example 2
+### Example 3
 ```HTML
-<a href="www.youtube.com/" target="_blank" rel="noopener noreferrer" title="This will bring you to the YouTube Website">Visit YouTube</a>
+<a href="www.youtube.com/" 
+ target="_blank" 
+ rel="noopener noreferrer" 
+ title="This will bring you to the YouTube Website">
+ Visit YouTube
+</a>
 ```
 * `target="_blank"` opens the Page in a new Tab at the Top of your Browser.  If a `target` is not specified, the link will open in the same tab.  This is the same as saying `target="_self"`
 * The `title` attribute displays the text whenever the User hovers over the Hyperlink with their Mouse.  This is also called a Tooltip.
