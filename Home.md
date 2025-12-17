@@ -13,13 +13,14 @@ Below is based on the current version, HTML 5
 
 * [[Simple HTML Document | HTML Simple Document]]
 * [[Comments | HTML Comments]]
+* [[Setting the Language | HTML Setting the Language]]
 * [[Attributes | HTML Attributes]]
 * [[Empty Elements | HTML Empty Elements]]
 * [[Headings | HTML Headings]]
 * [[Paragraphs | HTML Paragraphs]]
 * [[Anchors | HTML Anchors]]
 * [[Images | HTML Images]]
-* [[Styles | HTML Styles]]
+* [[Inline Styles | HTML Inline Styles]]
 * [[Advanced Skeleton | HTML Advanced Skeleton]]
 
 
