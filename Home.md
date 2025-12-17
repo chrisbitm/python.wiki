@@ -19,6 +19,7 @@ Below is based on the current version, HTML 5
 * [[Paragraphs | HTML Paragraphs]]
 * [[Anchors | HTML Anchors]]
 * [[Images | HTML Images]]
+* [[Styles | HTML Styles]]
 * [[Advanced Skeleton | HTML Advanced Skeleton]]
 
 
