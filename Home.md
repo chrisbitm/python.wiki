@@ -18,7 +18,7 @@ Below is based on the current version, HTML 5
 * [[Attributes | HTML Attributes]]
 * [[Empty Elements | HTML Empty Elements]]
 * [[Headings | HTML Headings]]
-* [[Paragraphs | HTML Paragraphs]]
+* [[Paragraphs and Preformatted Text | HTML Paragraphs and Preformatted Text]]
 * [[Anchors | HTML Anchors]]
 * [[Images | HTML Images]]
 * [[Inline Styles | HTML Inline Styles]]
