@@ -16,7 +16,7 @@ HTML stands for Hyper Text Markup Language.  It is considered the standard marku
 * The `<html>` tag is the root element of an HTML page.
 * The `<head>` tag contains Meta Information about the HTML Page
 * The `<title>` tag specifies a title for the HTML page (which is shown in the browser's title bar or in the page's tab)
-* The `<body>` tag defines the Document's Body, and is a Container for all the visible Contents, such as Headings, Paragraphs, Images, et cetera.
+* The `<body>` tag defines the Document's Body, and is a Container for all the visible Content, such as Headings, Paragraphs, Images, et cetera.
 * The `<h1>` tag defines a Heading.
 * The `<p>` tag defines a Paragraph of Text.
 
