@@ -31,3 +31,5 @@ You can use other Text Editors such as Notepad++ or VS Code as well if you prefe
 * The `<body>` tag defines the Document's Body, and is a Container for all the visible Content, such as Headings, Paragraphs, Images, et cetera.  Everything that is within `<body>` `</body>` is displayed on the Web Page to the Viewer.
 * The `<h1>` tag defines a Heading.
 * The `<p>` tag defines a Paragraph of Text.
+
+A Web Browser never displays Tags.  However, they are used to determine how to display the content.
