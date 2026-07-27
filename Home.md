@@ -23,6 +23,7 @@ Below is based on the current version, HTML 5
 * [[Anchors | HTML Anchors]]
 * [[Images | HTML Images]]
 * [[Inline Styles | HTML Inline Styles]]
+* [[Page Inspection | HTML Page Inspection]]
 * [[Advanced Skeleton | HTML Advanced Skeleton]]
 
 
