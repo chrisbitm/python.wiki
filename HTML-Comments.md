@@ -1,4 +1,4 @@
-In HTML, Comments are notes or explanations in the code that are ignored by the browser and not displayed on the Webpage.
+In HTML, Comments are notes or explanations in the code that are ignored by the browser and not displayed on the Webpage.  It is helpful to the developer as well as others when working on websites to determine what a block of code does.
 
 You can have comments that span one or multiple lines.
 
