@@ -11,6 +11,7 @@ HTML elements are the building blocks of HTML pages.  It uses elements that are 
 <br />
 Below is based on the current version, HTML 5
 
+# Getting Started
 * [[Simple HTML Document | HTML Simple Document]]
 * [[Comments | HTML Comments]]
 * [[Use of Quotes | HTML Use of Quotes]]
