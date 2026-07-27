@@ -32,4 +32,6 @@ You can use other Text Editors such as Notepad++ or VS Code as well if you prefe
 * The `<h1>` tag defines a Heading.
 * The `<p>` tag defines a Paragraph of Text.
 
-A Web Browser never displays Tags.  However, they are used to determine how to display the content.
+When you have typed the above into a Text Editor, save it as an HTML Document and open the Document in a Web Browser to see the results.  **DO NOT** save it as a Text Document (Which has a .txt extension).
+
+As you may already know, a Web Browser is used for reading HTML Documents.  The Web Browser never display Tags.  However, they are used to determine how to display the content.
