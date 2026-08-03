@@ -26,17 +26,17 @@ A real-world example of the `<hr>` tag is when you want to separate sections in 
 ```
 * Horizontal Rules can make content easier to read and more organized. It's simple, effective, and widely used.
 
-## `<img>`
+## `<img>` and Trailing `</>`
 This tag allows you do display images on your Web Page.
 
 You can either use Absolute Paths or Relative Paths.
 ```html
-<img src="Mountain.jpg" alt="Snowy Caps" Height="100px" Width="300px">
+<img src="https://www.website.com/Mountain.jpg" alt="Snowy Caps" Height="100px" Width="300px">
 
 <img src="Images/Beach_Photo" alt="Summer Bliss">
 ```
 ```html
-<img src="Mountain.jpg" alt="Snowy Caps" Height="100px" Width="300px" />
+<img src="/Mountain.jpg" alt="Snowy Caps" Height="100px" Width="300px" />
 
 <img src="Images/Beach_Photo" alt="Summer Bliss" />
 ```
