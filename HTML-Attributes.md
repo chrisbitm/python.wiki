@@ -38,9 +38,9 @@ Used to apply CSS styles or JavaScript functionality to specific elements.
 ```
 
 ## `lang`
-The Language Attibute goes at the top of the page in the `html` element.  This specifies the language of the Document.  This is beneficial for Search Engines and Web Browsers.
+The Language Attibute goes at the top of the page in the `html` element.  This specifies the language of the Document and defines the language of its contents.
 
-The First two characters define the language.  The last two characters define the Country.  Below is an 
+The First two characters define the language.  The last two characters define the Country.  Below is an example with the 
 ```HTML
 <!doctype html>
 <html lang="en-US">
@@ -55,6 +55,7 @@ Allows for inline CSS styling.  It is not recommended because it will cause the 
 ```HTML
 <p style="text-transform:uppercase;">This will become Uppercase Text</p>
 ```
+
 ## `title`
 The Value of this Attribute shows a tooltip when hovered over its Element.
 ```HTML
