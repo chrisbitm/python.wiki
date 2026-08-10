@@ -45,15 +45,15 @@ The First two characters define the language.  The last two characters define th
 <!doctype html>
 <html lang="en-US">
 <body>
-<h1>My First Page
+<h1>My First Page</h1>
 </body>
 </html>
 ```
 
 ## `style`
-Allows for inline CSS styling.  It is not recommended because it will cause the page to render more slowly.
+Allows for inline CSS styling.  This can be used to change the background color of an element using `background-color`, changing the size of font or changing its type-face using `font-size` and `font-family`.  It is not recommended to use the Style Attribute because it will cause the page to render more slowly than usual.  Regardless, The syntax for Style is a Property-Value pair and its syntax is `<tagname style="property:value">...</tagname>` If you want to add more properties to an Element, use the Semi-colon to `;` in between different properties
 ```HTML
-<p style="text-transform:uppercase;">This will become Uppercase Text</p>
+<p style="background-color:blue;color:white;font-size:20px;text-transform:uppercase;">This will become Uppercase Text</p>
 ```
 
 ## `title`
