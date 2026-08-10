@@ -1,4 +1,4 @@
-All HTML Elements can contain Attributes.  They provide additional information about an Element and help control its behavior or appearance. They're always included in the opening tag of an element and typically consist of a name-value pair. Here are some common Attributes:
+All HTML Elements can contain Attributes.  They provide additional information about an Element and help control its behavior and appearance. They're always included in the opening tag of an element and typically consist of a name-value pair. Here are some common Attributes:
 
 ## `href` 
 `href` stands for HyperText Reference.  It specifies the URL a Hyperlink should navigate to.
@@ -11,6 +11,16 @@ All HTML Elements can contain Attributes.  They provide additional information a
 ```HTML
 <img src="Mountains.png" />
 ```
+
+## `height` & `width`
+When it comes to Image Elements, If either a Height or a Width Attribute is present, the image itself will be full scale.  You can also have a custom height or width.  Careful, because specifying the wrong dimensions may distort the image to unfavorable results.
+```HTML
+<img src="Mountains.png" height="200px" width="50px" />
+``` 
+However, if you use the `auto` value, the dimensions will be proportional.
+```HTML
+<img src="Mountains.png" height="auto" width="50px" />
+``` 
 
 ## `alt`
 Provides alternative text if the image cannot be displayed.  This is a recommended attribute.
@@ -27,6 +37,18 @@ Used to apply CSS styles or JavaScript functionality to specific elements.
 <p id="section">This element will have a different style than the rest!</p>
 ```
 
+## `lang`
+The Language Attibute goes at the top of the page in the `html` element.  This specifies the language of the Document.  This is beneficial for Search Engines and Web Browsers.
+
+The First two characters define the language.  The last two characters define the Country.  Below is an 
+```HTML
+<!doctype html>
+<html lang="en-US">
+<body>
+<h1>My First Page
+</body>
+</html>
+```
 
 ## `style`
 Allows for inline CSS styling.  It is not recommended because it will cause the page to render more slowly.
@@ -34,7 +56,18 @@ Allows for inline CSS styling.  It is not recommended because it will cause the 
 <p style="text-transform:uppercase;">This will become Uppercase Text</p>
 ```
 ## `title`
-Adds a tooltip when hovered over an element.
-- **`disabled`**, **`readonly`** (for form elements): Controls user interaction with input fields.
-- **`target`** (for `<a>`): Specifies where to open a linked document (e.g., `_blank` for a new tab).
-- **`data-*`**: Custom attributes for storing extra information, often used in JavaScript.
+The Value of this Attribute shows a tooltip when hovered over its Element.
+```HTML
+<!doctype html>
+<html lang="en-US">
+<head>
+<title>My First Page</title
+</head>
+<body>
+<h1 title="Heading Title">Flowers</h1>
+<p title="Description">This is a description about Flowers.</p>
+</body>
+</html>
+```
+
+You can use either single or double quotes when it comes to HTML Attributes.  They also aren't Case-Sensitive, However, it is recommended to use Double Quotes for Attributes and all lower-case for all elements.
