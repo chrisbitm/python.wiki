@@ -25,6 +25,7 @@ Below is based on the current version, HTML 5
 * [[Inline Styles | HTML Inline Styles]]
 * [[Page Inspection | HTML Page Inspection]]
 * [[Advanced Skeleton | HTML Advanced Skeleton]]
+* [[Formatting | HTML Formatting]]
 
 
 # CSS
