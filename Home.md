@@ -1,8 +1,9 @@
 # [UNDER CONSTRUCTION]
 
 # About
+Below you will find a plethora of Tutorials to Programming and Markup Languages
 
-# HTML
+## HTML
 Hypertext Markup Language (HTML) is the standard mark-up language for documents designed to be displayed in a web browser.  It defines the content and structure of web content. <br />
 <br />
 Web browsers can either render HTML documents from a Web Server or from local storage and its purpose is to describe the structure of a Web Page. <br />
@@ -11,7 +12,7 @@ HTML elements are the building blocks of HTML pages.  It uses elements that are 
 <br />
 Below is based on the current version, HTML 5
 
-# Getting Started
+### Getting Started
 * [[Simple HTML Document | HTML Simple Document]]
 * [[Comments | HTML Comments]]
 * [[Use of Quotes | HTML Use of Quotes]]
