@@ -1,4 +1,4 @@
-In addition with the Paragraph Element, you can also Bold, Italic, and underline text, among other things.  One thing to note is that you must close out its Child Element before closing out its Parent when it comes to formatting text.
+In addition, with the Paragraph Element, you can also Bold, Italic, and Underline Text, among other things.  One thing to note is that you must close out its Child Element before closing out its Parent when it comes to formatting text.
 
 `<b>` vs `<strong>`
 Both will give the block of text a Visual Style.  On the surface, they look identical when viewed in a Web Browser; however, the `<strong>` element gives text a sense of importance.  The difference between these two is semantic meaning.  The `<b>` tag is used if you want to offset text from others in a styled manner, while the `<strong>` tag can be used by Screen Readers and Search Engines to emphasize importance of either a word or a phrase.
