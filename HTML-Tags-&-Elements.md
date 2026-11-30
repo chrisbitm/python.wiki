@@ -15,6 +15,3 @@ An HTML element is a complete structure that includes the Opening tag, Content, 
 * `<p>` is the Opening Tag.
 * `This is a paragraph` is the Content
 * `</p>` is the Closing Tag.
----
-
-> HTML elements can also include additional features and metadata, which will be covered on a separate wiki
