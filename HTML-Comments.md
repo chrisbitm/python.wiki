@@ -1,30 +1,76 @@
-In HTML, Comments are notes or explanations in the code that are ignored by the browser and not displayed on the Webpage.  It is helpful to the developer as well as others when working on websites to determine what a block of code does.
+# HTML Comments
 
-You can have comments that span one or multiple lines.
+HTML comments are notes within the source code that are ignored by the browser and are not displayed on the web page. They are commonly used to explain code, organize sections of a document, and temporarily disable content during testing.
 
-```HTML
+## Comment Syntax
+
+```html
 <!-- This is a comment -->
 ```
-* `<!--` This syntax marks the beginning of the Comment
-* `-->` signifies the end of the Comment.
 
-```HTML
+### Structure
+
+| Syntax | Purpose |
+|----------|----------|
+| `<!--` | Begins a comment. |
+| `-->` | Ends a comment. |
+
+---
+
+## Multi-Line Comments
+
+Comments can span multiple lines.
+
+```html
 <!--
-  This is a Multi-Line Comment
-  Here you can discuss a Block 
-  of code or anything you want.
+This is a multi-line comment.
+
+You can use comments to explain code,
+describe sections, or leave notes
+for yourself and other developers.
 -->
 ```
 
-You can even use it to temporarily disable code so that it will not render in a Browser.  This is useful if you want to debug a Webpage.
-```HTML
+---
+
+## Commenting Out Code
+
+Comments can be used to temporarily disable HTML code without deleting it.
+
+```html
 <!--
 <p>My name is Jacob and I am 10 years old.</p>
-<img src="jacob.jpg" alt="School Picture" Height="100px" />
+<img src="jacob.jpg" alt="School Picture" height="100">
 -->
 
-<img src="lamp.jpg" alt="A functioning lamp" height="50px" />
+<img src="lamp.jpg" alt="A functioning lamp" height="50">
 ```
-* The Broswer will not render the Paragraph Element nor the Image Element because it's been commented out.  To display this, just remove the `<!-- -->`
 
-Comments can be also used to organize code to improve readability and organization.  The more Comments you have could prove to be for the better and can help any developer (Including you) with Website Development.
+In this example, the browser will only display the lamp image because the paragraph and first image have been commented out.
+
+---
+
+## Common Uses
+
+Comments are often used to:
+
+- Explain complex code.
+- Organize sections of a document.
+- Leave notes for other developers.
+- Temporarily disable code while testing.
+
+---
+
+## Notes
+
+- Comments are visible in the page source but are not displayed by the browser.
+- Avoid storing sensitive information in comments.
+- Use comments sparingly. Too many comments can make code harder to read.
+
+---
+
+## Related Articles
+
+- [[HTML Tags & Elements]]
+- [[HTML Attributes]]
+- [[HTML Simple Document]]
