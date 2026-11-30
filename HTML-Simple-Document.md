@@ -1,9 +1,6 @@
-# HTML Simple Document
-
 ## Writing a simple HTML Template
 
-HTML documents provide the structure of a web page. Below is a basic HTML document that can be used as a starting template for learning HTML.
-
+HTML documents provide the structure of a web page. Below is a basic HTML template that can be used as a starting point for learning HTML.
 ```html
 <!DOCTYPE html>
 <html>
@@ -33,18 +30,22 @@ HTML documents provide the structure of a web page. Below is a basic HTML docume
 
 ## Creating the Document
 
-You can create an HTML document with any text editor, including:
+You can create an HTML document with any text editor:
 
 - Notepad (Windows)
 - TextEdit (macOS)
 - Nano (Linux)
-- Visual Studio Code (For Developers)
 
 ### Steps
 
 1. Open a text editor.
 2. Copy the example above into a new file.
-3. Save the file with an `.html` extension with any title you like such as `index` thus making the full filename `index.html` 
+3. Save the file with an `.html` extension and name it the following:
+
+```text
+index.html
+```
+
 4. Open the file in a web browser.
 
 ---
@@ -59,7 +60,7 @@ The browser renders the content inside the document and does not display the HTM
 
 ## Notes
 
-- Proper indentation improves readability but is not required.
+- Proper indentation improves readability but is not required.  You can download code editors such as Visual Studio Code that provide such features.
 - HTML files are typically saved with the `.html` extension.
 - Most websites use `index.html` as the default home page.
 
