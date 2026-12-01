@@ -12,7 +12,8 @@ Below is based on the current version, HTML 5
 
 ### Getting Started
 * [[Tags & Elements| HTML Tags & Elements]]
-* [[Empty Elements | HTML Empty Elements]]
+* [[Empty Elements (Void Elements) | HTML Empty Elements (Void Elements)]]
+* [[Element Hierarchy | HTML Element Hierarchy]]
 * [[Simple HTML Document | HTML Simple Document]]
 * [[Comments | HTML Comments]]
 * [[Attributes | HTML Attributes]]
