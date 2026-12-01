@@ -38,7 +38,9 @@ Below is based on the current version, HTML 5
 * [[Advanced Skeleton | HTML Advanced Skeleton]]
 
 ### Other
-* [[HTML Block-Level vs Inline Elements]]
+* [[Block-level vs Inline Elements | HTML Block-Level vs Inline Elements]]
+* [[Forms | HTML Forms]]
+* [[Semantic Elements | HTML Semantic Elements]]
 
 # CSS
 
