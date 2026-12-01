@@ -2,11 +2,15 @@
 
 Colors can be applied to HTML elements using the `style` attribute.
 
+```html
+<p style="color: red;">Red Text</p>
+```
+
 ---
 
 ## Color Names
 
-HTML supports many predefined color names.
+HTML supports predefined color names.
 
 ```html
 <p style="color: red;">Red Text</p>
@@ -14,19 +18,34 @@ HTML supports many predefined color names.
 <p style="color: green;">Green Text</p>
 ```
 
+Common color names include:
+
+| Color |
+|---------|
+| `red` |
+| `green` |
+| `blue` |
+| `black` |
+| `white` |
+| `yellow` |
+| `purple` |
+| `orange` |
+
 ---
 
-## Hexadecimal Colors
+## HEX Colors
 
-Hex colors begin with the `#` symbol and consist of six hexadecimal characters.
+HEX colors begin with the `#` symbol followed by six hexadecimal characters.
 
 ```html
-<p style="color: #ff0000;">Red Text</p>
+<p style="color: #ff0000;">
+    Red Text
+</p>
 ```
 
 ### Common Examples
 
-| Color | Hex Value |
+| Color | HEX |
 |---------|---------|
 | Red | `#ff0000` |
 | Green | `#00ff00` |
@@ -38,7 +57,9 @@ Hex colors begin with the `#` symbol and consist of six hexadecimal characters.
 
 ## RGB Colors
 
-RGB colors define values for red, green, and blue.
+RGB stands for **Red, Green, Blue**.
+
+Each value ranges from `0` to `255`.
 
 ```html
 <p style="color: rgb(255, 0, 0);">
@@ -46,11 +67,92 @@ RGB colors define values for red, green, and blue.
 </p>
 ```
 
+### Examples
+
+| Color | RGB |
+|---------|---------|
+| Red | `rgb(255, 0, 0)` |
+| Green | `rgb(0, 255, 0)` |
+| Blue | `rgb(0, 0, 255)` |
+
+---
+
+## RGBA Colors
+
+RGBA adds an alpha channel for transparency.
+
+The alpha value ranges from:
+
+```text
+0.0 (fully transparent)
+1.0 (fully opaque)
+```
+
+Example:
+
+```html
+<p style="color: rgba(255, 0, 0, 0.5);">
+    Semi-transparent Red Text
+</p>
+```
+
+---
+
+## HSL Colors
+
+HSL stands for:
+
+- Hue
+- Saturation
+- Lightness
+
+Example:
+
+```html
+<p style="color: hsl(0, 100%, 50%);">
+    Red Text
+</p>
+```
+
+### Components
+
+| Component | Meaning |
+|------------|------------|
+| Hue | Color on the color wheel |
+| Saturation | Color intensity |
+| Lightness | Brightness of the color |
+
+---
+
+## HSLA Colors
+
+HSLA adds transparency to HSL.
+
+Example:
+
+```html
+<p style="color: hsla(0, 100%, 50%, 0.5);">
+    Semi-transparent Red Text
+</p>
+```
+
+---
+
+## Text Colors
+
+Text color is controlled using the `color` property.
+
+```html
+<p style="color: blue;">
+    Blue Text
+</p>
+```
+
 ---
 
 ## Background Colors
 
-Colors can also be applied to backgrounds.
+Background color is controlled using the `background-color` property.
 
 ```html
 <p style="background-color: yellow;">
@@ -60,11 +162,20 @@ Colors can also be applied to backgrounds.
 
 ---
 
+## Best Practices
+
+- Use colors that provide sufficient contrast.
+- Avoid relying solely on color to convey meaning.
+- Choose colors that improve readability.
+- Maintain consistency throughout a website.
+
+---
+
 ## Notes
 
-- Colors are commonly applied with CSS.
-- Color values can be specified using names, hexadecimal values, or RGB values.
-- Modern web development often uses CSS stylesheets instead of inline styles.
+- Colors are commonly applied using CSS.
+- Color values can be specified using names, HEX, RGB, RGBA, HSL, and HSLA.
+- Modern websites often define colors in external stylesheets.
 
 ---
 
