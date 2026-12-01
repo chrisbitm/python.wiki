@@ -1,6 +1,7 @@
 ## Writing a simple HTML Template
 
 HTML documents provide the structure of a web page. Below is a basic HTML template that can be used as a starting point for learning HTML.
+
 ```html
 <!DOCTYPE html>
 <html>
@@ -63,6 +64,8 @@ The browser renders the content inside the document and does not display the HTM
 - Proper indentation improves readability but is not required.  You can download code editors such as Visual Studio Code that provide such features.
 - HTML files are typically saved with the `.html` extension.
 - Most websites use `index.html` as the default home page.
+- The DOCTYPE declaration is not case-sensitive; therefore, `<!DOCTYPE html>` is the most commonly used and recommended format.
+
 
 ---
 
