@@ -1,42 +1,172 @@
-Anchor Tags, represented by the `<a>` Tag, are used to create Hyperlinks in a Webpage. They allow Users to navigate to other pages, websites, or even specific Sections within a Page.
+# HTML Anchors
 
-```HTML
-<a href="#">Click Here</a>
+The `<a>` (anchor) element creates hyperlinks. Hyperlinks allow users to navigate to other pages, websites, files, or locations within a page.
+
+## Basic Link
+
+The `href` attribute specifies the destination of the hyperlink.
+
+```html
+<a href="https://www.youtube.com">Visit YouTube</a>
 ```
-* If you are a Developer and creating a Website.  You can use `#` as a Placeholder in order to test to see how the Document will look.  Since there is no URL specified, the Anchor will not redirect.
 
-### Example 2
-```HTML
-<a href="https://www.youtube.com/">Visit YouTube</a>
+### Output
+
+Visit YouTube
+
+---
+
+## Placeholder Links
+
+During development, a placeholder link can be used when the final destination is not yet available.
+
+```html
+<a href="#">Coming Soon</a>
 ```
-* `href` stands for Hypertext Reference.  It is an Attribute use to create a Hyperlink to either a different portion of the same Page, different Website, or a different Page on the same website.
-* `http://www.youtube.com/` is the website that you will go to when clicking on `Visit YouTube`.
 
-### Example 3
-```HTML
-<a href="www.youtube.com/" 
- target="_blank" 
- rel="noopener noreferrer" 
- title="This will bring you to the YouTube Website">
- Visit YouTube
+Common uses include:
+
+- Designing site navigation.
+- Prototyping page layouts.
+- Testing link appearance and styling.
+- Creating menus before destination pages exist.
+
+The `#` character links to the top of the current page. When used by itself, it often serves as a temporary placeholder until a final URL is available.
+
+---
+
+## Internal Page Links
+
+Anchor elements can also link to specific sections within the same page.
+
+```html
+<a href="#contact">Contact Us</a>
+```
+
+```html
+<section id="contact">
+    <h2>Contact Us</h2>
+</section>
+```
+
+When selected, the browser scrolls to the element with the matching `id` value.
+
+
+
+## Opening Links in a New Tab
+
+The `target` attribute controls where the linked page opens.
+
+```html
+<a href="https://www.youtube.com" target="_blank">
+    Visit YouTube
 </a>
 ```
-* `target="_blank"` opens the Page in a new Tab at the Top of your Browser.  If a `target` is not specified, the link will open in the same tab.  This is the same as saying `target="_self"`
-* The `title` attribute displays the text whenever the User hovers over the Hyperlink with their Mouse.  This is also called a Tooltip.
-* The `rel` attribute defines the relationship between the current page and the linked resource.  More on this below.  It is especially useful for improving SEO, Security, and Accessibility.
 
-### `rel="nofollow"`
-You are telling Search Engines not to pass any Link Equity (OR Rank) to the Linked Page. This is useful to preventing spam links in user-generated content.
-In other words, from the example YouTube above, the site doesn't become more popular based on the traffic of your site.
-```HTML
-<a href="https://example.com" rel="nofollow">Visit Example</a>
+### Common Values
+
+| Value | Description |
+|---------|-------------|
+| `_self` | Opens the link in the current tab (default). |
+| `_blank` | Opens the link in a new tab or window. |
+| `_parent` | Opens the link in the parent frame. Primarily used with frames and iframes. |
+| `_top` | Opens the link in the full browser window, replacing any frames or iframes. |
+
+
+---
+
+## Link Tooltips
+
+The title attribute displays additional information when a user hovers over a link.  This information is commonly displayed as a tooltip.
+
+```html
+<a href="https://www.youtube.com"
+   title="Visit the YouTube website">
+    Visit YouTube
+</a>
 ```
 
-### `rel="noopener"`
-This is a Security Feature that helps protect your Website from potential vulnerabilities. When you use this attribute, it prevents the newly opened tab from being able to access the window.opener property. This reduces the risk of the newly opened tab potentially manipulating the original page with malicious scripts.
+---
 
-### `rel=noreferrer`
-This is a Privacy Attribute that prevents the Referrer header from being sent.  Or, in other words, your site.  Following the example below.  If you have an external link to YouTube on your site, then the YouTube Domain will not know :
-```HTML
-<a href="http://www.youtube.com/" rel="noreferrer">Click to go to YouTube</a>
+## The rel Attribute
+
+The `rel` attribute describes the relationship between the current page and the linked resource.
+
+### noreferrer
+
+Prevents the destination website from receiving referrer information.
+
+```html
+<a href="https://www.youtube.com"
+   rel="noreferrer">
+    Visit YouTube
+</a>
 ```
+
+### noopener
+
+Improves security when using `target="_blank"` by preventing the newly opened page from accessing the original page.
+
+```html
+<a href="https://www.youtube.com"
+   target="_blank"
+   rel="noopener">
+    Visit YouTube
+</a>
+```
+
+### nofollow
+
+Indicates that search engines should not pass ranking value to the linked page.
+
+```html
+<a href="https://example.com"
+   rel="nofollow">
+    Visit Example
+</a>
+```
+
+---
+
+## Recommended External Link Pattern
+
+When opening an external website in a new tab, the following pattern is commonly used:
+
+```html
+<a href="https://www.youtube.com"
+   target="_blank"
+   rel="noopener noreferrer">
+      Visit YouTube
+</a>
+```
+
+This improves both security and privacy.
+
+---
+
+## Best Practices
+
+- Always provide meaningful link text.
+- Avoid using "Click Here" as the visible link text whenever possible.
+- Use `target="_blank"` only when opening a new tab is beneficial.
+- Use `rel="noopener noreferrer"` with external links that open in a new tab.
+
+---
+
+## Notes
+
+- The `<a>` element requires an `href` attribute to function as a hyperlink.
+- Anchor elements can link to pages, files, email addresses, and locations within a page.
+- Links can contain text, images, or other inline elements.
+- `_self` is the default value and is commonly used on most websites.
+- `_blank` is commonly used for external websites.
+
+
+---
+
+## Related Articles
+
+- [[Attributes]]
+- [[Simple HTML Document]]
+- [[Images]]
+- [[Formatting]]
