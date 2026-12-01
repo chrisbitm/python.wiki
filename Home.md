@@ -30,12 +30,18 @@ Below is based on the current version, HTML 5
 
 ### Styling
 * [[Inline Styles | HTML Inline Styles]]
+* [[Internal Styles | HTML Internal Styles]]
+* [[External Styles | HTML External Styles]]
+* [[Colors | HTML Colors]]
+
+
 
 ### Developer Tools
 * [[Page Inspection | HTML Page Inspection]]
 
 ### Document Structure
 * [[Advanced Skeleton | HTML Advanced Skeleton]]
+
 
 ### Other
 * [[Block-level vs Inline Elements | HTML Block-Level vs Inline Elements]]
