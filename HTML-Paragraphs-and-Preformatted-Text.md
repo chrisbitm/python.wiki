@@ -1,38 +1,112 @@
-The `<p>` element denotes a Block of text.  Using this Element will always start a new line and adds a bit of margin between text bodies.  
-```HTML
-<p>This is a Paragraph of text</p>
-<p>This is another Paragraph of text</p>
-```
-If there are any spaces in between the tags, the Web Browser ignores it even if there is space in the beginning of the text.  The next two examples will render the same results.
-```HTML
-<p>
- This paragraph
-contains a lot of lines
-   but the browser
-ignores it.
-</p>
+# HTML Paragraphs and Preformatted Text
 
+HTML provides several elements for displaying text content. The most common are the paragraph (`<p>`) element and the preformatted text (`<pre>`) element.
+
+---
+
+## Paragraphs
+
+The `<p>` element defines a paragraph of text.
+
+Each paragraph begins on a new line, and browsers typically add space between paragraphs.
+
+```html
+<p>This is a paragraph of text.</p>
+
+<p>This is another paragraph of text.</p>
+```
+
+### Output
+
+```text
+This is a paragraph of text.
+
+This is another paragraph of text.
+```
+
+---
+
+## Whitespace Handling
+
+Browsers automatically collapse consecutive spaces, tabs, and line breaks into a single space.
+
+The following examples render the same result:
+
+```html
 <p>
 This paragraph
-contains a lot                of lines
-but the browser
-ignores it.
+contains multiple lines
+of text.
 </p>
 ```
 
-None can be sure how the page will be displayed on screen.  You may be viewing the Web Page on a Desktop with a Big Monitor or a Laptop not hooked up to a second monitor or a Mobile Device with an even smaller Display Screen.  To make matters worse, resizing the Web Browser's Window Pane will also show different results as well.
-
-One of the tricks that can be used to display text as proper as typed on the page. Such as viewing a poem, you can use the `pre` Element, stands for pre-formatted text.  The below example will not render the beginning of this poem as you may intend.
-```HTML
+```html
 <p>
-   Roses are red.
-   Violets are Blue.
+This paragraph     contains multiple lines     of text.
 </p>
 ```
-However, using the `pre` Element will render the start of this poem correctly, even including the indentation before the start of each line.
-```HTML
+
+### Output
+
+```text
+This paragraph contains multiple lines of text.
+```
+
+Because of this behavior, HTML should not be used to control spacing or layout through extra spaces and line breaks.
+
+---
+
+## Preformatted Text
+
+The `<pre>` element preserves whitespace exactly as it appears in the source code.
+
+This is useful for displaying:
+
+- Poems
+- ASCII art
+- Code examples
+- Text where spacing is important
+
+```html
 <pre>
-   Roses are red.
-   Violets are Blue.
+Roses are red.
+    Violets are blue.
+        HTML is fun.
 </pre>
 ```
+
+### Output
+
+```text
+Roses are red.
+    Violets are blue.
+        HTML is fun.
+```
+
+Unlike the `<p>` element, the `<pre>` element preserves indentation, spaces, and line breaks.
+
+---
+
+## Best Practices
+
+- Use `<p>` for normal text content.
+- Use `<pre>` when spacing and formatting must be preserved.
+- Do not add extra spaces or line breaks to control page layout.
+- Use CSS for presentation and styling.
+
+---
+
+## Notes
+
+- Browsers automatically collapse multiple spaces within normal text.
+- Paragraphs create separate blocks of content.
+- Preformatted text preserves whitespace exactly as written.
+
+---
+
+## Related Articles
+
+- [[Tags & Elements]]
+- [[Simple HTML Document]]
+- [[Headings]]
+- [[Formatting]]
