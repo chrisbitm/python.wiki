@@ -1,57 +1,166 @@
-In addition, with the Paragraph Element, you can also Bold, Italic, and Underline Text, among other things.
+# HTML Formatting
 
-### `<b>` and `<strong>`
-Both will give the block of text a Visual Style.  On the surface, they look identical when viewed in a Web Browser; however, the `<strong>` element gives text a sense of importance.  The difference between these two is semantic meaning.  The `<b>` tag is used if you want to offset text from others in a styled manner, while the `<strong>` tag can be used by Screen Readers and Search Engines to emphasize importance of either a word or a phrase.
-```HTML
-<p><b>This is bold text</b></p>
-<p><strong>Warning: </strong>This action cannot be undone</p>
+HTML provides several elements that can change the appearance and meaning of text. Some formatting elements are purely visual, while others add semantic meaning that can be used by browsers, screen readers, and search engines.
+
+---
+
+## Bold Text
+
+### `<b>`
+
+The `<b>` element displays text in bold without adding special semantic meaning.
+
+```html
+<p><b>This text is bold.</b></p>
 ```
 
-### `<i>` and `<em>`
-Same as with Bold.  `<i>` and `<em>` emphasize text with visual style.  They however differ.  `<i>` is used for style and presentation.  This can be Forign Words, Technical Terms, Speech Bubbles, etc.  While `<em>` is used to denote sematic weight of a word or phrase.  Screen Readers will render the text with emphasis as well.
+### `<strong>`
 
-```HTML
-<p><i>This is italic text</i></p>
-<p>This belongs to <em>Her</em>!  NOT <em>Him</em>!</p>
+The `<strong>` element indicates that text is important. Browsers typically display it in bold.
+
+```html
+<p><strong>Warning:</strong> This action cannot be undone.</p>
 ```
+
+### When to Use
+
+- Use `<b>` for visual emphasis.
+- Use `<strong>` when the text has importance or urgency.
+
+---
+
+## Italic Text
+
+### `<i>`
+
+The `<i>` element displays text in italics without adding emphasis.
+
+```html
+<p>This text is <i>italic</i>.</p>
+```
+
+### `<em>`
+
+The `<em>` element emphasizes text. Browsers typically display it in italics.
+
+```html
+<p>Please <em>do not</em> touch the display.</p>
+```
+
+### When to Use
+
+- Use `<i>` for alternate voice, foreign words, or technical terms.
+- Use `<em>` when text should be emphasized.
+
+---
+
+## Highlighted Text
 
 ### `<mark>`
-This will highlight text, as if using a Highlighter to a piece of paper.  This is more meaning than just giving text a yellow background.  It has more meaning than that.  It shows that what someone is viewing is important.  This can also be used to emphasize a result when using a search engine.
 
-```HTML
+The `<mark>` element highlights text to indicate relevance or importance within a particular context.
+
+```html
 <p>You searched for the word: <mark>Tomato</mark>.</p>
 ```
 
-### `<del>` vs `<s>` vs `<ins>`
-`<del>` marks content that has been removed from a Document with semantic intent.  It’s not just “crossed-out text” — it tells browsers, assistive tech, and search engines: This text used to be here, but it has been deleted.  Screen Readers may be able to tell you that it is deleted text, which enhances accessibility.
+---
 
-Uses of the `<del>` element is for legal documentation, revision provisioning, CMS Systems, etc.  This Element is used to tell the Viewer that Text "used to be here, but it isn't anymore.  It is also commonly paired with the Insert Element.
+## Deleted and Inserted Text
 
-```HTML
-<p>This Policy is <del>Terminated</del>!</p>
+### `<del>`
+
+The `<del>` element represents content that has been removed from a document.
+
+```html
+<p>This policy is <del>terminated</del>.</p>
 ```
 
-`<s>` means “This is no longer accurate or relevant,” rather than text that was removed.  An example of this is a Grocery Website when a Price Tag is Slashed denoting either a Lower Price or a Sale
+### `<ins>`
 
-```HTML
-<p>Sale:<br /> <s>$3.99</s> $2.34</p>
+The `<ins>` element represents content that has been added to a document.
+
+```html
+<p>This policy is <ins>updated</ins>.</p>
 ```
 
-`<ins>` is the opposite of the Delete Element.  It is used to tell Web Browsers that "This reading has been updated and/or reworked."  As mentioned above, this is commonly used with the `<del>` tag.
-```HTML
-<p>This Policy is <del>Terminated</del> <ins>Updated</ins>!</p>
+### Example
+
+```html
+<p>
+    This policy is
+    <del>terminated</del>
+    <ins>updated</ins>.
+</p>
 ```
 
-### `<sub>` and `<sup>`
-The Subscript Element renders text in a smaller font half a line below the normal flow of text.  This is useful if you want to display things such as chemical formulas.
+---
 
-```HTML
+## Strikethrough Text
+
+### `<s>`
+
+The `<s>` element indicates content that is no longer accurate or relevant.
+
+```html
+<p>Sale: <s>$3.99</s> $2.34</p>
+```
+
+---
+
+## Subscript and Superscript
+
+### `<sub>`
+
+The `<sub>` element displays text slightly below the normal text line.
+
+```html
 <p>H<sub>2</sub>O</p>
 ```
 
-The Superscript Element renders text in a smaller font but half a line above the normal flow of text.  This is useful if you want to display things such as Mathematical Equations.  It can also be used to denote Footnote Citations
+Common uses include:
 
-```HTML
+- Chemical formulas
+- Mathematical notation
+
+---
+
+### `<sup>`
+
+The `<sup>` element displays text slightly above the normal text line.
+
+```html
 <p>2<sup>3</sup> equals 8</p>
-<p><sup>[1]</sup>William Shakespeare - Romeo & Juliet</p>
 ```
+
+Common uses include:
+
+- Exponents
+- Footnotes
+- Citations
+
+---
+
+## Best Practices
+
+- Use semantic elements whenever possible.
+- Use `<strong>` instead of `<b>` when text conveys importance.
+- Use `<em>` instead of `<i>` when text requires emphasis.
+- Use formatting elements to enhance content, not replace proper structure.
+
+---
+
+## Notes
+
+- Most formatting elements affect both presentation and meaning.
+- Browsers may apply default styling differently.
+- CSS can be used to customize the appearance of formatted text.
+
+---
+
+## Related Articles
+
+- [[Paragraphs and Preformatted Text]]
+- [[Headings]]
+- [[Tags & Elements]]
+- [[Inline Styles]]
