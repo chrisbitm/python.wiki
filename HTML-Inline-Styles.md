@@ -1,18 +1,78 @@
-In HTML, inline styles are CSS rules applied directly to a specific HTML element using the style attribute inside that element’s opening tag.
+# HTML Inline Styles
 
-They affect only that element and override styles from internal (<style>) or external (.css) stylesheets, unless overridden by !important.
+Inline styles allow CSS rules to be applied directly to an HTML element using the `style` attribute.
 
-The Syntax for this is
+Unlike external stylesheets or internal style blocks, inline styles affect only the element in which they are defined.
+
+---
+
+## Syntax
+
+Inline styles are written inside the `style` attribute.
+
+```html
+<tag style="property:value;">
 ```
-<tag style="property:value">
+
+Multiple CSS declarations can be separated with semicolons.
+
+```html
+<tag style="property:value; property:value;">
 ```
 
-```HTML
-<h1 style="color:blue">Notice</h1>
-<p style="color:red">Warning</p>
+---
+
+## Examples
+
+### Changing Text Color
+
+```html
+<h1 style="color: blue;">Notice</h1>
 ```
-Inline Styles are for the most part discouraged because they are page specific and when you want to make major edits in the future it can become cumbersome when looking over an entire HTML Document.  This could also prove difficult when creating additional web pages if consistency among elements is your aim.
 
-In-line Styles are Cascading Style Sheet (CSS) Properties and are written in much the same way.  However, you have to declare the `style=` Attribute to whatever Element
+### Multiple Declarations
 
-There are a few use cases as to why using Inline Styles are relevant.  For starters, if you don't want consistency for a Page or Two on your Website then 
+```html
+<p style="color: red; font-size: 20px;">
+    Warning!
+</p>
+```
+
+---
+
+## Advantages
+
+- Simple to apply.
+- Useful for testing styles.
+- Affects only the selected element.
+
+---
+
+## Disadvantages
+
+- Can become difficult to maintain.
+- Reusing styles requires repeating code.
+- Mixing content and presentation can reduce readability.
+
+---
+
+## Best Practices
+
+- Use inline styles sparingly.
+- Keep styles simple and easy to read.
+- Consider other styling methods when multiple elements require the same styles.
+
+---
+
+## Notes
+
+- Inline styles use the `style` attribute.
+- Each declaration consists of a property and a value.
+- Multiple declarations are separated by semicolons.
+
+---
+
+## Related Articles
+
+- [[Attributes]]
+- [[Formatting]]
