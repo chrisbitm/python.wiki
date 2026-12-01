@@ -22,5 +22,5 @@ Attributes are placed inside an element's opening tag and usually consist of a n
 
 - Attributes are placed inside an element's opening tag.
 - Attributes typically consist of a name and value pair.
-- Attribute values should always be within double quotes (`"`).
+- Attribute values should always be within double quotes (`"`).  This makes the Browser render correctly in case if there are spaces.
 - An element can contain multiple attributes.
