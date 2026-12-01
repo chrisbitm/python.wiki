@@ -16,8 +16,7 @@ Below is based on the current version, HTML 5
 * [[Simple HTML Document | HTML Simple Document]]
 * [[Comments | HTML Comments]]
 * [[Attributes | HTML Attributes]]
-* [[Use of Quotes | HTML Use of Quotes]]
-* [[Setting the Language | HTML Setting the Language]]
+* [[Language Attribute | HTML Language Attribute]]
 
 ### Text Content
 * [[Headings | HTML Headings]]
