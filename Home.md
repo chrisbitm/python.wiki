@@ -37,6 +37,8 @@ Below is based on the current version, HTML 5
 ### Document Structure
 * [[Advanced Skeleton | HTML Advanced Skeleton]]
 
+### Other
+* [[HTML Block-Level vs Inline Elements]]
 
 # CSS
 
