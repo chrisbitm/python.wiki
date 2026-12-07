@@ -22,6 +22,8 @@ Below is based on the current version, HTML 5
 
 ## Semantic Text Elements
 * [[Abbreviation | HTML Abbreviation]]
+* [[Address | HTML Address]]
+* [[Bi-directional Override | HTML Bi-directional Override]]
 
 ### Text Content
 * [[Headings | HTML Headings]]
@@ -52,8 +54,15 @@ Below is based on the current version, HTML 5
 * [[Forms | HTML Forms]]
 * [[Semantic Elements | HTML Semantic Elements]]
 * [[Quotations and Citations | HTML Quotations and Citations]]
+* [[Lists | HTML Lists]]
+* [[Tables | HTML Tables]]
+* [[DIV Elements| HTML DIV Elements]]
+* [[Entities | HTML Entities]]
+* [[Metadata | HTML Metadata]]
+* [[Favicons | HTML Favicons]]
 
 # CSS
+* [[Anchor States| CSS Anchor States]]
 
 # JavaScript
 
