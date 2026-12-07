@@ -164,6 +164,42 @@ This improves both security and privacy.
 
 ---
 
+## Link States
+
+Links can appear differently depending on their state.
+
+Common link states include:
+
+| State | Description |
+|---------|-------------|
+| `:link` | An unvisited link. |
+| `:visited` | A link that has been visited. |
+| `:hover` | A link when the pointer is over it. |
+| `:active` | A link while it is being selected. |
+
+Example:
+
+```css
+a:link {
+    color: blue;
+}
+
+a:visited {
+    color: purple;
+}
+
+a:hover {
+    color: red;
+}
+
+a:active {
+    color: green;
+}
+```
+
+These states are typically styled using CSS.
+
+
 ## Related Articles
 
 - [[Attributes]]
