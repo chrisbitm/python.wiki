@@ -32,6 +32,7 @@ Below is based on the current version, HTML 5
 ### Links & Media
 * [[Anchors | HTML Anchors]]
 * [[Images | HTML Images]]
+  * [[maps]]
 
 ### Styling
 * [[Inline Styles | HTML Inline Styles]]
