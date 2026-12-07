@@ -14,7 +14,6 @@ Below is based on the current version, HTML 5
 * [[What is a Document Object Model | HTML Document Object Model]]
 * [[Tags & Elements| HTML Tags & Elements]]
 * [[Empty Elements (Void Elements) | HTML Empty Elements (Void Elements)]]
-* [[Element Hierarchy | HTML Element Hierarchy]]
 * [[Simple HTML Document | HTML Simple Document]]
 * [[Comments | HTML Comments]]
 * [[Attributes | HTML Attributes]]
@@ -46,19 +45,21 @@ Below is based on the current version, HTML 5
 * [[Page Inspection | HTML Page Inspection]]
 
 ### Document Structure
+* [[Element Hierarchy | HTML Element Hierarchy]]
+* [[Metadata | HTML Metadata]]
+* [[DIV Elements| HTML DIV Elements]]
+* [[Block-level vs Inline Elements | HTML Block-Level vs Inline Elements]]
+* [[Semantic Elements | HTML Semantic Elements]]
 * [[Advanced Skeleton | HTML Advanced Skeleton]]
 
 
+
 ### Other
-* [[Block-level vs Inline Elements | HTML Block-Level vs Inline Elements]]
 * [[Forms | HTML Forms]]
-* [[Semantic Elements | HTML Semantic Elements]]
 * [[Quotations and Citations | HTML Quotations and Citations]]
 * [[Lists | HTML Lists]]
 * [[Tables | HTML Tables]]
-* [[DIV Elements| HTML DIV Elements]]
 * [[Entities | HTML Entities]]
-* [[Metadata | HTML Metadata]]
 * [[Favicons | HTML Favicons]]
 
 # CSS
