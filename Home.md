@@ -11,6 +11,7 @@ HTML elements are the building blocks of HTML pages.  It uses elements that are 
 Below is based on the current version, HTML 5
 
 ### Getting Started
+* [[What is a Document Object Model | HTML Document Object Model]]
 * [[Tags & Elements| HTML Tags & Elements]]
 * [[Empty Elements (Void Elements) | HTML Empty Elements (Void Elements)]]
 * [[Element Hierarchy | HTML Element Hierarchy]]
