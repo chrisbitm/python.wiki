@@ -20,7 +20,7 @@ Below is based on the current version, HTML 5
 * [[Attributes | HTML Attributes]]
 * [[Language Attribute | HTML Language Attribute]]
 
-## Semantic Text Elements
+### Semantic Text Elements
 * [[Abbreviation | HTML Abbreviation]]
 * [[Address | HTML Address]]
 * [[Bi-directional Override | HTML Bi-directional Override]]
