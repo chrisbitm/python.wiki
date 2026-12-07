@@ -20,6 +20,9 @@ Below is based on the current version, HTML 5
 * [[Attributes | HTML Attributes]]
 * [[Language Attribute | HTML Language Attribute]]
 
+## Semantic Text Elements
+* [[Abbreviation | HTML Abbreviation]]
+
 ### Text Content
 * [[Headings | HTML Headings]]
 * [[Paragraphs and Preformatted Text | HTML Paragraphs and Preformatted Text]]
