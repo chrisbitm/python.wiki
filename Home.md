@@ -18,7 +18,6 @@ Below is based on the current version, HTML 5
 * [[Comments | HTML Comments]]
 * [[Attributes | HTML Attributes]]
 * [[Language Attribute | HTML Language Attribute]]
-* [[Metadata | HTML Metadata]]
 
 ### Semantic Text Elements
 * [[Abbreviation | HTML Abbreviation]]
@@ -34,6 +33,8 @@ Below is based on the current version, HTML 5
 * [[Anchors | HTML Anchors]]
 * [[Images | HTML Images]]
   * [[maps]]
+* [[Audio | HTML Audio]]
+* [[Video | HTML Video]]
 
 ### Styling
 * [[Inline Styles | HTML Inline Styles]]
@@ -41,26 +42,28 @@ Below is based on the current version, HTML 5
 * [[External Styles | HTML External Styles]]
 * [[Colors | HTML Colors]]
 
-
-
 ### Developer Tools
 * [[Page Inspection | HTML Page Inspection]]
 
 ### Document Structure
 * [[Element Hierarchy | HTML Element Hierarchy]]
-* [[Metadata | HTML Metadata]]
 * [[DIV Elements| HTML DIV Elements]]
 * [[Block-level vs Inline Elements | HTML Block-Level vs Inline Elements]]
 * [[Semantic Elements | HTML Semantic Elements]]
+* [[Metadata | HTML Metadata]]
 * [[Advanced Skeleton | HTML Advanced Skeleton]]
 
 ### Forms
-* [[Forms]]
-* [[Input Types]]
-* [[Labels]]
-* [[Text Area]]
-* [[Select Menus]]
-* [[Buttons]]
+* [[Forms | HTML 5 Forms]]
+* [[Input Types | HTML 5 Input Types]]
+* [[Labels | HTML 5 Labels]]
+* [[Text Area | HTML 5 Text Area]]
+* [[Select Menus | HTML 5 Select Menus]]
+* [[Buttons | HTML 5 Buttons]]
+* [[Fieldsets | HTML 5 Fieldsets]]
+* [[Validation | HTML 5 Validation]]
+* [[Attributes | HTML 5 Attributes]]
+
 
 ### Lists
 * [[Ordered Lists]]
