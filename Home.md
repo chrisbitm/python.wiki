@@ -18,6 +18,7 @@ Below is based on the current version, HTML 5
 * [[Comments | HTML Comments]]
 * [[Attributes | HTML Attributes]]
 * [[Language Attribute | HTML Language Attribute]]
+* [[Metadata | HTML Metadata]]
 
 ### Semantic Text Elements
 * [[Abbreviation | HTML Abbreviation]]
