@@ -75,6 +75,7 @@ Below is based on the current version, HTML 5
 * [[Table Headers]]
 * [[Table News]]
 * [[Table Cells]]
+* [[Table Captions | HTML 5 Table Captions]]
 
 ### Other
 * [[Forms | HTML Forms]]
