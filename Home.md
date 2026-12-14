@@ -32,7 +32,8 @@ Below is based on the current version, HTML 5
 ### Links & Media
 * [[Anchors | HTML Anchors]]
 * [[Images | HTML Images]]
-  * [[maps]]
+  * [[Maps]]
+  * [[Picture Element | HTML 5 Picture Element]]
 * [[Audio | HTML Audio]]
 * [[Video | HTML Video]]
 
