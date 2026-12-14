@@ -1,4 +1,4 @@
-# HTML Colors
+# Colors
 
 Colors can be applied to HTML elements using the `style` attribute.
 
