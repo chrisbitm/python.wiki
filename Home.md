@@ -83,8 +83,9 @@ Below is based on the current version, HTML 5
 * [[Quotations and Citations | HTML Quotations and Citations]]
 * [[Lists | HTML Lists]]
 * [[Tables | HTML Tables]]
-* [[Entities | HTML Entities]]
-* [[Favicons | HTML Favicons]]
+* [[Entities | HTML 5 Entities]]
+* [[Favicons | HTML 5 Favicons]]
+* [[Page Title | HTML 5 Page Title]] 
 
 ## CSS
 * [[Anchor States| CSS Anchor States]]
