@@ -88,6 +88,7 @@ Below is based on the current version, HTML 5
 
 # CSS
 * [[Anchor States| CSS Anchor States]]
+* [[Background Images | CSS Background Images]]
 
 # JavaScript
 
