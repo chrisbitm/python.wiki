@@ -51,6 +51,58 @@ Anchor elements can also link to specific sections within the same page.
 
 When selected, the browser scrolls to the element with the matching `id` value.
 
+## Email Links
+
+The `mailto:` scheme can be used to create a hyperlink that opens the user's default email application.
+
+```html
+<a href="mailto:support@example.com">
+    Contact Support
+</a>
+```
+
+Selecting the link will typically open the user's email client with the recipient's address already populated.
+
+---
+
+## Email Subjects
+
+A default subject line can be included.
+
+```html
+<a href="mailto:support@example.com?subject=Support Request">
+    Contact Support
+</a>
+```
+
+When the email application opens, the subject field will already contain the specified text.
+
+---
+
+## Email Subjects and Message Body
+
+You can pre-populate both the subject and body of an email.
+
+```html
+<a href="mailto:support@example.com?subject=Support Request&body=Please describe your issue here.">
+    Contact Support
+</a>
+```
+
+This can help provide users with a template for their message.
+
+---
+
+## Multiple Recipients
+
+Multiple recipients can be specified.
+
+```html
+<a href="mailto:sales@example.com,support@example.com">
+    Email Sales and Support
+</a>
+```
+
 
 
 ## Opening Links in a New Tab
