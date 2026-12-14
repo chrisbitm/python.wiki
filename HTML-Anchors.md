@@ -103,6 +103,23 @@ Multiple recipients can be specified.
 </a>
 ```
 
+## Telephone Links
+
+The `tel:` scheme creates a clickable telephone number.
+
+```html
+<a href="tel:+12165551234">
+    (216) 555-1234
+</a>
+```
+
+On supported devices, selecting the link may open the device's dialing application.
+
+Telephone links are commonly used on:
+
+- Contact pages
+- Business websites
+- Mobile-friendly websites
 
 
 ## Opening Links in a New Tab
