@@ -41,7 +41,6 @@ Below is based on the current version, HTML 5
 * [[Inline Styles | HTML Inline Styles]]
 * [[Internal Styles | HTML Internal Styles]]
 * [[External Styles | HTML External Styles]]
-* [[Colors | HTML Colors]]
 
 ### Developer Tools
 * [[Page Inspection | HTML Page Inspection]]
@@ -91,6 +90,7 @@ Below is based on the current version, HTML 5
 * [[Anchor States| CSS Anchor States]]
 * [[Background Images | CSS Background Images]]
 * [[Table Border | CSS Table Border]]
+* [[Colors | CSS Colors]]
 
 
 
