@@ -97,6 +97,16 @@ Below is based on the current version, HTML 5
 * [[Table Border | CSS Table Border]]
 * [[Colors | CSS Colors]]
 
+### Backgrounds
+* [[Background Colors | CSS Background Colors]]
+* [[Background Images | CSS Background Images]]
+
+### Borders
+* [[Borders | CSS Borders]]
+* [[Border Styles | CSS Border Styles]]
+* [[Border Colors | CSS Border Colors]]
+* [[Border Radius | CSS Border Radius]]
+* [[Border Collapse | CSS Border Collapse]]
 
 
 ## JavaScript
