@@ -87,6 +87,12 @@ Below is based on the current version, HTML 5
 * [[Page Title | HTML 5 Page Title]] 
 
 ## CSS
+
+### Getting Started
+* [[Introduction | CSS Introduction]]
+* [[Syntax | CSS Syntax]]
+* [[Selectors | CSS Selectors]]
+
 * [[Anchor States| CSS Anchor States]]
 * [[Background Images | CSS Background Images]]
 * [[Table Border | CSS Table Border]]
