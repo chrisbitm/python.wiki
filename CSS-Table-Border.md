@@ -34,30 +34,6 @@ td {
 }
 ```
 
-### Example
-
-```html
-<table>
-    <tr>
-        <th>Name</th>
-        <th>Age</th>
-    </tr>
-
-    <tr>
-        <td>John</td>
-        <td>25</td>
-    </tr>
-</table>
-```
-
-```css
-table,
-th,
-td {
-    border: 1px solid black;
-}
-```
-
 ---
 
 ## Border Collapse
