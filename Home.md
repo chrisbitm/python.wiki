@@ -109,6 +109,8 @@ Below is based on the current version, HTML 5
 * [[Border Radius | CSS Border Radius]]
 * [[Border Collapse | CSS Border Collapse]]
 
+### Other
+* [[Table Sizes | CSS Table Sizes]]
 
 ## JavaScript
 
