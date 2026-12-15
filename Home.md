@@ -48,6 +48,7 @@ Below is based on the current version, HTML 5
 ### Document Structure
 * [[Element Hierarchy | HTML Element Hierarchy]]
 * [[DIV Elements| HTML DIV Elements]]
+* [[SPAN Elements| HTML SPAN Elements]]
 * [[Block-level vs Inline Elements | HTML Block-Level vs Inline Elements]]
 * [[Semantic Elements | HTML Semantic Elements]]
 * [[Metadata | HTML Metadata]]
