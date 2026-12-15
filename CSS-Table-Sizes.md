@@ -34,6 +34,10 @@ The table expands to fill its available container.
 
 Percentage widths are commonly used for responsive layouts.  Responsive Layouts automatically adjusts to different screen sizes and devices
 
+Using percentage-based widths allows tables to expand and shrink with their container.
+
+This approach is commonly used in modern web design to improve usability on phones, tablets, laptops, and desktop computers.
+
 ---
 
 ## Table Height
