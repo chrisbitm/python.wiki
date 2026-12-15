@@ -34,11 +34,13 @@ td {
 }
 ```
 
+This applies borders to the table, table headers, and table cells.
+
 ---
 
 ## Border Collapse
 
-Without additional styling, borders may appear doubled.
+Without additional styling, adjacent borders may appear doubled.
 
 Example:
 
@@ -50,13 +52,7 @@ td {
 }
 ```
 
-This can produce:
-
-```text
-|| Cell ||
-```
-
-appearance between cells.
+This can create the appearance of multiple borders between neighboring cells.
 
 ---
 
@@ -76,7 +72,85 @@ td {
 }
 ```
 
-This is the most common approach when styling tables.
+This is the most common approach when styling tables because it produces a cleaner appearance.
+
+---
+
+## Border Collapse vs Separate Borders
+
+The `border-collapse` property controls how adjacent table borders are displayed.
+
+### Collapse
+
+```css
+table {
+    border-collapse: collapse;
+}
+```
+
+Adjacent borders are merged into a single border.
+
+Example:
+
+```css
+table {
+    border-collapse: collapse;
+}
+
+table,
+th,
+td {
+    border: 1px solid black;
+}
+```
+
+This typically results in a cleaner appearance.
+
+---
+
+### Separate
+
+```css
+table {
+    border-collapse: separate;
+}
+```
+
+Each cell maintains its own border.
+
+Example:
+
+```css
+table {
+    border-collapse: separate;
+}
+
+table,
+th,
+td {
+    border: 1px solid black;
+}
+```
+
+This may cause adjacent borders to appear thicker where cells meet.
+
+---
+
+### Default Behavior
+
+The default value is:
+
+```css
+border-collapse: separate;
+```
+
+Most developers prefer:
+
+```css
+border-collapse: collapse;
+```
+
+for data tables.
 
 ---
 
@@ -94,8 +168,8 @@ td {
 
 ### Common Values
 
-| Width | Example |
-|---------|---------|
+| Width | Value |
+|--------|--------|
 | Thin | `1px` |
 | Medium | `3px` |
 | Thick | `5px` |
@@ -162,6 +236,16 @@ table {
 }
 ```
 
+The `border-radius` property affects the outer corners of the table.
+
+Depending on the browser and table styling, rounded corners may not always appear as expected when using:
+
+```css
+border-collapse: collapse;
+```
+
+More advanced table designs may require additional styling to display rounded corners properly.
+
 ---
 
 ## Cell Padding
@@ -187,7 +271,7 @@ With padding:
 | John |
 ```
 
-Tables are generally easier to read when padding is applied.
+Padding improves readability by creating space between cell content and borders.
 
 ---
 
@@ -262,7 +346,7 @@ Table borders are commonly used for:
 
 - Table borders are created using CSS.
 - The `border` property controls width, style, and color.
-- The `border-collapse` property is commonly used with tables.
+- The `border-collapse` property applies only to the `<table>` element.
 - Padding improves spacing within table cells.
 - Modern websites often use subtle borders to improve readability.
 
@@ -271,7 +355,10 @@ Table borders are commonly used for:
 ## Related Articles
 
 - [[HTML Tables]]
+- [[CSS Borders]]
+- [[CSS Border Styles]]
+- [[CSS Border Colors]]
+- [[CSS Border Radius]]
 - [[CSS Colors]]
 - [[CSS Background Colors]]
 - [[CSS Padding]]
-- [[CSS Border Radius]]
