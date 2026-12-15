@@ -1,5 +1,3 @@
-# HTML Tables
-
 HTML tables are used to display data in rows and columns.
 
 Tables are commonly used for presenting structured information such as schedules, reports, pricing information, inventory lists, and statistics.
