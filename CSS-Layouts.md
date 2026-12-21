@@ -1,103 +1,26 @@
-# HTML Layout
+# CSS Layout
 
-HTML layout refers to the structural organization of content on a web page.
+CSS layout techniques determine how HTML elements are positioned and displayed on a page.
 
-HTML provides the framework of a page using elements that define sections, containers, and content areas.
+While HTML defines the structure of a page, CSS controls the arrangement of that structure.
 
-Modern websites commonly use semantic elements to create page layouts.
+Modern layouts are commonly created using:
+
+- Float
+- Flexbox
+- Grid
 
 ---
 
-## Basic Page Structure
+## Float Layouts
 
-A typical web page may contain:
+The `float` property was one of the earliest techniques used for page layouts.
+
+### HTML
 
 ```html
-<header>
-    Header
-</header>
-
-<nav>
-    Navigation
-</nav>
-
-<main>
-    Main Content
-</main>
-
-<footer>
-    Footer
-</footer>
-```
-
-Each element represents a specific section of the page.
-
----
-
-## Common Layout Elements
-
-| Element | Purpose |
-|----------|----------|
-| `<header>` | Introductory content or site header. |
-| `<nav>` | Navigation links. |
-| `<main>` | Main page content. |
-| `<section>` | Related content grouped together. |
-| `<article>` | Independent content. |
-| `<aside>` | Supplementary content. |
-| `<footer>` | Footer information. |
-| `<div>` | Generic container element. |
-
----
-
-## Example Layout
-
-```html
-<header>
-    Header
-</header>
-
-<nav>
-    Navigation
-</nav>
-
-<main>
-    <section>
-        Main Content
-    </section>
-
-    <aside>
-        Sidebar
-    </aside>
-</main>
-
-<footer>
-    Footer
-</footer>
-```
-
-### Layout Structure
-
-```text
-Header
-
-Navigation
-
-Main Content
-├─ Section
-└─ Sidebar
-
-Footer
-```
-
----
-
-## Using DIV Elements
-
-The `<div>` element can be used to organize sections of content.
-
-```html
-<div class="header">
-    Header
+<div class="sidebar">
+    Sidebar
 </div>
 
 <div class="content">
@@ -105,92 +28,221 @@ The `<div>` element can be used to organize sections of content.
 </div>
 ```
 
-Historically, layouts were commonly built using `<div>` elements.
+### CSS
+
+```css
+.sidebar {
+    float: left;
+    width: 25%;
+}
+
+.content {
+    float: left;
+    width: 75%;
+}
+```
+
+### Layout
+
+```text
+┌─────────┬─────────────────┐
+│ Sidebar │ Main Content    │
+└─────────┴─────────────────┘
+```
+
+### Advantages
+
+- Widely supported.
+- Useful for simple layouts.
+
+### Disadvantages
+
+- Can be difficult to maintain.
+- Requires clearfix techniques.
+- Largely replaced by Flexbox and Grid.
 
 ---
 
-## Semantic Layouts
+## Flexbox Layouts
 
-Modern websites often prefer semantic elements.
+Flexbox is designed for one-dimensional layouts.
+
+### HTML
 
 ```html
-<header>
-</header>
-
-<nav>
-</nav>
-
-<main>
-</main>
-
-<footer>
-</footer>
+<div class="container">
+    <div>Item 1</div>
+    <div>Item 2</div>
+    <div>Item 3</div>
+</div>
 ```
 
-These elements provide meaning and improve accessibility.
+### CSS
 
----
+```css
+.container {
+    display: flex;
+}
+```
 
-## Common Layout Patterns
-
-### Single Column
+### Layout
 
 ```text
-Header
-
-Content
-
-Footer
+┌────────┬────────┬────────┐
+│ Item 1 │ Item 2 │ Item 3 │
+└────────┴────────┴────────┘
 ```
 
 ---
 
-### Two Column
+## Flex Direction
+
+Items can also be displayed vertically.
+
+```css
+.container {
+    display: flex;
+    flex-direction: column;
+}
+```
+
+### Layout
 
 ```text
-Header
-
-Sidebar | Content
-
-Footer
+┌────────┐
+│ Item 1 │
+├────────┤
+│ Item 2 │
+├────────┤
+│ Item 3 │
+└────────┘
 ```
 
 ---
 
-### Three Column
+## Grid Layouts
+
+CSS Grid is designed for two-dimensional layouts.
+
+### HTML
+
+```html
+<div class="container">
+    <div>Box 1</div>
+    <div>Box 2</div>
+    <div>Box 3</div>
+    <div>Box 4</div>
+</div>
+```
+
+### CSS
+
+```css
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+```
+
+### Layout
 
 ```text
-Header
-
-Sidebar | Content | Sidebar
-
-Footer
+┌────────┬────────┐
+│ Box 1  │ Box 2  │
+├────────┼────────┤
+│ Box 3  │ Box 4  │
+└────────┴────────┘
 ```
+
+---
+
+## Float vs Flexbox vs Grid
+
+| Feature | Float | Flexbox | Grid |
+|----------|----------|----------|----------|
+| One-dimensional layouts | Limited | Excellent | Excellent |
+| Two-dimensional layouts | Poor | Limited | Excellent |
+| Modern usage | Rare | Common | Common |
+| Ease of use | Moderate | Easy | Easy |
+| Responsive layouts | Difficult | Good | Excellent |
+
+---
+
+## Which Layout Technique Should You Use?
+
+### Float
+
+Use for:
+
+- Text wrapping
+- Legacy layouts
+
+### Flexbox
+
+Use for:
+
+- Navigation bars
+- Menus
+- Toolbars
+- Horizontal or vertical alignment
+
+### Grid
+
+Use for:
+
+- Page layouts
+- Dashboards
+- Galleries
+- Complex interfaces
+
+---
+
+## Responsive Layouts
+
+Modern websites often use responsive layouts.
+
+Example:
+
+```css
+.container {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+}
+```
+
+```text
+┌────────────┬─────────────────┐
+│ Sidebar    │ Main Content    │
+└────────────┴─────────────────┘
+```
+
+The layout adjusts to different screen sizes.
 
 ---
 
 ## Best Practices
 
-- Use semantic elements whenever possible.
-- Structure content logically.
-- Keep layouts simple and organized.
-- Use CSS to control positioning and appearance.
-- Avoid using tables for page layout.
+- Use Flexbox for one-dimensional layouts.
+- Use Grid for two-dimensional layouts.
+- Avoid using floats for full page layouts when modern alternatives are available.
+- Design layouts that adapt to different screen sizes.
+- Keep layouts simple and maintainable.
 
 ---
 
 ## Notes
 
-- HTML defines the structure of a page.
-- Layout elements organize content into meaningful sections.
-- CSS controls how layout elements are displayed.
-- Modern websites commonly use semantic HTML elements.
+- CSS controls the positioning of content.
+- Flexbox and Grid are the modern layout standards.
+- Float-based layouts are primarily maintained for legacy support.
+- Layout techniques can be combined on the same page.
 
 ---
 
 ## Related Articles
 
+- [[HTML Layout]]
 - [[HTML Semantic Elements]]
 - [[HTML DIV Elements]]
-- [[HTML Element Hierarchy]]
-- [[HTML Advanced Skeleton]]
+- [[CSS Width]]
+- [[CSS Height]]
