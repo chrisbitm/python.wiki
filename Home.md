@@ -117,6 +117,7 @@ Below is based on the current version, HTML 5
 * [[Table Sizes | CSS Table Sizes]]
 * [[Padding / Spacing| CSS Padding / Spacing]]
 * [[Classes and IDs | CSS Classes and IDs]]
+* [[Layouts | CSS Layouts]]
 
 ### Pseudo Classes
 * [[:hover| CSS :hover]]
