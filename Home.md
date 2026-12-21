@@ -77,6 +77,7 @@ Below is based on the current version, HTML 5
 * [[Table News]]
 * [[Table Cells]]
 * [[Table Captions | HTML 5 Table Captions]]
+* [[Rowspan & Colspan| HTML Rowspan & Colspan]]
 
 ### Other
 * [[Forms | HTML Forms]]
