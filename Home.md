@@ -87,6 +87,7 @@ Below is based on the current version, HTML 5
 * [[Entities | HTML 5 Entities]]
 * [[Favicons | HTML 5 Favicons]]
 * [[Page Title | HTML 5 Page Title]] 
+* [[Classes and IDs | HTML Classes and IDs]]
 
 ## CSS
 
@@ -113,6 +114,7 @@ Below is based on the current version, HTML 5
 ### Other
 * [[Table Sizes | CSS Table Sizes]]
 * [[Padding / Spacing| CSS Padding / Spacing]]
+* [[Classes and IDs | CSS Classes and IDs]]
 
 ### Pseudo Classes
 * [[:hover| CSS :hover]]
