@@ -90,6 +90,7 @@ Below is based on the current version, HTML 5
 * [[Classes and IDs | HTML Classes and IDs]]
 * [[Global Attributes | HTML Global Attributes]]
 * [[Iframes | HTML Iframes]]
+* [[Layouts | HTML Layouts]]
 
 ## CSS
 
