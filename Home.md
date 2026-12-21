@@ -23,6 +23,7 @@ Below is based on the current version, HTML 5
 * [[Abbreviation | HTML Abbreviation]]
 * [[Address | HTML Address]]
 * [[Bi-directional Override | HTML Bi-directional Override]]
+* [[Computer Code | HTML Computer Code]]
 
 ### Text Content
 * [[Headings | HTML Headings]]
