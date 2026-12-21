@@ -52,6 +52,7 @@ Below is based on the current version, HTML 5
 * [[Block-level vs Inline Elements | HTML Block-Level vs Inline Elements]]
 * [[Semantic Elements | HTML Semantic Elements]]
 * [[Metadata | HTML Metadata]]
+* [[Responsive Web Design | HTML Responsive Web Design]]
 * [[Advanced Skeleton | HTML Advanced Skeleton]]
 
 ### Forms
