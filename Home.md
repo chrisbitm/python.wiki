@@ -114,8 +114,14 @@ Below is based on the current version, HTML 5
 * [[Table Sizes | CSS Table Sizes]]
 * [[Padding / Spacing| CSS Padding / Spacing]]
 
-Pseudo Classes
+### Pseudo Classes
+* [[:hover| CSS :hover]]
+* [[:active| CSS :active]]
+* [[:visited| CSS :visited]]
+* [[:first-child| CSS :first-child]]
+* [[:last-child| CSS :last-child]]
 * [[nth-child | CSS nth-child]]
+
 
 ## JavaScript
 
