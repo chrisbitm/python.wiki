@@ -94,6 +94,7 @@ Below is based on the current version, HTML 5
 * [[Iframes | HTML Iframes]]
 * [[Layouts | HTML Layouts]]
 * [[Dialog Element | HTML Dialog Element]]
+* [[Entities | HTML Entities]]
 
 ## CSS
 
