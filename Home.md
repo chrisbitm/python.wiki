@@ -93,6 +93,7 @@ Below is based on the current version, HTML 5
 * [[Global Attributes | HTML Global Attributes]]
 * [[Iframes | HTML Iframes]]
 * [[Layouts | HTML Layouts]]
+* [[Dialog Element | HTML Dialog Element]]
 
 ## CSS
 
