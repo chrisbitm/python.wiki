@@ -90,7 +90,7 @@ Below is based on the current version, HTML 5
 * [[Favicons | HTML 5 Favicons]]
 * [[Page Title | HTML 5 Page Title]] 
 * [[Classes and IDs | HTML Classes and IDs]]
-* [[Global Attributes | HTML Global Attributes]]
+* [[Global Attributes | HTML 5 Global Attributes]]
 * [[Iframes | HTML Iframes]]
 * [[Layouts | HTML Layouts]]
 * [[Dialog Element | HTML Dialog Element]]
