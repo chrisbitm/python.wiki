@@ -6,6 +6,21 @@ They allow elements to be grouped, styled, targeted by JavaScript, and reference
 
 ---
 
+## Defining a Class
+
+In order to define a Class, type a period followed by a descriptive name.  Then put CSS Rules inside Curly Braces `{ }` followed by a semi-colon `;` to doctorate appending rules.
+
+```CSS
+.warning {
+    color: red;
+}
+
+.important {
+    font-weight: bold;
+}
+```
+---
+
 ## The class Attribute
 
 The `class` attribute assigns one or more class names to an element.
